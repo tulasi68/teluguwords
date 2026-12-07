@@ -1,4 +1,7 @@
 "use strict";
+const languageUtil = typeof module !== "undefined" && module.exports
+  ? require("./telugu-language.js")
+  : (typeof globalThis !== "undefined" ? globalThis.TeluguLanguage : null);
 const LANGUAGE_CODES = new Set(["te", "kn", "ta", "tcy", "ml", "proto-dravidian"]);
 const ETYMOLOGY_CLASSES = new Set(["dravidian", "sanskrit_tatsama", "sanskrit_tadbhava", "perso_arabic", "english", "coinage", "unknown"]);
 const EVIDENCE_RELATIONSHIPS = new Set(["same_language_attested", "dravidian_cognate", "semantic_equivalent", "loan", "reconstruction", "coinage", "uncertain"]);
@@ -29,7 +32,7 @@ function validateTeluguEntry(entry) {
   if (!isSlug(entry.id)) errors.push("id must be a stable lowercase slug");
   if (!isText(entry.lemma)) errors.push("lemma is required");
   else {
-    const result = require("./telugu-language.js").validateTeluguText(entry.lemma);
+    const result = languageUtil.validateTeluguText(entry.lemma);
     if (!result.valid) errors.push("lemma is not valid Telugu text: " + result.reason);
   }
   if (!isText(entry.gloss)) errors.push("gloss is required");
@@ -64,4 +67,6 @@ function validateTeluguEntry(entry) {
   return { valid: errors.length === 0, errors };
 }
 
-module.exports = { LANGUAGE_CODES: [...LANGUAGE_CODES], ETYMOLOGY_CLASSES: [...ETYMOLOGY_CLASSES], validateEvidence, validateTeluguEntry };
+const api = { LANGUAGE_CODES: [...LANGUAGE_CODES], ETYMOLOGY_CLASSES: [...ETYMOLOGY_CLASSES], validateEvidence, validateTeluguEntry };
+if (typeof module !== "undefined" && module.exports) module.exports = api;
+else if (typeof globalThis !== "undefined") globalThis.TeluguLexiconModel = api;
