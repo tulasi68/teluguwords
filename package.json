@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Achcha Telugu vocabulary research and writing tools",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "validate:lexicon": "node scripts/validate-telugu-lexicon.mjs"
   }
 }
