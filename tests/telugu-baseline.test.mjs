@@ -13,8 +13,8 @@ test("repository identifies itself as TeluguWords", () => {
 
 test("baseline explicitly warns that Telugu adaptation is incomplete", () => {
   const readme = read("README.md");
-  assert.match(readme, /not a finished Telugu application/i);
-  assert.match(readme, /must \*\*not\*\* be treated as Telugu-ready/i);
+  assert.ok(readme.includes("not a finished Telugu application"));
+  assert.ok(readme.includes("**not** be treated as Telugu-ready"));
 });
 
 test("excluded Kannada runtime vocabulary datasets are not present", () => {
