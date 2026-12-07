@@ -50,3 +50,15 @@ Do not connect a production domain or deploy this baseline until the Telugu adap
 ## Source and provenance
 
 See [IMPORT-PROVENANCE.md](./IMPORT-PROVENANCE.md) for the source revision, import method, exclusions and licensing note. The original KannadaWords project remains separate and untouched.
+
+
+## Current browser preview
+
+The root page is now a small Telugu-only preview shell. It loads the Telugu language utilities and the Telugu-owned lexicon store only. The current corpus intentionally contains zero entries, so search will show an empty state rather than inventing vocabulary or loading Kannada data.
+
+The preview currently supports:
+- searching the Telugu lexicon once independently reviewed records are added;
+- extracting Telugu-script word forms from pasted text;
+- clearly reporting that the empty corpus cannot verify words.
+
+Community voting, public submissions, AI rewriting, sentence review, coinage assessment and production services have not yet been ported. The old Kannada application source files remain disconnected legacy code and must not be re-enabled as the Telugu application.
