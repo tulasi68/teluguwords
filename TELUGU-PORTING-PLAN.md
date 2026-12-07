@@ -7,10 +7,11 @@
 1. Replaced project identity and provenance documentation; excluded the known Kannada vocabulary data pipelines and services from the target repository.
 2. Added Telugu Unicode normalization, script validation, and basic orthographic token extraction in src/telugu-language.js.
 3. Added a Telugu-first record validator in src/telugu-lexicon.js. It distinguishes entry etymology, candidate kind, editorial review state, native-candidate status, and comparative evidence.
-4. Added safeguards requiring source references for verified evidence and preventing Sanskrit tatsama/tadbhava candidates from being approved as native.
-5. Added tests for Telugu script handling, comparative Dravidian evidence, source requirements, and native-approval safeguards.
-6. Updated the inherited comparative language registry to include Telugu, Kannada, Tamil, Tulu, Malayalam and Proto-Dravidian.
-7. GitHub Actions passed for the Telugu language and lexicon validator tests on commit 9b29ca32fcdbc7db1133b730f0a0178a96d5f9d6.
+4. Added a browser-compatible Telugu-owned store in src/telugu-lexicon-store.js with strict manifest checks, source-reference integrity, lookup/search methods, and an intentional empty-corpus state. It reads only telugu-lexicon/manifest.json, entries.json and references.json.
+5. Added safeguards requiring source references for verified evidence and preventing Sanskrit tatsama/tadbhava candidates from being approved as native.
+6. Added tests for Telugu script handling, comparative Dravidian evidence, source requirements, native-approval safeguards, and empty-corpus store behaviour.
+7. Updated the inherited comparative language registry to include Telugu, Kannada, Tamil, Tulu, Malayalam and Proto-Dravidian.
+8. GitHub Actions passed for the language and lexicon validator/store tests; the store test run is [here](https://github.com/tulasi68/teluguwords/actions/runs/47824646741).
 
 These are language/data-contract tests only. They do not prove that the browser app works as a Telugu application.
 
@@ -28,7 +29,7 @@ These are language/data-contract tests only. They do not prove that the browser 
 ## Porting sequence
 
 1. **Language and data contract — groundwork complete; integration pending.** Keep Telugu-specific script validation and evidence policy as the source of truth. Do not copy Kannada suffixes or vocabulary.
-2. **Data store and build pipeline.** Replace the Kannada store with a Telugu-owned store that supports an empty corpus, references, safe search and versioned loading. Do not load legacy Kannada JSON paths.
+2. **Data store and build pipeline.** A standalone Telugu-owned store now exists and supports an empty corpus, references, safe search and strict loading. It is not yet integrated into the root UI. Replace the legacy Kannada store/build pipeline and connect only the Telugu-owned paths. Do not load legacy Kannada JSON paths.
 3. **Main UI.** Rework the main interface into TeluguWords, retaining reusable interaction patterns only where their behaviour is language-neutral. Use Telugu fonts and Telugu labels; do not mechanically translate Kannada copy.
 4. **Persistence and services.** Introduce Telugu-owned storage keys and service contracts. Remove every call to KannadaWords endpoints before any browser build can be considered safe.
 5. **AI Worker.** Only implement after defining Telugu-specific prompts, output schema, validation and evidence policy. Do not reuse source-account deployment IDs or credentials.
