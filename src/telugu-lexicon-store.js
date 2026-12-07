@@ -90,7 +90,7 @@ function createTeluguLexiconStore(options = {}) {
     const needle = String(query ?? "").normalize("NFC").trim().toLocaleLowerCase();
     if (!needle) return [...entries];
     return entries.filter(entry =>
-      [entry.lemma, entry.gloss, entry.category].some(value =>
+      [entry.lemma, entry.gloss, entry.category, ...(entry.candidates || []).map(candidate => candidate.form)].some(value =>
         String(value || "").normalize("NFC").toLocaleLowerCase().includes(needle)
       )
     );
