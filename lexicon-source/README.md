@@ -1,33 +1,14 @@
-# Canonical lexicon source
+# TeluguWords canonical lexicon source
 
-This folder contains the editable source of the KannadaWords vocabulary.
+This folder defines the proposed editable source format for TeluguWords vocabulary records. The schema and templates are retained as reusable architecture from the imported baseline; they are not evidence that any Kannada records have been approved for Telugu.
 
-- `entries/part-NNN.json`: ordered groups of 50 canonical entries.
+- `entries/`: canonical Telugu entry records (to be authored independently).
 - `schema/lexicon.schema.json`: JSON Schema Draft 2020-12 for entry records.
 - `schema/references.schema.json`: schema for the bibliography.
-- `references.json`: reusable source registry.
-- `config.json`: labels and controlled vocabulary metadata.
+- `references.json`: reusable source registry (to be created when Telugu sources are curated).
+- `config.json`: language labels and controlled vocabulary metadata.
 - `templates/`: starting shapes for new entries and references.
 
-Do not edit files under `lexicon-dist/` by hand. They are generated.
+Do not add Kannada vocabulary datasets or mechanically convert Kannada records into Telugu. Every Telugu entry needs Telugu-specific usage and evidence. Comparative Dravidian evidence may be included when its relationship is properly sourced and classified.
 
-## Find a record
-
-```sh
-npm run lexicon:find -- "ಮದ್ದು"
-npm run lexicon:find -- medicine
-```
-
-The command reports the entry ID and the source shard to edit.
-
-## Edit and publish
-
-1. Keep existing entry and candidate IDs stable.
-2. Use a separate entry/sense when a spelling has a different meaning.
-3. Add source records to `references.json`; use their IDs in `sourceRefs`.
-4. Never mark evidence verified without a registered source.
-5. Keep contributor lineage in `provenance.sourceDatasets`; it is not a citation.
-6. Run `npm run lexicon:validate`, `npm run lexicon:schema`, `npm test`, then `npm run lexicon:build`.
-7. Commit the source change and generated `lexicon-dist/` output together.
-
-Imported v1 records are intentionally `needs_review`. Their Tamil/Tulu/Proto values are retained as `not_assessed` evidence until editorial review. This is a data-model migration, not a content certification.
+Do not edit generated runtime output by hand. The generation pipeline must be reviewed and adapted before it is used for Telugu data.
