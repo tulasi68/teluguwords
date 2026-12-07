@@ -1,4 +1,4 @@
-name: Import KannadaWords baseline
+name: Import KannadaWords application baseline
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ jobs:
   import:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the empty TeluguWords repository
+      - name: Check out the TeluguWords repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -25,37 +25,77 @@ jobs:
           git -C /tmp/kannadawords checkout 6a2dcf559364110196d653e528540edcf167bf99
           test "$(git -C /tmp/kannadawords rev-parse HEAD)" = "6a2dcf559364110196d653e528540edcf167bf99"
 
-      - name: Copy source files without Git history or Kannada CI workflows
+      - name: Copy application code and UI while excluding Kannada datasets
         run: |
-          rsync -a --delete \
+          rsync -a \
             --exclude='/.git/' \
             --exclude='/.github/workflows/' \
+            --exclude='/2087words.xlsx' \
+            --exclude='/779Entries.txt' \
+            --exclude='/Kannada_Fully_Merged.csv' \
+            --exclude='/MergedMasterCopy_10000.csv' \
+            --exclude='/data.js' \
+            --exclude='/contextual-examples.js' \
+            --exclude='/coinage-review.js' \
+            --exclude='/contributor-equivalents.js' \
+            --exclude='/etymology-entries.js' \
+            --exclude='/sentence-examples.js' \
+            --exclude='/dravidian-research-batch*.js' \
+            --exclude='/newwords.txt' \
+            --exclude='/landing-words.json' \
+            --exclude='/master-lexicon.json' \
+            --exclude='/master-vocabulary.json' \
+            --exclude='/newspaper-vocabulary.json' \
+            --exclude='/root-families.json' \
+            --exclude='/sanskrit-discovery-words.json' \
+            --exclude='/textbook-words.json' \
+            --exclude='/textbook-words-review.json' \
+            --exclude='/moderation-config.js' \
+            --exclude='/alar/' \
+            --exclude='/database/' \
+            --exclude='/exports/' \
+            --exclude='/lexicon-dist/' \
+            --exclude='/migration/' \
+            --exclude='/research/' \
+            --exclude='/lexicon-source/entries/' \
+            --exclude='/lexicon-source/references.json' \
+            --exclude='/editorExtension/accagannada_news_dictionary.json' \
+            --exclude='/worker/benchmarks/kannada-rewrite-01.md' \
             /tmp/kannadawords/ ./
           mkdir -p .github/workflows
 
-      - name: Record import provenance and project separation
+      - name: Record exactly what was imported and excluded
         run: |
           cat > IMPORT-PROVENANCE.md <<'EOF'
-          # Import provenance
+          # TeluguWords application baseline
 
-          This repository began as an independent copy of the KannadaWords application.
+          This repository imports application/UI and workflow code as a starting point, not the Kannada language database.
 
           - Source repository: https://github.com/tulasi68/Kannadawords
-          - Source branch: main
           - Pinned source commit: 6a2dcf559364110196d653e528540edcf167bf99
-          - Import method: GitHub Actions cloned the public source repository at the pinned commit and copied its working tree.
-          - Git history: not copied; this repository has its own independent history.
-          - Source repository changes: none. KannadaWords remains separate and untouched.
-          - CI workflows: Kannada-specific workflows were not copied; TeluguWords will establish its own validation and build workflows.
-          - Vocabulary: imported Kannada data is reference/research material only. It is not approved Telugu vocabulary and must not be mechanically substituted.
-          - Etymology policy: Telugu entries require Telugu-specific linguistic review and evidence. Credible Dravidian cognates from sister languages may be considered, with uncertainty recorded honestly.
-          - Licence: the source repository did not contain a root LICENSE file at the pinned revision. Confirm the intended licence before external redistribution.
+          - Import method: clone the pinned source revision and selectively copy the working tree.
+          - Git history: not copied; TeluguWords has independent history.
+          - Source repository: read-only; no changes are made there.
+
+          ## Excluded Kannada-specific data
+
+          The import excludes Kannada vocabulary spreadsheets and CSV/TXT files; embedded word/example/research datasets; lexicon source entries, references and generated shards; ALAR search data; migration snapshots; exports; database data; the Kannada extension dictionary; and Kannada-specific moderation configuration.
+
+          Application code that renders the UI or implements workflows is retained where practical. Some retained modules still contain Kannada-specific labels, morphology or data paths and must be adapted to Telugu before the application is functional. This is a code baseline, not a ready-to-deploy Telugu application.
+
+          ## Telugu data policy
+
+          Telugu vocabulary will be researched and authored independently. Kannada data is not copied into TeluguWords as runtime data and must not be mechanically substituted. Credible Dravidian cognates from sister languages may be considered with Telugu-specific evidence and transparent confidence labels.
+
+          ## Licence
+
+          No root LICENSE file was present in the pinned source revision. Confirm the intended licence before external redistribution.
           EOF
 
-      - name: Commit the independent baseline
+      - name: Commit the independent application baseline
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Import independent KannadaWords application baseline"
+          git commit -m "Import application baseline without Kannada datasets"
           git push origin HEAD:main
