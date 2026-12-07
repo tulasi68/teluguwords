@@ -40,7 +40,7 @@ export function loadSource() {
 }
 const isText = value => typeof value === "string" && value.trim().length > 0;
 export const GENERATOR_VERSION = "2.1.0";
-const allowedLanguages = new Set(["kn", "ta", "tcy", "okn", "proto-dravidian"]);
+const allowedLanguages = new Set(["te", "kn", "ta", "tcy", "ml", "proto-dravidian"]);
 const allowedRelationships = new Set(["unclassified", "cognate", "semantic_equivalent", "loan", "reconstruction", "attested_form", "proposed_coinage"]);
 const allowedEvidenceStatuses = new Set(["not_assessed", "provisional", "verified", "contested", "rejected", "not_found"]);
 const allowedReviewStatuses = new Set(["needs_review", "in_review", "verified", "contested", "rejected", "proposed"]);
