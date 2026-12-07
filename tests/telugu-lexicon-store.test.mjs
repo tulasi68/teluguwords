@@ -54,3 +54,24 @@ test("rejects an entry with an unregistered evidence source", async () => {
   const store = storeModule.createTeluguLexiconStore({ fetch: fakeFetch(files), model });
   await assert.rejects(store.load(), /Unknown Telugu lexicon reference/);
 });
+
+test("searches Telugu lemmas, glosses and candidate forms and resolves references", async () => {
+  const files = structuredClone(emptyFiles);
+  files["manifest.json"].entryCount = 1;
+  files["references.json"] = [{ id: "te-dictionary", title: "Telugu dictionary" }];
+  files["entries.json"] = [{
+    id: "neeru", lemma: "నీరు", gloss: "water", category: "everyday",
+    etymology: { classification: "dravidian" },
+    sourceRefs: ["te-dictionary"],
+    candidates: [{
+      id: "neeru-form", form: "నీరు", kind: "attested_telugu",
+      reviewStatus: "needs_review", nativeStatus: "uncertain",
+      evidence: [{ language: "te", form: "నీరు", relationship: "same_language_attested", status: "not_assessed", sourceRefs: [] }]
+    }]
+  }];
+  const store = storeModule.createTeluguLexiconStore({ fetch: fakeFetch(files), model });
+  assert.equal((await store.search("నీరు")).length, 1);
+  assert.equal((await store.search("water")).length, 1);
+  assert.equal((await store.getById("neeru")).lemma, "నీరు");
+  assert.deepEqual(await store.getReferences(), files["references.json"]);
+});
