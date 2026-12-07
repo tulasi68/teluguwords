@@ -1,0 +1,61 @@
+name: Import KannadaWords baseline
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-kannadawords-baseline
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the empty TeluguWords repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Clone the pinned KannadaWords source revision
+        run: |
+          git clone https://github.com/tulasi68/Kannadawords.git /tmp/kannadawords
+          git -C /tmp/kannadawords checkout 6a2dcf559364110196d653e528540edcf167bf99
+          test "$(git -C /tmp/kannadawords rev-parse HEAD)" = "6a2dcf559364110196d653e528540edcf167bf99"
+
+      - name: Copy source files without Git history or Kannada CI workflows
+        run: |
+          rsync -a --delete \
+            --exclude='/.git/' \
+            --exclude='/.github/workflows/' \
+            /tmp/kannadawords/ ./
+          mkdir -p .github/workflows
+
+      - name: Record import provenance and project separation
+        run: |
+          cat > IMPORT-PROVENANCE.md <<'EOF'
+          # Import provenance
+
+          This repository began as an independent copy of the KannadaWords application.
+
+          - Source repository: https://github.com/tulasi68/Kannadawords
+          - Source branch: main
+          - Pinned source commit: 6a2dcf559364110196d653e528540edcf167bf99
+          - Import method: GitHub Actions cloned the public source repository at the pinned commit and copied its working tree.
+          - Git history: not copied; this repository has its own independent history.
+          - Source repository changes: none. KannadaWords remains separate and untouched.
+          - CI workflows: Kannada-specific workflows were not copied; TeluguWords will establish its own validation and build workflows.
+          - Vocabulary: imported Kannada data is reference/research material only. It is not approved Telugu vocabulary and must not be mechanically substituted.
+          - Etymology policy: Telugu entries require Telugu-specific linguistic review and evidence. Credible Dravidian cognates from sister languages may be considered, with uncertainty recorded honestly.
+          - Licence: the source repository did not contain a root LICENSE file at the pinned revision. Confirm the intended licence before external redistribution.
+          EOF
+
+      - name: Commit the independent baseline
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import independent KannadaWords application baseline"
+          git push origin HEAD:main
