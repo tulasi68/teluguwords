@@ -10,12 +10,56 @@
   const tokenContainer = document.getElementById("text-tokens");
 
   const store = window.TeluguLexiconStore.createTeluguLexiconStore();
+  let referenceById = new Map();
+
+  const labels = {
+    dravidian: "Dravidian",
+    sanskrit_tatsama: "Sanskrit tatsama",
+    sanskrit_tadbhava: "Sanskrit tadbhava",
+    perso_arabic: "Perso-Arabic",
+    english: "English",
+    coinage: "Coinage",
+    unknown: "Unknown",
+    attested_telugu: "Attested Telugu form",
+    dravidian_cognate: "Comparative Dravidian candidate",
+    semantic_equivalent: "Semantic equivalent",
+    reconstruction: "Reconstruction",
+    unclassified: "Unclassified",
+    candidate: "Native candidate — review pending",
+    not_native: "Not classified as native",
+    uncertain: "Origin uncertain",
+    same_language_attested: "Telugu attestation",
+    cognate: "Cognate comparison",
+    dravidian_cognate: "Dravidian cognate comparison",
+    semantic_equivalent: "Semantic comparison",
+    loan: "Loan relationship",
+    coinage: "Coinage evidence",
+    reconstruction: "Reconstruction",
+    uncertain: "Uncertain relationship"
+  };
 
   function element(tag, className, value) {
     const node = document.createElement(tag);
     if (className) node.className = className;
     if (value !== undefined) node.textContent = value;
     return node;
+  }
+
+  function addReferences(parent, ids) {
+    for (const id of [...new Set(ids || [])]) {
+      const reference = referenceById.get(id);
+      if (!reference) continue;
+      const title = reference.title + (reference.locator ? " · " + reference.locator : "");
+      const node = reference.url
+        ? element("a", "source-link", title)
+        : element("span", "source-link", title);
+      if (reference.url) {
+        node.href = reference.url;
+        node.target = "_blank";
+        node.rel = "noopener noreferrer";
+      }
+      parent.append(node);
+    }
   }
 
   function renderEntries(entries, query) {
@@ -31,9 +75,34 @@
       card.append(element("div", "lemma", entry.lemma));
       card.append(element("p", "muted", entry.gloss));
       card.append(element("span", "pill", entry.category));
+      if (entry.etymology?.classification) {
+        card.append(element("p", "record-meta", "Entry origin: " + (labels[entry.etymology.classification] || entry.etymology.classification)));
+      }
+      if (entry.sourceRefs?.length) {
+        const sources = element("div", "record-sources");
+        sources.append(element("span", "record-meta", "Entry sources:"));
+        addReferences(sources, entry.sourceRefs);
+        card.append(sources);
+      }
+
       for (const candidate of entry.candidates || []) {
-        const line = element("p", "muted", candidate.form + " · " + candidate.reviewStatus);
-        card.append(line);
+        const section = element("section", "candidate");
+        section.append(element("div", "candidate-form", candidate.form));
+        section.append(element("p", "record-meta",
+          [labels[candidate.kind] || candidate.kind, candidate.reviewStatus, labels[candidate.nativeStatus] || candidate.nativeStatus]
+            .filter(Boolean).join(" · ")));
+        if (candidate.etymologyClassification) {
+          section.append(element("p", "record-meta", "Candidate origin: " + (labels[candidate.etymologyClassification] || candidate.etymologyClassification)));
+        }
+        for (const evidence of candidate.evidence || []) {
+          const evidenceBlock = element("div", "evidence");
+          evidenceBlock.append(element("p", "record-meta",
+            [evidence.language, evidence.form, labels[evidence.relationship] || evidence.relationship, evidence.status]
+              .filter(Boolean).join(" · ")));
+          addReferences(evidenceBlock, evidence.sourceRefs);
+          section.append(evidenceBlock);
+        }
+        card.append(section);
       }
       searchResults.append(card);
     }
@@ -61,7 +130,7 @@
     textStatus.textContent = unique.length + " distinct Telugu-script forms found.";
     for (const token of unique) {
       const matches = await store.search(token);
-      const chip = element("span", "token", token + (matches.length ? " · found" : " · not yet indexed"));
+      const chip = element("span", "token", token + (matches.length ? " · found in corpus" : " · not yet indexed"));
       tokenContainer.append(chip);
     }
     if (store.getSnapshot().entryCount === 0) {
@@ -72,7 +141,9 @@
   searchInput.addEventListener("input", refreshSearch);
   analyzeButton.addEventListener("click", analyzeText);
 
-  store.load().then(snapshot => {
+  store.load().then(async snapshot => {
+    const references = await store.getReferences();
+    referenceById = new Map(references.map(reference => [reference.id, reference]));
     status.textContent = snapshot.entryCount === 0
       ? "Telugu lexicon loaded · 0 published entries · research and source review in progress"
       : "Telugu lexicon loaded · " + snapshot.entryCount + " entries";
