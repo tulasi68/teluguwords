@@ -1,0 +1,59 @@
+"use strict";
+
+/**
+ * Telugu script and text utilities.
+ *
+ * This module deliberately does not infer Telugu morphology or generate
+ * replacement words. Those require independently sourced linguistic rules.
+ */
+
+const TELUGU_SCRIPT_RE = /[\\u0C00-\\u0C7F]/u;
+const TELUGU_LETTER_RE = /[\\u0C05-\\u0C39\\u0C58-\\u0C5A\\u0C60-\\u0C61\\u0C66-\\u0C6F]/u;
+const TELUGU_TOKEN_RE = /[\\u0C00-\\u0C7F]+/gu;
+const FORBIDDEN_KANNADA_RE = /[\\u0C80-\\u0CFF]/u;
+
+function normalizeTeluguText(value) {
+  return String(value ?? "")
+    .normalize("NFC")
+    .replace(/[\\u200B-\\u200D\\uFEFF]/gu, "")
+    .trim();
+}
+
+function containsTeluguScript(value) {
+  return TELUGU_SCRIPT_RE.test(String(value ?? ""));
+}
+
+function containsTeluguLetter(value) {
+  return TELUGU_LETTER_RE.test(String(value ?? ""));
+}
+
+function containsKannadaScript(value) {
+  return FORBIDDEN_KANNADA_RE.test(String(value ?? ""));
+}
+
+/**
+ * Accept Telugu text with ordinary whitespace, punctuation, and numbers.
+ * Require at least one Telugu letter and reject Kannada-script characters.
+ */
+function validateTeluguText(value, { allowMixedScript = false } = {}) {
+  const text = normalizeTeluguText(value);
+  if (!text) return { valid: false, reason: "empty" };
+  if (!containsTeluguLetter(text)) return { valid: false, reason: "no_telugu_letters" };
+  if (!allowMixedScript && containsKannadaScript(text)) {
+    return { valid: false, reason: "contains_kannada_script" };
+  }
+  return { valid: true, reason: null };
+}
+
+function tokenizeTelugu(text) {
+  return normalizeTeluguText(text).match(TELUGU_TOKEN_RE) || [];
+}
+
+module.exports = {
+  normalizeTeluguText,
+  containsTeluguScript,
+  containsTeluguLetter,
+  containsKannadaScript,
+  validateTeluguText,
+  tokenizeTelugu
+};
