@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/tulasi68/kannadawords/blob/main/lexicon-source/schema/lexicon.schema.json",
-  "title": "KannadaWords canonical lexicon v2",
+  "$id": "https://github.com/tulasi68/teluguwords/blob/main/lexicon-source/schema/lexicon.schema.json",
+  "title": "TeluguWords canonical lexicon v2",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -33,11 +33,12 @@
       "properties": {
         "language": {
           "enum": [
+            "te",
+            "kn",
             "ta",
             "tcy",
-            "okn",
-            "proto-dravidian",
-            "kn"
+            "ml",
+            "proto-dravidian"
           ]
         },
         "form": {
