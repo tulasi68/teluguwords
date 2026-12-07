@@ -1,6 +1,6 @@
 # TeluguWords application baseline
 
-This repository imports application/UI and workflow code as a starting point, not the Kannada language database.
+This repository imports selected application/UI and workflow code as a starting point, not the Kannada language database.
 
 - Source repository: https://github.com/tulasi68/Kannadawords
 - Pinned source commit: 6a2dcf559364110196d653e528540edcf167bf99
@@ -8,15 +8,17 @@ This repository imports application/UI and workflow code as a starting point, no
 - Git history: not copied; TeluguWords has independent history.
 - Source repository: read-only; no changes are made there.
 
-## Excluded Kannada-specific data
+## Excluded Kannada-specific material
 
 The import excludes Kannada vocabulary spreadsheets and CSV/TXT files; embedded word/example/research datasets; lexicon source entries, references and generated shards; ALAR search data; migration snapshots; exports; database data; the Kannada extension dictionary; and Kannada-specific moderation configuration.
 
-Application code that renders the UI or implements workflows is retained where practical. Some retained modules still contain Kannada-specific labels, morphology or data paths and must be adapted to Telugu before the application is functional. This is a code baseline, not a ready-to-deploy Telugu application.
+A further cleanup removes Kannada-specific Halegannada documentation/importers, Kannada textbook and newspaper vocabulary build pipelines, the Kannada Alar proxy and source-account Worker deployment configuration.
+
+Application code that renders the UI or implements workflows is retained only as a reference baseline. Some retained modules still contain Kannada-specific labels, morphology, script validation, storage keys, API endpoints and AI prompts. These must be adapted and tested before deployment. This repository is not currently a functioning Telugu application.
 
 ## Telugu data policy
 
-Telugu vocabulary will be researched and authored independently. Kannada data is not copied into TeluguWords as runtime data and must not be mechanically substituted. Credible Dravidian cognates from sister languages may be considered with Telugu-specific evidence and transparent confidence labels.
+Telugu vocabulary will be researched and authored independently. Kannada data is not copied into TeluguWords as runtime vocabulary and must not be mechanically substituted. Credible Dravidian cognates from sister languages may be considered with Telugu-specific evidence and transparent confidence labels.
 
 ## Licence
 
