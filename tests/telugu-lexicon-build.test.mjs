@@ -8,8 +8,8 @@ test("Telugu lexicon validator works in a browser-like environment", () => {
   const language = readFileSync(new URL("../src/telugu-language.js", import.meta.url), "utf8");
   const lexicon = readFileSync(new URL("../src/telugu-lexicon.js", import.meta.url), "utf8");
   const context = {};
-  vm.runInNewContext(language, context);
-  vm.runInNewContext(lexicon, context);
+  vm.runInNewContext("(function () {\\n" + language + "\\n})();", context);
+  vm.runInNewContext("(function () {\\n" + lexicon + "\\n})();", context);
   const entry = {
     id: "neeru",
     lemma: "నీరు",
