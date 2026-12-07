@@ -20,11 +20,7 @@ The intended application is a vocabulary explorer and writing aid. A companion b
 
 ## Current technical status
 
-This repository contains an imported application baseline, not a finished Telugu application.
-
-Some retained files still contain Kannada-specific interface text, language validation, morphology, storage keys, API endpoints and AI prompts. Kannada vocabulary datasets and several Kannada-specific data pipelines have been excluded. The current UI and service code must therefore **not** be treated as Telugu-ready or deployed as a public Telugu service yet.
-
-The next engineering work is to isolate reusable UI/workflow code, define Telugu language and vocabulary contracts, adapt the application and services, and add tests using independently researched Telugu examples.
+The root browser preview is now isolated from the inherited Kannada runtime. Telugu-owned language, record-validation and store modules are in place, and the search display can show candidate classifications, evidence status and registered source references. The inherited application and service files remain disconnected reference material; they are not Telugu-ready.
 
 ## Data and evidence policy
 
@@ -58,7 +54,10 @@ The root page is now a small Telugu-only preview shell. It loads the Telugu lang
 
 The preview currently supports:
 - searching the Telugu lexicon once independently reviewed records are added;
+- displaying candidate classifications, evidence relationships, review status and registered source references;
 - extracting Telugu-script word forms from pasted text;
 - clearly reporting that the empty corpus cannot verify words.
+
+Run `npm test` for the regression suite and `npm run validate:lexicon` to validate the Telugu-owned corpus, source references and manifest. An empty corpus is a valid state.
 
 Community voting, public submissions, AI rewriting, sentence review, coinage assessment and production services have not yet been ported. The old Kannada application source files remain disconnected legacy code and must not be re-enabled as the Telugu application.
