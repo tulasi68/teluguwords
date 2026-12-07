@@ -50,7 +50,7 @@ function tokenizeTelugu(text) {
   return normalizeTeluguText(text).match(TELUGU_TOKEN_RE) || [];
 }
 
-module.exports = {
+const api = {
   normalizeTeluguText,
   containsTeluguScript,
   containsTeluguLetter,
@@ -58,3 +58,6 @@ module.exports = {
   validateTeluguText,
   tokenizeTelugu
 };
+
+if (typeof module !== "undefined" && module.exports) module.exports = api;
+else if (typeof globalThis !== "undefined") globalThis.TeluguLanguage = api;
