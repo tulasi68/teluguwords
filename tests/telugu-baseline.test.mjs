@@ -28,3 +28,12 @@ test("excluded Kannada runtime vocabulary datasets are not present", () => {
     "sanskrit-discovery-words.json"
   ]) assert.equal(existsSync(new URL(path, root)), false, path + " must remain excluded");
 });
+
+test("root preview loads only Telugu-owned modules and never the legacy Kannada app", () => {
+  const html = read("index.html");
+  assert.match(html, /src\/telugu-language\.js/);
+  assert.match(html, /src\/telugu-lexicon\.js/);
+  assert.match(html, /src\/telugu-lexicon-store\.js/);
+  assert.match(html, /src\/telugu-app\.js/);
+  assert.doesNotMatch(html, /app\.js|kannadawords|ಕನ್ನಡ|Noto\s+Sans\s+Kannada/i);
+});
