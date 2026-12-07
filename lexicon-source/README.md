@@ -1,14 +1,16 @@
-# TeluguWords canonical lexicon source
+# TeluguWords lexicon source
 
-This folder defines the proposed editable source format for TeluguWords vocabulary records. The schema and templates are retained as reusable architecture from the imported baseline; they are not evidence that any Kannada records have been approved for Telugu.
+This directory is reserved for independently researched Telugu lexical records.
 
-- `entries/`: canonical Telugu entry records (to be authored independently).
-- `schema/lexicon.schema.json`: JSON Schema Draft 2020-12 for entry records.
-- `schema/references.schema.json`: schema for the bibliography.
-- `references.json`: reusable source registry (to be created when Telugu sources are curated).
-- `config.json`: language labels and controlled vocabulary metadata.
-- `templates/`: starting shapes for new entries and references.
+## Data policy
 
-Do not add Kannada vocabulary datasets or mechanically convert Kannada records into Telugu. Every Telugu entry needs Telugu-specific usage and evidence. Comparative Dravidian evidence may be included when its relationship is properly sourced and classified.
+- Telugu forms and Telugu usage evidence are primary.
+- Comparative Dravidian evidence may include Kannada, Tamil, Tulu, Malayalam and Proto-Dravidian, but cognacy or semantic similarity must be evidenced rather than assumed.
+- A word shared with another Dravidian language is not excluded merely because it is shared.
+- Sanskrit tatsama and tadbhava classifications must be recorded honestly and are not eligible for approval as native Telugu alternatives.
+- Do not invent forms, etymologies, citations or historical attestations. Use unknown or uncertain while research is incomplete.
+- No inherited Kannada vocabulary dataset is used as Telugu source data.
 
-Do not edit generated runtime output by hand. The generation pipeline must be reviewed and adapted before it is used for Telugu data.
+The initial runtime validation contract lives in src/telugu-lexicon.js. It checks record structure and editorial safeguards; it cannot determine whether a linguistic claim is true.
+
+No vocabulary records are populated yet. The absence of entries is intentional until sources and editorial review are ready.
