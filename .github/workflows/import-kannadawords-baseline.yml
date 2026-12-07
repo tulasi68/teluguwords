@@ -19,6 +19,13 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Refuse to overwrite an existing TeluguWords baseline
+        run: |
+          if [ -f IMPORT-PROVENANCE.md ]; then
+            echo "The baseline has already been imported. This workflow is one-time only."
+            exit 1
+          fi
+
       - name: Clone the pinned KannadaWords source revision
         run: |
           git clone https://github.com/tulasi68/Kannadawords.git /tmp/kannadawords
@@ -61,6 +68,17 @@ jobs:
             --exclude='/lexicon-source/references.json' \
             --exclude='/editorExtension/accagannada_news_dictionary.json' \
             --exclude='/worker/benchmarks/kannada-rewrite-01.md' \
+            --exclude='/HALEGANNADA-SOURCING.md' \
+            --exclude='/Kannada_Fully_Merged_NOTE.md' \
+            --exclude='/docs/HALEGANNADA_DATASET_INTEGRATION.md' \
+            --exclude='/scripts/import_halegannada.py' \
+            --exclude='/scripts/import-textbook-words.mjs' \
+            --exclude='/scripts/build-master-vocabulary.mjs' \
+            --exclude='/tests/newspaper-vocabulary.test.mjs' \
+            --exclude='/tests/sanskrit-discovery.test.mjs' \
+            --exclude='/tests/textbook-import.test.mjs' \
+            --exclude='/api/alar-lookup.js' \
+            --exclude='/worker/ai-wrangler.toml' \
             /tmp/kannadawords/ ./
           mkdir -p .github/workflows
 
@@ -69,7 +87,7 @@ jobs:
           cat > IMPORT-PROVENANCE.md <<'EOF'
           # TeluguWords application baseline
 
-          This repository imports application/UI and workflow code as a starting point, not the Kannada language database.
+          This repository imports selected application/UI code as a starting point, not the Kannada language database. The import workflow is one-time only and refuses to overwrite an existing baseline.
 
           - Source repository: https://github.com/tulasi68/Kannadawords
           - Pinned source commit: 6a2dcf559364110196d653e528540edcf167bf99
@@ -81,7 +99,7 @@ jobs:
 
           The import excludes Kannada vocabulary spreadsheets and CSV/TXT files; embedded word/example/research datasets; lexicon source entries, references and generated shards; ALAR search data; migration snapshots; exports; database data; the Kannada extension dictionary; and Kannada-specific moderation configuration.
 
-          Application code that renders the UI or implements workflows is retained where practical. Some retained modules still contain Kannada-specific labels, morphology or data paths and must be adapted to Telugu before the application is functional. This is a code baseline, not a ready-to-deploy Telugu application.
+          Application code is retained only as a reference baseline. Some retained modules still contain Kannada-specific labels, morphology, script validation, storage keys, API endpoints and AI prompts. These must be adapted before deployment. This is not a functioning Telugu application.
 
           ## Telugu data policy
 
