@@ -35,5 +35,5 @@ test("root preview loads only Telugu-owned modules and never the legacy Kannada 
   assert.match(html, /src\/telugu-lexicon\.js/);
   assert.match(html, /src\/telugu-lexicon-store\.js/);
   assert.match(html, /src\/telugu-app\.js/);
-  assert.doesNotMatch(html, /app\.js|kannadawords|ಕನ್ನಡ|Noto\s+Sans\s+Kannada/i);
+  assert.doesNotMatch(html, /src=["']\.?\/?app\.js["']|kannadawords|ಕನ್ನಡ|Noto\s+Sans\s+Kannada/i);
 });
