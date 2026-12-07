@@ -20,7 +20,7 @@ The intended application is a vocabulary explorer and writing aid. A companion b
 
 ## Current technical status
 
-The root browser preview is now isolated from the inherited Kannada runtime. Telugu-owned language, record-validation and store modules are in place, and the search display can show candidate classifications, evidence status and registered source references. The inherited application and service files remain disconnected reference material; they are not Telugu-ready.
+This is not a finished Telugu application. The root browser preview is now isolated from the inherited Kannada runtime. Telugu-owned language, record-validation and store modules are in place, and the search display can show candidate classifications, evidence status and registered source references. The inherited application and service files remain disconnected reference material and must **not** be treated as Telugu-ready.
 
 ## Data and evidence policy
 
