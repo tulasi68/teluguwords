@@ -30,7 +30,7 @@ These are language/data-contract tests only. They do not prove that the browser 
 
 1. **Language and data contract — groundwork complete; integration pending.** Keep Telugu-specific script validation and evidence policy as the source of truth. Do not copy Kannada suffixes or vocabulary.
 2. **Data store and build pipeline.** A standalone Telugu-owned store now exists and supports an empty corpus, references, safe search and strict loading. It is not yet integrated into the root UI. Replace the legacy Kannada store/build pipeline and connect only the Telugu-owned paths. Do not load legacy Kannada JSON paths.
-3. **Main UI.** Rework the main interface into TeluguWords, retaining reusable interaction patterns only where their behaviour is language-neutral. Use Telugu fonts and Telugu labels; do not mechanically translate Kannada copy.
+3. **Main UI.** A safe Telugu-only preview shell is now at the root. It supports empty-state lexicon search and Telugu-script token extraction. The full browse/vote/sentence/coinage/writing workflow still needs a Telugu-first port; reuse interaction patterns only where behaviour is language-neutral and do not mechanically translate Kannada copy.
 4. **Persistence and services.** Introduce Telugu-owned storage keys and service contracts. Remove every call to KannadaWords endpoints before any browser build can be considered safe.
 5. **AI Worker.** Only implement after defining Telugu-specific prompts, output schema, validation and evidence policy. Do not reuse source-account deployment IDs or credentials.
 6. **Functional tests.** Add browser tests for search, display, editing, validation, empty-corpus states and API behaviour, plus tests for Telugu grammar/morphology only when rules have reliable sources.
