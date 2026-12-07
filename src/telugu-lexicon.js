@@ -49,7 +49,7 @@ function validateTeluguEntry(entry) {
       else ids.add(candidate.id);
       if (!isText(candidate.form)) errors.push(at + ".form is required");
       else {
-        const result = require("./telugu-language.js").validateTeluguText(candidate.form);
+        const result = languageUtil.validateTeluguText(candidate.form);
         if (!result.valid) errors.push(at + ".form is not valid Telugu text: " + result.reason);
       }
       if (!CANDIDATE_KINDS.has(candidate.kind)) errors.push(at + ".kind is invalid");
