@@ -1,50 +1,52 @@
 # TeluguWords porting and deployment readiness
 
-**Status: not ready for Vercel deployment.** The baseline has begun receiving Telugu-owned language and lexicon contracts, but the main browser application remains Kannada-specific and is not connected to those contracts.
+**Status: safe Telugu-only preview; not production-ready.** The root page is isolated from inherited Kannada runtime code. The broader workflows are still being ported and the Telugu corpus is intentionally empty.
 
-## Completed groundwork
+## Completed
 
-1. Replaced project identity and provenance documentation; excluded the known Kannada vocabulary data pipelines and services from the target repository.
-2. Added Telugu Unicode normalization, script validation, and basic orthographic token extraction in src/telugu-language.js.
-3. Added a Telugu-first record validator in src/telugu-lexicon.js. It distinguishes entry etymology, candidate kind, editorial review state, native-candidate status, and comparative evidence.
-4. Added a browser-compatible Telugu-owned store in src/telugu-lexicon-store.js with strict manifest checks, source-reference integrity, lookup/search methods, and an intentional empty-corpus state. It reads only telugu-lexicon/manifest.json, entries.json and references.json.
-5. Added safeguards requiring source references for verified evidence and preventing Sanskrit tatsama/tadbhava candidates from being approved as native.
-6. Added tests for Telugu script handling, comparative Dravidian evidence, source requirements, native-approval safeguards, and empty-corpus store behaviour.
-7. Updated the inherited comparative language registry to include Telugu, Kannada, Tamil, Tulu, Malayalam and Proto-Dravidian.
-8. GitHub Actions passed for the language and lexicon validator/store tests; the store test run is [here](https://github.com/tulasi68/teluguwords/actions/runs/47824646741).
+1. Established TeluguWords identity, import provenance and strict separation from the KannadaWords source repository.
+2. Replaced the root page with a Telugu-only preview shell. It loads only Telugu-owned modules and does not invoke inherited Kannada app code or services.
+3. Added Telugu Unicode normalization, script detection, validation and orthographic token extraction in `src/telugu-language.js`. Token extraction is not morphology.
+4. Added the Telugu-owned record validator in `src/telugu-lexicon.js`, including evidence and review states and restrictions on native approval.
+5. Added a browser-compatible Telugu-owned store in `src/telugu-lexicon-store.js`. It reads only `telugu-lexicon/manifest.json`, `entries.json` and `references.json`; it accepts an intentional zero-entry corpus and validates source-reference integrity.
+6. Fixed a browser-only validation defect so candidate validation uses the already-loaded Telugu language module rather than calling Node's `require()`.
+7. Added `npm run validate:lexicon` and `scripts/validate-telugu-lexicon.mjs` to validate the actual Telugu-owned files, entry counts, unique IDs, entry structure and reference integrity. An empty corpus is valid.
+8. Added a browser-like regression test for candidate validation and a test for the repository lexicon validator.
+9. Added `docs/LEGACY-WORKFLOW-INVENTORY.md`, mapping inherited workflows and their Kannada dependencies.
 
-These are language/data-contract tests only. They do not prove that the browser app works as a Telugu application.
+## Current preview capabilities
 
-## Confirmed application blockers
+- Search the Telugu-owned corpus when records are added and pass validation.
+- Extract Telugu-script word forms from pasted text without rewriting it.
+- Show a clear empty-corpus state.
+- Explain the project's evidence and editorial principles.
 
-1. **UI language:** index.html still contains Kannada headings, labels, examples and Kannada font declarations.
-2. **Language logic:** app.js contains Kannada Unicode-range checks, Kannada-only labels and Kannada-specific result fields.
-3. **Missing data:** the application still attempts to load Kannada vocabulary JSON files that were deliberately excluded from this repository.
-4. **Storage and service coupling:** application code still contains Kannada local-storage keys and direct references to KannadaWords moderation/AI services.
-5. **Morphology and model:** lexicon-store.js still contains Kannada suffix rules; lexicon-model.js still defines Kannada-specific candidate and evidence behaviour. Neither is yet connected to the new Telugu modules.
-6. **AI Worker:** worker/ai-rewrite.js is Kannada-prompted and Kannada-validated. The source-account Wrangler configuration and Vercel proxy to the Kannada Worker have been removed so they cannot be deployed accidentally from this baseline.
-7. **Build pipeline:** the inherited lexicon build pipeline still needs a complete audit against the new Telugu record contract and an intentional empty-corpus state.
-8. **Tests:** current tests cover language utilities and record validation, not browser UI, real search, morphology, editing, APIs or production build.
+The preview does not yet include community submissions, voting, comments, sentence/context assessment, coinage assessment, a research notebook, or AI writing assistance.
 
-## Porting sequence
+## Remaining work
 
-1. **Language and data contract — groundwork complete; integration pending.** Keep Telugu-specific script validation and evidence policy as the source of truth. Do not copy Kannada suffixes or vocabulary.
-2. **Data store and build pipeline.** A standalone Telugu-owned store now exists and supports an empty corpus, references, safe search and strict loading. It is not yet integrated into the root UI. Replace the legacy Kannada store/build pipeline and connect only the Telugu-owned paths. Do not load legacy Kannada JSON paths.
-3. **Main UI.** A safe Telugu-only preview shell is now at the root. It supports empty-state lexicon search and Telugu-script token extraction. The full browse/vote/sentence/coinage/writing workflow still needs a Telugu-first port; reuse interaction patterns only where behaviour is language-neutral and do not mechanically translate Kannada copy.
-4. **Persistence and services.** Introduce Telugu-owned storage keys and service contracts. Remove every call to KannadaWords endpoints before any browser build can be considered safe.
-5. **AI Worker.** Only implement after defining Telugu-specific prompts, output schema, validation and evidence policy. Do not reuse source-account deployment IDs or credentials.
-6. **Functional tests.** Add browser tests for search, display, editing, validation, empty-corpus states and API behaviour, plus tests for Telugu grammar/morphology only when rules have reliable sources.
-7. **Production build and preview.** Verify a reproducible build and inspect network requests before connecting a preview or public domain.
+1. **Browse and evidence display:** build Telugu-native result cards and reference display directly from the Telugu record contract and store.
+2. **Context/sentence testing:** first acquire independently sourced Telugu context data and reliable morphological rules; do not copy Kannada suffix logic.
+3. **Meaning notebook:** create a Telugu-first research workspace with provenance and manual comparison; do not call the Alar Kannada dictionary or use its indexes.
+4. **Suggestions and moderation:** define a Telugu API contract, data model, moderation process, abuse controls and privacy/retention rules before enabling public submissions.
+5. **Voting and comments:** reconsider after the review model and moderation controls exist; do not reuse the Kannada Worker or database.
+6. **Coinage assessment:** review the scorecard criteria for Telugu before using it. Scores must not be presented as proof of native origin or natural usage.
+7. **Writing assistant:** define Telugu-specific prompts, output schemas, script validation, evidence constraints and human review. Do not translate the Kannada prompt and call it a port.
+8. **Build and browser QA:** add reproducible build checks, browser/E2E tests, network-request inspection and accessibility checks before preview deployment.
+
+## Legacy code boundary
+
+The inherited files `app.js`, `lexicon-store.js`, `lexicon-model.js`, `lexicon-display-adapter.js`, `meaning-workbench.js`, `mobile-assistant.js`, and `worker/*` remain disconnected reference material. The inherited `scripts/lexicon-lib.mjs` and `scripts/build-lexicon.mjs` do not implement the Telugu-owned data contract and must not be used to build Telugu data. See [the workflow inventory](docs/LEGACY-WORKFLOW-INVENTORY.md).
 
 ## Vocabulary policy
 
 - Telugu forms and Telugu usage evidence are primary.
-- Shared Dravidian words are not excluded merely because cognates exist in Kannada, Tamil, Tulu or Malayalam.
-- Comparative similarity alone does not establish cognacy.
-- Sanskrit tatsama and tadbhava words must be classified honestly and cannot be approved as native alternatives.
-- Never invent words, source citations, historical attestations or morphological rules. Keep uncertain entries explicitly uncertain.
-- No inherited Kannada vocabulary dataset is to be used as Telugu source data.
+- Shared Dravidian words are welcome when Telugu usage and evidence support them.
+- Similarity alone does not establish cognacy.
+- Sanskrit tatsama and tadbhava forms are classified honestly and cannot be approved as native alternatives.
+- Never invent words, source citations, historical attestations or morphological rules.
+- Keep uncertain claims explicitly uncertain; do not populate the corpus just to make the application look full.
 
 ## Deployment rule
 
-Do not import this repository into a production Vercel project yet. A preview deployment should wait until the UI no longer renders Kannada, the missing-data requests are resolved, the Telugu data store is integrated, and no request is sent to KannadaWords services.
+Do not connect this repository to a production deployment yet. A preview deployment should wait until the Telugu browse/evidence workflow, production build, browser tests and network isolation checks are complete. No Vercel, Cloudflare or other hosting configuration is assumed by this code-first port.
