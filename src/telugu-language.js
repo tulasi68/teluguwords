@@ -7,15 +7,15 @@
  * replacement words. Those require independently sourced linguistic rules.
  */
 
-const TELUGU_SCRIPT_RE = /[\\u0C00-\\u0C7F]/u;
-const TELUGU_LETTER_RE = /[\\u0C05-\\u0C39\\u0C58-\\u0C5A\\u0C60-\\u0C61\\u0C66-\\u0C6F]/u;
-const TELUGU_TOKEN_RE = /[\\u0C00-\\u0C7F]+/gu;
-const FORBIDDEN_KANNADA_RE = /[\\u0C80-\\u0CFF]/u;
+const TELUGU_SCRIPT_RE = /[\u0C00-\u0C7F]/u;
+const TELUGU_LETTER_RE = /[\u0C05-\u0C39\u0C58-\u0C5A\u0C60-\u0C61\u0C66-\u0C6F]/u;
+const TELUGU_TOKEN_RE = /[\u0C00-\u0C7F]+/gu;
+const FORBIDDEN_KANNADA_RE = /[\u0C80-\u0CFF]/u;
 
 function normalizeTeluguText(value) {
   return String(value ?? "")
     .normalize("NFC")
-    .replace(/[\\u200B-\\u200D\\uFEFF]/gu, "")
+    .replace(/[\u200B-\u200D\uFEFF]/gu, "")
     .trim();
 }
 
