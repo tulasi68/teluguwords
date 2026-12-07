@@ -3,6 +3,7 @@ const LANGUAGE_CODES = new Set(["te", "kn", "ta", "tcy", "ml", "proto-dravidian"
 const ETYMOLOGY_CLASSES = new Set(["dravidian", "sanskrit_tatsama", "sanskrit_tadbhava", "perso_arabic", "english", "coinage", "unknown"]);
 const EVIDENCE_RELATIONSHIPS = new Set(["same_language_attested", "dravidian_cognate", "semantic_equivalent", "loan", "reconstruction", "coinage", "uncertain"]);
 const REVIEW_STATUSES = new Set(["needs_review", "in_review", "verified", "contested", "rejected"]);
+const EVIDENCE_STATUSES = new Set(["not_assessed", "provisional", "verified", "contested", "rejected", "not_found"]);
 const CANDIDATE_KINDS = new Set(["attested_telugu", "dravidian_cognate", "semantic_equivalent", "coinage", "reconstruction", "unclassified"]);
 const NATIVE_STATUSES = new Set(["candidate", "not_native", "uncertain"]);
 const isObject = value => Boolean(value) && typeof value === "object" && !Array.isArray(value);
@@ -15,7 +16,7 @@ function validateEvidence(evidence, at = "evidence") {
   if (!LANGUAGE_CODES.has(evidence.language)) errors.push(at + ".language is unsupported");
   if (!isText(evidence.form)) errors.push(at + ".form is required");
   if (!EVIDENCE_RELATIONSHIPS.has(evidence.relationship)) errors.push(at + ".relationship is invalid");
-  if (!REVIEW_STATUSES.has(evidence.status)) errors.push(at + ".status is invalid");
+  if (!EVIDENCE_STATUSES.has(evidence.status)) errors.push(at + ".status is invalid");
   if (!Array.isArray(evidence.sourceRefs)) errors.push(at + ".sourceRefs must be an array");
   else if (evidence.status === "verified" && evidence.sourceRefs.length === 0) errors.push(at + " verified evidence requires at least one source reference");
   return errors;
