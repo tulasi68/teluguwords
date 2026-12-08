@@ -129,8 +129,9 @@
         (active ? "preference-choice-active" : "") +
         '" data-action="preference" data-entry-id="' + escapeHtml(entry.id) +
         '" data-choice-id="' + escapeHtml(choice.id) + '" aria-pressed="' + active + '">' +
-        '<span class="te text-base font-semibold">' + escapeHtml(choice.form) + '</span>' +
-        '<span class="choice-meta">' + escapeHtml(choice.label) + (active ? " · Your preference" : " · Vote (local preview)") + '</span>' +
+        '<span class="choice-check" aria-hidden="true">' + (active ? "✓" : "") + '</span>' +
+        '<span class="choice-content"><span class="te text-base font-semibold">' + escapeHtml(choice.form) + '</span>' +
+        '<span class="choice-meta">' + escapeHtml(choice.label) + (active ? " · Your preference" : " · Vote (local preview)") + '</span></span>' +
         '</button>';
     }).join("");
 
