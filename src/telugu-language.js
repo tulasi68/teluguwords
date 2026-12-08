@@ -11,6 +11,7 @@ const TELUGU_SCRIPT_RE = /[\u0C00-\u0C7F]/u;
 const TELUGU_LETTER_RE = /[\u0C05-\u0C39\u0C58-\u0C5A\u0C60-\u0C61]/u;
 const TELUGU_TOKEN_RE = /[\u0C00-\u0C63\u0C70-\u0C7F]+/gu;
 const FORBIDDEN_KANNADA_RE = /[\u0C80-\u0CFF]/u;
+const OTHER_INDIC_SCRIPT_RE = /[\u0900-\u097F\u0B80-\u0BFF\u0D80-\u0DFF]/u;
 
 function normalizeTeluguText(value) {
   return String(value ?? "")
@@ -41,6 +42,9 @@ function validateTeluguText(value, { allowMixedScript = false } = {}) {
   if (!containsTeluguLetter(text)) return { valid: false, reason: "no_telugu_letters" };
   if (!allowMixedScript && containsKannadaScript(text)) {
     return { valid: false, reason: "contains_kannada_script" };
+  }
+  if (!allowMixedScript && OTHER_INDIC_SCRIPT_RE.test(text)) {
+    return { valid: false, reason: "contains_non_telugu_script" };
   }
   return { valid: true, reason: null };
 }
