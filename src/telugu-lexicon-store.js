@@ -7,6 +7,7 @@ function createTeluguLexiconStore(options = {}) {
   let loadPromise = null;
   let entries = [];
   let references = [];
+  let pendingCount = 0;
   let byId = new Map();
 
   if (!fetcher) throw new Error("A fetch implementation is required.");
@@ -29,17 +30,22 @@ function createTeluguLexiconStore(options = {}) {
       const manifest = await getJson("manifest.json");
       if (!manifest || manifest.schemaVersion !== 1 || manifest.language !== "te" ||
           manifest.entriesFile !== "entries.json" || manifest.referencesFile !== "references.json" ||
-          !Number.isInteger(manifest.entryCount) || manifest.entryCount < 0) {
+          !Number.isInteger(manifest.entryCount) || manifest.entryCount < 0 ||
+          (manifest.pendingFile && (!Number.isInteger(manifest.pendingCount) || manifest.pendingCount < 0))) {
         throw new Error("Unsupported or incomplete Telugu lexicon manifest.");
       }
-      const [entryData, referenceData] = await Promise.all([
+      const [entryData, referenceData, pendingData] = await Promise.all([
         getJson(manifest.entriesFile),
-        getJson(manifest.referencesFile)
+        getJson(manifest.referencesFile),
+        manifest.pendingFile ? getJson(manifest.pendingFile) : Promise.resolve([])
       ]);
       if (!Array.isArray(entryData) || entryData.length !== manifest.entryCount) {
         throw new Error("Telugu lexicon entry count does not match its manifest.");
       }
       if (!Array.isArray(referenceData)) throw new Error("Telugu reference registry must be an array.");
+      if (!Array.isArray(pendingData) || pendingData.length !== (manifest.pendingCount || 0)) {
+        throw new Error("Telugu pending-review count does not match its manifest.");
+      }
 
       const referenceIds = new Set();
       for (const reference of referenceData) {
@@ -67,6 +73,7 @@ function createTeluguLexiconStore(options = {}) {
       }
       entries = [...nextById.values()];
       references = referenceData.map(reference => Object.freeze({ ...reference }));
+      pendingCount = pendingData.length;
       byId = nextById;
       return getSnapshot();
     })().catch(error => {
@@ -80,6 +87,7 @@ function createTeluguLexiconStore(options = {}) {
     return Object.freeze({
       language: "te",
       entryCount: entries.length,
+      pendingCount,
       entries: [...entries],
       references: [...references]
     });
@@ -90,7 +98,7 @@ function createTeluguLexiconStore(options = {}) {
     const needle = String(query ?? "").normalize("NFC").trim().toLocaleLowerCase();
     if (!needle) return [...entries];
     return entries.filter(entry =>
-      [entry.lemma, entry.gloss, entry.category, ...(entry.candidates || []).map(candidate => candidate.form)].some(value =>
+      [entry.lemma, entry.gloss, entry.category, entry.sourceWordAsSupplied, entry.transliteration, ...(entry.candidates || []).map(candidate => candidate.form)].some(value =>
         String(value || "").normalize("NFC").toLocaleLowerCase().includes(needle)
       )
     );
