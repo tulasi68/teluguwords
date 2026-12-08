@@ -151,19 +151,15 @@
       '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
         '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu Alternatives</h3>' +
         '<div class="grid grid-cols-[112px_1fr] gap-2 py-2 border-b border-stone-100"><span class="text-xs text-stone-500">Native Telugu</span><span class="te text-base text-stone-800">' + escapeHtml(entry.lemma) + '</span></div>' +
-        (choices.length > 1 ? '<div class="flex flex-col gap-2 mt-2">' + candidateButtons + '</div>' :
-          '<p class="text-sm text-stone-500">No Telugu alternative has been supplied for this entry yet. A native equivalent still needs to be researched and reviewed.</p>') +
+        (choices.length > 1 ? '<div class="flex flex-col gap-2 mt-2">' + candidateButtons + '</div>' : '') +
       '</section>' +
-      '<div class="mt-3 rounded-lg border border-orange-200 bg-orange-50 px-3 py-2 text-xs text-orange-900">' +
-        'All imported forms and alternatives are unverified. Selecting a form records your vote preference on this device only. It is not a public vote, and none of these unverified forms is being certified as native Telugu.' +
-      '</div>' +
       '<div class="mt-3 pt-3 border-t border-stone-100">' +
         '<p class="text-xs text-stone-500 mb-2">Choose one option for this word · you can change your vote</p>' +
         '<div class="flex flex-wrap items-center gap-x-5 gap-y-2">' +
           '<button type="button" data-action="toggle-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-amber-700 hover:text-amber-900">Improve</button>' +
           '<button type="button" data-action="toggle-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-sky-700 hover:text-sky-900">Your opinion' + (hasCommunityDraft ? " · saved on this device" : "") + '</button>' +
         '</div>' +
-        '<div class="hidden mt-3 p-3 bg-stone-50 rounded-lg border border-stone-200" data-panel="improve">' +
+        '<div hidden class="mt-3 p-3 bg-stone-50 rounded-lg border border-stone-200" data-panel="improve">' +
           '<label class="block text-xs text-stone-600 mb-1">Suggest a better Telugu alternative</label>' +
           '<input type="text" maxlength="120" class="field te" data-input="improve" value="' + escapeHtml(improvement) + '" placeholder="మీరు సూచించే తెలుగు పదం…">' +
           '<div class="flex flex-wrap gap-2 mt-2">' +
@@ -172,7 +168,7 @@
           '</div>' +
           '<p class="text-xs text-stone-500 mt-2">Your suggestion is saved only in this browser. It is not yet submitted for public review or voting.</p>' +
         '</div>' +
-        '<div class="hidden mt-3 p-3 bg-sky-50 rounded-lg border border-sky-200" data-panel="opinion">' +
+        '<div hidden class="mt-3 p-3 bg-sky-50 rounded-lg border border-sky-200" data-panel="opinion">' +
           '<p class="text-xs text-stone-600 mb-2">Share your opinion about this word or its suggested alternatives.</p>' +
           '<textarea maxlength="1200" rows="3" class="field" data-input="opinion" placeholder="Write your thoughts (up to 1,200 characters)…">' + escapeHtml(opinion) + '</textarea>' +
           '<div class="flex flex-wrap items-center justify-between gap-2 mt-2">' +
@@ -202,7 +198,7 @@
   searchResults.addEventListener("click", event => {
     const button = event.target.closest("button[data-action]");
     if (!button) return;
-    const card = button.closest("[data-entry-id]");
+    const card = button.closest(".word-card");
     if (!card) return;
     const entryId = button.dataset.entryId || card.dataset.entryId;
     const action = button.dataset.action;
@@ -212,11 +208,13 @@
       return;
     }
     if (action === "toggle-improve") {
-      card.querySelector('[data-panel="improve"]').classList.toggle("hidden");
+      const panel = card.querySelector('[data-panel="improve"]');
+      panel.hidden = !panel.hidden;
       return;
     }
     if (action === "toggle-opinion") {
-      card.querySelector('[data-panel="opinion"]').classList.toggle("hidden");
+      const panel = card.querySelector('[data-panel="opinion"]');
+      panel.hidden = !panel.hidden;
       return;
     }
     if (action === "save-improve") {
@@ -241,7 +239,7 @@
     }
     if (action === "cancel-improve" || action === "cancel-opinion") {
       const panel = button.closest("[data-panel]");
-      panel.classList.add("hidden");
+      panel.hidden = true;
     }
   });
 
