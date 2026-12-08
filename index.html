@@ -1,86 +1,236 @@
 <!doctype html>
-<html lang="en">
+<html lang="te">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TeluguWords: an independently researched Telugu vocabulary and writing workspace.">
-  <title>TeluguWords — Telugu vocabulary and writing tools</title>
+  <meta name="description" content="TeluguWords — an independent workspace for Achcha Telugu vocabulary and writing.">
+  <title>అచ్చ తెలుగు · TeluguWords</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { color-scheme: light; --ink:#24221f; --muted:#6b665f; --line:#e7dfd4; --paper:#fffdf9; --accent:#8d3b20; --soft:#f7eee5; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:#f6f3ee; color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Noto Sans Telugu",sans-serif; }
-    header { background:linear-gradient(120deg,#71351f,#a34c27); color:white; padding:2.4rem 1.2rem 2rem; }
-    .wrap { width:min(920px,calc(100% - 2rem)); margin:0 auto; }
-    h1 { margin:0; font-size:clamp(2rem,6vw,3rem); line-height:1.15; letter-spacing:-.03em; }
-    header p { margin:.6rem 0 0; color:#f8e9dc; max-width:42rem; }
-    main { padding:1.5rem 0 3rem; }
-    section,.panel { background:var(--paper); border:1px solid var(--line); border-radius:1rem; padding:1.25rem; margin-bottom:1rem; box-shadow:0 3px 14px #3c26100a; }
-    h2 { font-size:1.2rem; margin:0 0 .25rem; }
-    .muted { color:var(--muted); }
-    .status { margin:.9rem 0; padding:.75rem .9rem; border-radius:.7rem; background:var(--soft); color:#63351f; }
-    .row { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center; }
-    input,textarea { width:100%; border:1px solid #cfc4b7; border-radius:.7rem; background:white; color:var(--ink); padding:.75rem .85rem; font:inherit; }
-    textarea { min-height:8rem; resize:vertical; }
-    button { border:0; border-radius:.7rem; padding:.7rem 1rem; background:var(--accent); color:white; font:inherit; font-weight:650; cursor:pointer; }
-    button:focus-visible,input:focus-visible,textarea:focus-visible { outline:3px solid #d5a77f; outline-offset:2px; }
-    .result { border-top:1px solid var(--line); padding:.85rem 0; }
-    .result:first-child { border-top:0; }
-    .candidate { margin:.8rem 0 0; padding:.75rem; border:1px solid var(--line); border-radius:.7rem; background:#fffaf4; }
-    .candidate-form { font-weight:700; font-size:1.08rem; }
-    .record-meta { color:var(--muted); font-size:.84rem; margin:.25rem 0; }
-    .record-sources,.evidence { display:flex; flex-wrap:wrap; gap:.35rem .7rem; align-items:baseline; margin-top:.4rem; }
-    .source-link { color:#754027; font-size:.82rem; text-decoration:underline; }
-    .evidence { padding:.35rem .5rem; border-left:2px solid #d8c4ad; }
-    .lemma { font-size:1.3rem; font-weight:700; }
-    .pill { display:inline-block; padding:.15rem .5rem; border-radius:999px; background:#f0e9df; color:#574536; font-size:.8rem; }
-    .token-list { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:.8rem; }
-    .token { padding:.35rem .65rem; border:1px solid var(--line); border-radius:.55rem; background:white; }
-    footer { color:var(--muted); font-size:.9rem; padding:1rem 0 2rem; }
-    @media (min-width:680px) { .two-col { display:grid; grid-template-columns:1fr 1fr; gap:1rem; } }
+    body{font-family:Inter,system-ui,sans-serif}
+    .te{font-family:'Noto Sans Telugu','Noto Sans',sans-serif}
+    .hero-banner{background:radial-gradient(circle at 12% 15%,rgba(255,220,90,.32),transparent 28%),radial-gradient(circle at 88% 85%,rgba(255,190,70,.24),transparent 30%),linear-gradient(125deg,#991b1b 0%,#c2410c 48%,#b45309 100%)}
+    .info-pill{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border:1px solid rgba(255,245,190,.7);background:rgba(255,255,255,.13);color:#fff;padding:.6rem .9rem;border-radius:9999px;font-size:.875rem;font-weight:700;transition:background .18s,transform .18s}
+    .info-pill:hover,.info-pill:focus-visible{background:rgba(255,255,255,.25);transform:translateY(-1px);outline:2px solid #fde68a;outline-offset:2px}
+    .main-choice{display:flex;align-items:center;gap:.55rem;width:100%;text-align:left;border:1px solid #fcd34d;border-radius:1rem;padding:.65rem .75rem;background:#fff;color:#7f1d1d;box-shadow:0 2px 8px rgba(120,53,15,.06);transition:all .18s}
+    .main-choice:hover{border-color:#dc2626;transform:translateY(-1px);box-shadow:0 8px 18px rgba(120,53,15,.1)}
+    .main-choice-active{background:linear-gradient(110deg,#fff7cc,#ffedd5);border:2px solid #dc2626;box-shadow:0 5px 16px rgba(185,28,28,.12)}
+    .main-choice strong{display:block;font-size:.9rem;line-height:1.45}
+    .main-choice small{display:block;margin-top:.1rem;color:#92400e;font-size:.7rem;line-height:1.3}
+    .choice-arrow{margin-left:auto;color:#b91c1c;font-size:1rem;font-weight:700}
+    .empty-state{border:1px dashed #d6b98c;background:#fffbeb;border-radius:1rem;padding:1.4rem;text-align:center;color:#78716c}
+    .field{display:block;width:100%;margin-top:.3rem;border:1px solid #d6d3d1;border-radius:.6rem;background:white;padding:.6rem .75rem;font:inherit;font-size:.9rem}
+    .field:focus{outline:2px solid #fbbf24;outline-offset:1px}
+    .panel-card{background:white;border:1px solid #e7e5e4;border-radius:1rem;padding:1rem}
+    [hidden]{display:none!important}
   </style>
 </head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>TeluguWords</h1>
-      <p>Telugu vocabulary research and writing tools — built around Telugu evidence, careful comparison and transparent review.</p>
+<body class="bg-stone-50 text-stone-800 min-h-screen">
+  <header class="hero-banner text-center text-white">
+    <div class="max-w-5xl mx-auto px-4 py-5 sm:py-6">
+      <h1 class="te text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight drop-shadow-sm">అచ్చ తెలుగు వైపు</h1>
+      <p class="te mt-2 text-sm sm:text-base text-white/90">మన మాట · మన ఎంపిక · మన తదుపరి అడుగు</p>
+      <p class="mt-1 text-xs text-white/80">TeluguWords · Independent Telugu vocabulary project</p>
     </div>
   </header>
-  <main class="wrap">
-    <div class="status" id="corpus-status" role="status" aria-live="polite">Loading the Telugu lexicon…</div>
-    <div class="two-col">
-      <section aria-labelledby="browse-title">
-        <h2 id="browse-title">Explore the vocabulary</h2>
-        <p class="muted">Search Telugu headwords, meanings or reviewed alternatives.</p>
-        <label for="lexicon-search" class="muted">Search</label>
-        <input id="lexicon-search" type="search" placeholder="తెలుగు పదం లేదా English meaning" autocomplete="off">
-        <div id="search-results" aria-live="polite" class="muted" style="margin-top:.9rem">Preparing the lexicon…</div>
-      </section>
-      <section aria-labelledby="text-title">
-        <h2 id="text-title">Explore Telugu text</h2>
-        <p class="muted">Separate Telugu-script word forms from a passage. This does not change or rewrite your text.</p>
-        <label for="text-input" class="muted">Paste Telugu text</label>
-        <textarea lang="te" id="text-input" placeholder="మీ తెలుగు వాక్యాన్ని ఇక్కడ వ్రాయండి…"></textarea>
-        <div class="row" style="margin-top:.65rem">
-          <button id="analyze-text" type="button">Find word forms</button>
-          <span id="text-status" class="muted" aria-live="polite"></span>
-        </div>
-        <div id="text-tokens" class="token-list" aria-live="polite"></div>
-      </section>
+
+  <nav class="bg-amber-50 border-b border-amber-200" aria-label="About this project">
+    <div class="max-w-5xl mx-auto px-4 py-2 flex items-center justify-center gap-2 sm:gap-3">
+      <button type="button" onclick="showInfo('what')" class="info-pill !bg-white !text-red-800 !border-amber-300 !px-3 !py-1.5 !text-xs">What is this?</button>
+      <button type="button" onclick="showInfo('why')" class="info-pill !bg-white !text-red-800 !border-amber-300 !px-3 !py-1.5 !text-xs">Why?</button>
+      <button type="button" onclick="showInfo('next')" class="info-pill !bg-white !text-red-800 !border-amber-300 !px-3 !py-1.5 !text-xs">What's next?</button>
     </div>
-    <section aria-labelledby="principles-title">
-      <h2 id="principles-title">Research principles</h2>
-      <ul>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-4 py-3 sm:py-4">
+    <section id="project-info" class="hidden mb-6 rounded-2xl border border-amber-200 bg-white p-5 sm:p-6 shadow-sm" aria-live="polite">
+      <div class="flex items-start justify-between gap-3">
+        <div><p id="project-info-kicker" class="text-xs font-bold uppercase tracking-widest text-red-700"></p><h2 id="project-info-title" class="te text-xl font-bold text-stone-900 mt-1"></h2></div>
+        <button type="button" onclick="showInfo(null)" class="rounded-full bg-yellow-100 px-3 py-1.5 text-sm font-semibold text-red-800">Close ✕</button>
+      </div>
+      <p id="project-info-copy" class="mt-3 text-sm sm:text-base leading-7 text-stone-700"></p>
+    </section>
+
+    <nav class="grid grid-cols-2 gap-2 mb-4" aria-label="Community review sections">
+      <button id="word-tab" type="button" onclick="showTab('words')" class="main-choice main-choice-active">
+        <span><strong class="te">మీకు నచ్చిన పదాన్ని ఎంచుకోండి</strong><small>Choose a word you like</small></span><span class="choice-arrow">→</span>
+      </button>
+      <button id="sentence-tab" type="button" onclick="showTab('sentences')" class="main-choice">
+        <span><strong class="te">వాక్యంలో పరిశీలించండి</strong><small>Test a word in a sentence</small></span><span class="choice-arrow">→</span>
+      </button>
+      <button id="coinage-tab" type="button" onclick="showTab('coinages')" class="main-choice">
+        <span><strong class="te">కొత్త పదాన్ని అంచనా వేయండి</strong><small>Create and assess a new word</small></span><span class="choice-arrow">→</span>
+      </button>
+      <button id="translate-tab" type="button" onclick="showTab('translate')" class="main-choice">
+        <span><strong class="te">అచ్చ తెలుగులో మళ్లీ రాయండి</strong><small>Rewrite in native Telugu</small></span><span class="choice-arrow">→</span>
+      </button>
+    </nav>
+
+    <section id="words-panel">
+      <div class="mb-5 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+        <div><h2 class="te text-xl font-bold text-stone-900">పదాల ఎంపిక</h2><p id="word-dataset-description" class="text-sm text-stone-600 mt-1">Browse the Telugu word collection. Search by Telugu word or English meaning.</p></div>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input id="lexicon-search" type="search" placeholder="తెలుగు పదం లేదా English meaning" aria-label="Search Telugu word or English meaning" class="px-3 py-2.5 text-sm border border-yellow-300 rounded-xl bg-white w-full sm:w-64" autocomplete="off">
+          <select id="category-filter" class="px-3 py-2.5 text-sm border border-yellow-300 rounded-xl bg-white w-full sm:w-auto" aria-label="Filter by category">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+      </div>
+      <div class="mb-5 text-sm text-stone-700 bg-yellow-50 border-l-4 border-red-500 rounded-r-xl px-4 py-3 shadow-sm">
+        <strong>How to use:</strong><br>
+        • Choose a reviewed Telugu alternative to cast your vote. Vote totals and your current choice will appear with each word.<br>
+        • Choose <strong>Your Opinion</strong> to comment on a word or its alternatives.<br>
+        • Use <strong>Improve</strong> to suggest another Telugu word. Community suggestions will be shown for voting only after review.
+      </div>
+      <div id="corpus-status" class="mb-4 text-sm text-stone-500" role="status" aria-live="polite">Loading the Telugu lexicon…</div>
+      <div id="search-results" class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-live="polite"></div>
+      <div class="mt-5 panel-card">
+        <h3 class="font-semibold text-stone-800">Your Opinion</h3>
+        <p class="text-sm text-stone-600 mt-1">The opinion and discussion panel will be attached to each vocabulary entry when the Telugu corpus and moderation service are ready.</p>
+        <div class="empty-state mt-3 text-sm">No Telugu word entries yet. Comments and voting are not active until reviewed Telugu entries are added.</div>
+      </div>
+      <nav id="word-pagination" class="hidden mt-7 flex items-center justify-center gap-4" aria-label="Word pages">
+        <button id="word-prev" type="button" class="rounded-lg border border-amber-300 bg-white px-5 py-2.5 text-sm font-semibold text-red-800">← Previous</button>
+        <span id="word-page-status" class="text-xs sm:text-sm text-stone-600 text-center"></span>
+        <button id="word-next" type="button" class="rounded-lg border border-amber-300 bg-white px-5 py-2.5 text-sm font-semibold text-red-800">Next →</button>
+      </nav>
+    </section>
+
+    <section id="sentences-panel" hidden>
+      <div class="mb-5">
+        <h2 class="te text-xl font-bold text-stone-900">వాక్యంలో పరిశీలన</h2>
+        <p class="text-sm text-stone-600 mt-1">Compare a sentence containing the original word with a Telugu alternative. Assess whether the meaning and natural usage fit the context.</p>
+      </div>
+      <div class="mb-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <p class="text-sm text-stone-600">Browse sentence examples by source or subject.</p>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input id="sentence-search" type="search" placeholder="Search sentence or word" class="px-3 py-2 text-sm border border-stone-300 rounded-lg bg-white">
+          <select id="source-domain-filter" class="px-3 py-2 text-sm border border-stone-300 rounded-lg bg-white">
+            <option value="all">All source domains</option>
+          </select>
+        </div>
+      </div>
+      <div id="contextual-grid" class="grid grid-cols-1 gap-4">
+        <div class="empty-state">No Telugu sentence examples have been added yet.</div>
+      </div>
+      <div class="mt-8">
+        <h3 class="text-base font-semibold mb-2">Replacement naturalness guide</h3>
+        <p class="text-xs text-stone-500 mb-3">Editorial assessments will be added only after Telugu-specific review.</p>
+        <div class="overflow-x-auto rounded-lg border border-stone-200 bg-white">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-stone-100 text-stone-600"><tr><th class="p-2">Source word</th><th class="p-2">Telugu alternative</th><th class="p-2">Status</th><th class="p-2">Context</th><th class="p-2">Notes</th></tr></thead>
+            <tbody id="naturalness-body"><tr><td colspan="5" class="p-4 text-center text-stone-500">No reviewed Telugu examples yet.</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="coinages-panel" hidden>
+      <div class="mb-5">
+        <h2 class="te text-xl font-bold text-stone-900">కొత్త పద నిర్మాణం</h2>
+        <p class="text-sm text-stone-600 mt-1">Try a proposed Telugu word and assess its meaning, structure, pronunciation and natural use. This checklist is an editorial aid, not proof of etymology.</p>
+      </div>
+      <div class="rounded-xl border border-amber-200 bg-amber-50 p-4 mb-6">
+        <h3 class="font-semibold text-stone-800 mb-2">Four review dimensions · 20 points</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-stone-700">
+          <p><strong>1. Short:</strong> Concise and easy to remember.</p>
+          <p><strong>2. Sayable:</strong> Natural Telugu sound pattern.</p>
+          <p><strong>3. Self-explaining:</strong> Components and meaning are transparent.</p>
+          <p><strong>4. Slotted:</strong> Fits Telugu grammar, inflection and compounds.</p>
+        </div>
+        <p class="text-xs text-stone-600 mt-3">A score is only a screening signal. Native origin, historical attestation and actual usage require independent evidence.</p>
+      </div>
+      <div class="bg-white border border-stone-200 rounded-xl p-4 mb-7">
+        <h3 class="font-semibold text-stone-800 mb-3">Try the scorecard</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <label class="text-xs text-stone-600">Source word<input id="coin-source" class="field te" placeholder="Sanskrit-based Telugu word"></label>
+          <label class="text-xs text-stone-600">English meaning<input id="coin-gloss" class="field" placeholder="Meaning / intended sense"></label>
+          <label class="text-xs text-stone-600 sm:col-span-2">Proposed Telugu word<input id="coin-candidate" class="field te" placeholder="Enter a proposed Telugu word"></label>
+          <label class="text-xs text-stone-600">Word construction<select id="coin-type" class="field"><option value="compound">Native compound</option><option value="revival">Attested / revived Telugu word</option><option value="loan_translation">Loan translation</option><option value="phrase">Phrase</option><option value="unknown">Not yet known</option></select></label>
+          <label class="text-xs text-stone-600">Origin of components<select id="coin-origin" class="field"><option value="unknown">Not yet verified</option><option value="native">Telugu / Dravidian evidence available</option><option value="mixed">Mixed or uncertain components</option><option value="sanskrit">Contains Sanskrit element</option><option value="loan">Contains another language loan</option></select></label>
+          <label class="text-xs text-stone-600">Historical evidence<select id="coin-evidence" class="field"><option value="none">No evidence supplied</option><option value="possible">Possible historical use — needs checking</option><option value="attested">Attested in a reliable source</option></select></label>
+          <label class="text-xs text-stone-600">Meaning fit<select id="coin-meaning-fit" class="field"><option value="uncertain">Not yet reviewed</option><option value="exact">Meaning fits well</option><option value="partial">Meaning is broader or narrower</option><option value="poor">Meaning does not fit</option></select></label>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4" id="coin-score-inputs">
+          <label class="text-xs text-stone-600">Short / concise<select class="field coin-score"><option value="5">5 · Excellent</option><option value="4">4 · Good</option><option value="3">3 · Acceptable</option><option value="2">2 · Difficult</option><option value="1">1 · Poor</option></select></label>
+          <label class="text-xs text-stone-600">Easy to say<select class="field coin-score"><option value="5">5 · Natural</option><option value="4">4 · Good</option><option value="3">3 · Acceptable</option><option value="2">2 · Awkward</option><option value="1">1 · Difficult</option></select></label>
+          <label class="text-xs text-stone-600">Meaning transparency<select class="field coin-score"><option value="5">5 · Clear</option><option value="4">4 · Mostly clear</option><option value="3">3 · Acceptable</option><option value="2">2 · Unclear</option><option value="1">1 · Opaque</option></select></label>
+          <label class="text-xs text-stone-600">Fits Telugu usage<select class="field coin-score"><option value="5">5 · Natural</option><option value="4">4 · Good</option><option value="3">3 · Acceptable</option><option value="2">2 · Awkward</option><option value="1">1 · Poor</option></select></label>
+        </div>
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <button type="button" id="coin-evaluate" class="rounded-lg bg-amber-700 text-white px-4 py-2 text-sm font-semibold">Preview score</button>
+          <button type="button" id="coin-reset" class="rounded-lg border border-stone-300 px-4 py-2 text-sm">Reset</button>
+          <span id="coin-result" class="text-sm font-semibold" aria-live="polite"></span>
+        </div>
+        <p class="text-xs text-stone-500 mt-3">This local preview is not saved or submitted. A Telugu review and evidence workflow will be added separately.</p>
+      </div>
+    </section>
+
+    <section id="translate-panel" hidden>
+      <div class="mb-4"><h2 class="te text-xl font-bold text-stone-900">అచ్చ తెలుగులో మళ్లీ రాయండి</h2></div>
+      <div class="rounded-xl border border-amber-200 bg-white p-4 sm:p-5">
+        <label for="text-input" class="block text-sm font-semibold text-stone-700 mb-2">Telugu text / తెలుగు పాఠ్యం</label>
+        <textarea lang="te" id="text-input" class="te w-full min-h-44 max-h-[32rem] rounded-xl border border-stone-300 bg-white px-3 py-3 text-base leading-8" placeholder="మీ తెలుగు వాక్యాన్ని లేదా పేరాను ఇక్కడ వ్రాయండి లేదా అతికించండి…"></textarea>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <button id="analyze-text" type="button" class="rounded-lg bg-amber-700 px-4 py-2.5 text-sm font-semibold text-white">Search in App</button>
+          <button id="clear-text" type="button" class="rounded-lg border border-stone-300 px-4 py-2.5 text-sm font-semibold text-stone-700">Clear</button>
+        </div>
+        <p id="text-status" class="mt-3 text-sm text-stone-600" aria-live="polite"></p>
+        <div id="text-tokens" class="flex flex-wrap gap-2 mt-3" aria-live="polite"></div>
+        <p class="mt-3 text-xs leading-5 text-stone-600">The current Telugu corpus is empty. Text analysis can identify Telugu-script word forms, but it cannot yet find reviewed alternatives or replace words. Your original text is not rewritten.</p>
+      </div>
+    </section>
+
+    <section class="mt-6 rounded-xl border border-amber-200 bg-white p-4">
+      <h2 class="te font-semibold text-stone-900">Telugu research principles</h2>
+      <ul class="mt-2 list-disc pl-5 text-sm leading-6 text-stone-600">
         <li>Telugu usage and Telugu sources come first.</li>
-        <li>Shared Dravidian words are welcome when Telugu usage and evidence support them.</li>
-        <li>Similarity alone does not prove cognacy; comparative evidence is labelled honestly.</li>
-        <li>Sanskrit tatsama and tadbhava forms are classified transparently and are not approved as native alternatives.</li>
-        <li>Uncertain words remain uncertain. No vocabulary or etymology is invented to fill gaps.</li>
+        <li>Shared Dravidian words are included only when Telugu usage and evidence support them.</li>
+        <li>Similarity alone does not prove cognacy.</li>
+        <li>Uncertain words remain uncertain; no vocabulary or etymology is invented to fill gaps.</li>
       </ul>
-      <p class="muted">The corpus is currently empty while independent Telugu research and source review are being prepared. This preview does not yet include community voting, AI rewriting or submission services.</p>
+      <p class="mt-2 text-xs text-stone-500">The vocabulary, voting, comments and sentence examples remain empty until Telugu-specific research and review are completed.</p>
     </section>
   </main>
-  <footer class="wrap">TeluguWords · Independent Telugu vocabulary research</footer>
+
+  <footer class="max-w-5xl mx-auto px-4 py-5 text-xs text-stone-500">TeluguWords · Independent Telugu vocabulary research</footer>
+
+  <script>
+    const panels = {words:document.getElementById('words-panel'),sentences:document.getElementById('sentences-panel'),coinages:document.getElementById('coinages-panel'),translate:document.getElementById('translate-panel')};
+    const tabs = {words:document.getElementById('word-tab'),sentences:document.getElementById('sentence-tab'),coinages:document.getElementById('coinage-tab'),translate:document.getElementById('translate-tab')};
+    function showTab(name){
+      Object.entries(panels).forEach(([key,node])=>node.hidden=key!==name);
+      Object.entries(tabs).forEach(([key,node])=>node.classList.toggle('main-choice-active',key===name));
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function showInfo(which){
+      const section=document.getElementById('project-info');
+      if(!which){section.classList.add('hidden');return;}
+      const info={
+        what:['TELUGUWORDS','What is this?','An independent Telugu vocabulary project exploring well-supported native Telugu words and wider Dravidian connections. Each entry will be researched using Telugu evidence rather than mechanically translated from Kannada.'],
+        why:['PURPOSE','Why?','To help Telugu writers discover and use natural, well-attested Telugu vocabulary while keeping word history, meaning and contemporary usage distinct. Uncertain proposals will remain clearly marked.'],
+        next:['ROADMAP',"What’s next?",'The interface is being prepared first. Telugu vocabulary, sentence examples, voting and public opinion features will be introduced only after the data, review rules and moderation services are ready.']
+      };
+      const item=info[which];document.getElementById('project-info-kicker').textContent=item[0];document.getElementById('project-info-title').textContent=item[1];document.getElementById('project-info-copy').textContent=item[2];section.classList.remove('hidden');
+    }
+    document.getElementById('clear-text').addEventListener('click',()=>{document.getElementById('text-input').value='';document.getElementById('text-status').textContent='';document.getElementById('text-tokens').replaceChildren();});
+    document.getElementById('coin-evaluate').addEventListener('click',()=>{
+      const word=document.getElementById('coin-candidate').value.trim();
+      const scores=[...document.querySelectorAll('.coin-score')].map(node=>Number(node.value));
+      const total=scores.reduce((a,b)=>a+b,0);
+      const result=document.getElementById('coin-result');
+      if(!word){result.textContent='Enter a proposed Telugu word first.';return;}
+      result.textContent='Preview score: '+total+'/20 · '+(total>=15?'Promising — still requires Telugu linguistic review.':total>=11?'Needs further review.':'Weak candidate — reconsider.'); 
+    });
+    document.getElementById('coin-reset').addEventListener('click',()=>{
+      ['coin-source','coin-gloss','coin-candidate'].forEach(id=>document.getElementById(id).value='');
+      document.querySelectorAll('.coin-score').forEach(node=>node.selectedIndex=0);
+      document.getElementById('coin-result').textContent='';
+    });
+  </script>
   <script src="./src/telugu-language.js"></script>
   <script src="./src/telugu-lexicon.js"></script>
   <script src="./src/telugu-lexicon-store.js"></script>
