@@ -3,56 +3,257 @@
 (() => {
   const status = document.getElementById("corpus-status");
   const searchInput = document.getElementById("lexicon-search");
+  const categoryFilter = document.getElementById("category-filter");
   const searchResults = document.getElementById("search-results");
   const textInput = document.getElementById("text-input");
   const analyzeButton = document.getElementById("analyze-text");
   const textStatus = document.getElementById("text-status");
   const tokenContainer = document.getElementById("text-tokens");
+  const pagination = document.getElementById("word-pagination");
+  const pageStatus = document.getElementById("word-page-status");
+  const previousButton = document.getElementById("word-prev");
+  const nextButton = document.getElementById("word-next");
+  const PAGE_SIZE = 20;
+  const STORAGE_KEY = "teluguwords-community-preview-v1";
 
   const store = window.TeluguLexiconStore.createTeluguLexiconStore();
+  let allEntries = [];
+  let currentPage = 0;
   let referenceById = new Map();
+  let communityState = readCommunityState();
 
-  const labels = {
-    dravidian: "Dravidian",
-    sanskrit_tatsama: "Sanskrit tatsama",
-    sanskrit_tadbhava: "Sanskrit tadbhava",
-    perso_arabic: "Perso-Arabic",
-    english: "English",
-    coinage: "Coinage",
-    unknown: "Unknown",
-    attested_telugu: "Attested Telugu form",
-    dravidian_cognate: "Comparative Dravidian candidate",
-    semantic_equivalent: "Semantic equivalent",
-    reconstruction: "Reconstruction",
-    unclassified: "Unclassified",
-    candidate: "Native candidate — review pending",
-    not_native: "Not classified as native",
-    uncertain: "Origin uncertain",
-    same_language_attested: "Telugu attestation",
-    cognate: "Cognate comparison",
-    dravidian_cognate: "Dravidian cognate comparison",
-    semantic_equivalent: "Semantic comparison",
-    loan: "Loan relationship",
-    coinage: "Coinage evidence",
-    reconstruction: "Reconstruction",
-    uncertain: "Uncertain relationship"
-  };
-
-  function element(tag, className, value) {
-    const node = document.createElement(tag);
-    if (className) node.className = className;
-    if (value !== undefined) node.textContent = value;
-    return node;
+  function readCommunityState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      return {
+        preferences: saved.preferences && typeof saved.preferences === "object" ? saved.preferences : {},
+        opinions: saved.opinions && typeof saved.opinions === "object" ? saved.opinions : {},
+        improvements: saved.improvements && typeof saved.improvements === "object" ? saved.improvements : {}
+      };
+    } catch {
+      return { preferences: {}, opinions: {}, improvements: {} };
+    }
   }
+
+  function saveCommunityState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(communityState));
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, ch => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[ch]);
+  }
+
+  function getChoiceLabel(entry, choiceId) {
+    if (choiceId === "primary") return entry.lemma;
+    const candidate = (entry.candidates || []).find(item => item.id === choiceId);
+    return candidate ? candidate.form : "";
+  }
+
+  function populateCategories() {
+    if (!categoryFilter) return;
+    const categories = [...new Set(allEntries.map(entry => entry.category).filter(Boolean))].sort();
+    categoryFilter.replaceChildren(new Option("All categories", "all"));
+    categories.forEach(category => categoryFilter.add(new Option(category, category)));
+  }
+
+  function getFilteredEntries() {
+    const query = String(searchInput.value || "").normalize("NFC").trim().toLocaleLowerCase();
+    const category = categoryFilter ? categoryFilter.value : "all";
+    return allEntries.filter(entry => {
+      if (category !== "all" && entry.category !== category) return false;
+      if (!query) return true;
+      const searchable = [
+        entry.lemma, entry.gloss, entry.category, entry.sourceWordAsSupplied,
+        entry.transliteration, ...(entry.candidates || []).map(item => item.form)
+      ].join(" ").normalize("NFC").toLocaleLowerCase();
+      return searchable.includes(query);
+    });
+  }
+
+  function renderEntries() {
+    const filtered = getFilteredEntries();
+    const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    currentPage = Math.min(currentPage, pageCount - 1);
+    const startIndex = currentPage * PAGE_SIZE;
+    const pageEntries = filtered.slice(startIndex, startIndex + PAGE_SIZE);
+
+    searchResults.replaceChildren();
+    if (!pageEntries.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state col-span-full";
+      empty.textContent = searchInput.value.trim()
+        ? "No matching Telugu pilot entries. Try another word or meaning."
+        : "No Telugu entries are available in this category.";
+      searchResults.append(empty);
+    }
+
+    pageEntries.forEach(entry => searchResults.append(renderEntryCard(entry)));
+
+    const start = filtered.length ? startIndex + 1 : 0;
+    const end = Math.min(startIndex + PAGE_SIZE, filtered.length);
+    const stats = document.getElementById("word-stats");
+    if (stats) stats.textContent = filtered.length
+      ? "Showing " + start + "–" + end + " of " + filtered.length + " entries · " + allEntries.length + " pilot entries in the unified list"
+      : "0 entries found";
+    if (pagination) pagination.classList.toggle("hidden", filtered.length <= PAGE_SIZE);
+    if (pageStatus) pageStatus.textContent = filtered.length
+      ? "Showing " + start + "–" + end + " of " + filtered.length + " words · Page " + (currentPage + 1) + " of " + pageCount
+      : "No entries to display";
+    if (previousButton) previousButton.disabled = currentPage === 0;
+    if (nextButton) nextButton.disabled = currentPage >= pageCount - 1;
+  }
+
+  function renderEntryCard(entry) {
+    const card = document.createElement("article");
+    card.className = "word-card bg-white border border-amber-200 rounded-2xl p-5 shadow-sm hover:shadow-md transition-shadow";
+    card.dataset.entryId = entry.id;
+
+    const selected = communityState.preferences[entry.id];
+    const choices = [
+      { id: "primary", form: entry.lemma, label: "Primary Telugu form" },
+      ...(entry.candidates || []).map(candidate => ({
+        id: candidate.id, form: candidate.form, label: "Alternative Telugu form"
+      }))
+    ];
+
+    const candidateButtons = choices.map(choice => {
+      const active = selected === choice.id;
+      return '<button type="button" class="preference-choice ' +
+        (active ? "preference-choice-active" : "") +
+        '" data-action="preference" data-entry-id="' + escapeHtml(entry.id) +
+        '" data-choice-id="' + escapeHtml(choice.id) + '" aria-pressed="' + active + '">' +
+        '<span class="te text-base font-semibold">' + escapeHtml(choice.form) + '</span>' +
+        '<span class="choice-meta">' + escapeHtml(choice.label) + (active ? " · Your preference" : " · Select") + '</span>' +
+        '</button>';
+    }).join("");
+
+    const opinion = communityState.opinions[entry.id] || "";
+    const improvement = communityState.improvements[entry.id] || "";
+    const hasCommunityDraft = Boolean(opinion || improvement);
+
+    card.innerHTML =
+      '<div class="flex items-start justify-between gap-2 mb-3">' +
+        '<span class="text-xs font-bold uppercase tracking-wide text-red-800 bg-yellow-100 px-2 py-1 rounded-full">' + escapeHtml(entry.category || "Uncategorised") + '</span>' +
+        '<span class="text-xs text-stone-400">Review pending</span>' +
+      '</div>' +
+      '<div class="mb-3">' +
+        '<p class="text-xs font-semibold text-red-700 mb-0.5">Primary Telugu form · పరిశీలనలో ఉంది</p>' +
+        '<p class="te text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.lemma) + '</p>' +
+        '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
+        (entry.sourceWordAsSupplied ? '<p class="text-xs text-stone-500 mt-2">Source word / loanword (as supplied): <span class="font-medium">' + escapeHtml(entry.sourceWordAsSupplied) + '</span></p>' : '') +
+        (entry.transliteration ? '<p class="text-xs text-stone-500 mt-1">Transliteration: ' + escapeHtml(entry.transliteration) + '</p>' : '') +
+      '</div>' +
+      '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
+        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu alternatives · సూచించిన తెలుగు రూపాలు</h3>' +
+        (choices.length > 1 ? '<div class="flex flex-col gap-2">' + candidateButtons + '</div>' :
+          '<p class="text-sm text-stone-500">No alternative form supplied in this record yet.</p>') +
+      '</section>' +
+      '<div class="mt-3 rounded-lg border border-orange-200 bg-orange-50 px-3 py-2 text-xs text-orange-900">' +
+        'All imported forms and alternatives are unverified. Selecting a form records only your preference on this device; it is not a public vote and does not certify the word as native Telugu.' +
+      '</div>' +
+      '<div class="mt-3 pt-3 border-t border-stone-100">' +
+        '<p class="text-xs text-stone-500 mb-2">Choose one option for this word · you can change your preference</p>' +
+        '<div class="flex flex-wrap items-center gap-x-5 gap-y-2">' +
+          '<button type="button" data-action="toggle-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-amber-700 hover:text-amber-900">Improve</button>' +
+          '<button type="button" data-action="toggle-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-sky-700 hover:text-sky-900">Your Opinions' + (hasCommunityDraft ? " · saved on this device" : "") + '</button>' +
+        '</div>' +
+        '<div class="hidden mt-3 p-3 bg-stone-50 rounded-lg border border-stone-200" data-panel="improve">' +
+          '<label class="block text-xs text-stone-600 mb-1">Suggest another Telugu form</label>' +
+          '<input type="text" maxlength="120" class="field te" data-input="improve" value="' + escapeHtml(improvement) + '" placeholder="మీ సూచించిన తెలుగు పదం…">' +
+          '<div class="flex flex-wrap gap-2 mt-2">' +
+            '<button type="button" data-action="save-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-amber-600 text-white">Save suggestion draft</button>' +
+            '<button type="button" data-action="cancel-improve" class="px-4 py-1.5 text-sm rounded-lg border border-stone-300">Cancel</button>' +
+          '</div>' +
+          '<p class="text-xs text-stone-500 mt-2">Saved locally for this prototype. It is not submitted for public review or voting.</p>' +
+        '</div>' +
+        '<div class="hidden mt-3 p-3 bg-sky-50 rounded-lg border border-sky-200" data-panel="opinion">' +
+          '<p class="text-xs text-stone-600 mb-2">Share your opinion about this word or its alternatives.</p>' +
+          '<textarea maxlength="1200" rows="3" class="field" data-input="opinion" placeholder="Write your opinion (up to 1,200 characters)…">' + escapeHtml(opinion) + '</textarea>' +
+          '<div class="flex flex-wrap items-center justify-between gap-2 mt-2">' +
+            '<span class="text-xs text-stone-500">Your note stays in this browser on this device.</span>' +
+            '<div class="flex items-center gap-2">' +
+              '<button type="button" data-action="save-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-sky-700 text-white">Save opinion</button>' +
+              '<button type="button" data-action="cancel-opinion" class="px-4 py-1.5 text-sm rounded-lg border border-stone-300">Cancel</button>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    return card;
+  }
+
+  function savePreference(entryId, choiceId) {
+    const entry = allEntries.find(item => item.id === entryId);
+    if (!entry || !getChoiceLabel(entry, choiceId)) return;
+    communityState.preferences[entryId] = choiceId;
+    if (!saveCommunityState()) {
+      status.textContent = "Your browser could not save this preference. Check local storage settings.";
+      return;
+    }
+    renderEntries();
+  }
+
+  searchResults.addEventListener("click", event => {
+    const button = event.target.closest("button[data-action]");
+    if (!button) return;
+    const card = button.closest("[data-entry-id]");
+    if (!card) return;
+    const entryId = button.dataset.entryId || card.dataset.entryId;
+    const action = button.dataset.action;
+
+    if (action === "preference") {
+      savePreference(entryId, button.dataset.choiceId);
+      return;
+    }
+    if (action === "toggle-improve") {
+      card.querySelector('[data-panel="improve"]').classList.toggle("hidden");
+      return;
+    }
+    if (action === "toggle-opinion") {
+      card.querySelector('[data-panel="opinion"]').classList.toggle("hidden");
+      return;
+    }
+    if (action === "save-improve") {
+      const value = card.querySelector('[data-input="improve"]').value.trim();
+      if (!value) { card.querySelector('[data-input="improve"]').focus(); return; }
+      communityState.improvements[entryId] = value;
+      if (saveCommunityState()) {
+        status.textContent = "Suggestion draft saved on this device. It has not been submitted for public review.";
+        renderEntries();
+      }
+      return;
+    }
+    if (action === "save-opinion") {
+      const value = card.querySelector('[data-input="opinion"]').value.trim();
+      if (!value) { card.querySelector('[data-input="opinion"]').focus(); return; }
+      communityState.opinions[entryId] = value;
+      if (saveCommunityState()) {
+        status.textContent = "Your opinion has been saved on this device only.";
+        renderEntries();
+      }
+      return;
+    }
+    if (action === "cancel-improve" || action === "cancel-opinion") {
+      const panel = button.closest("[data-panel]");
+      panel.classList.add("hidden");
+    }
+  });
 
   function addReferences(parent, ids) {
     for (const id of [...new Set(ids || [])]) {
       const reference = referenceById.get(id);
       if (!reference) continue;
       const title = reference.title + (reference.locator ? " · " + reference.locator : "");
-      const node = reference.url
-        ? element("a", "source-link", title)
-        : element("span", "source-link", title);
+      const node = document.createElement(reference.url ? "a" : "span");
+      node.className = "source-link";
+      node.textContent = title;
       if (reference.url) {
         node.href = reference.url;
         node.target = "_blank";
@@ -62,72 +263,9 @@
     }
   }
 
-  function renderEntries(entries, query) {
-    searchResults.replaceChildren();
-    if (!entries.length) {
-      searchResults.textContent = query
-        ? "No matching entries. The research corpus is still being prepared."
-        : "No vocabulary entries have been published yet.";
-      return;
-    }
-    for (const entry of entries) {
-      const card = element("article", "result");
-      card.append(element("div", "lemma", entry.lemma));
-      card.append(element("p", "muted", entry.gloss));
-      if (entry.sourceWordAsSupplied) card.append(element("p", "record-meta", "CSV source-word field (as supplied): " + entry.sourceWordAsSupplied));
-      if (entry.transliteration) card.append(element("p", "record-meta", "Transliteration: " + entry.transliteration));
-      card.append(element("p", "record-meta", "Primary Telugu form: needs linguistic review · origin not yet established"));
-      card.append(element("span", "pill", entry.category));
-      if (entry.etymology?.classification) {
-        card.append(element("p", "record-meta", "Entry origin: " + (labels[entry.etymology.classification] || entry.etymology.classification)));
-      }
-      if (entry.sourceRefs?.length) {
-        const sources = element("div", "record-sources");
-        sources.append(element("span", "record-meta", "Entry sources:"));
-        addReferences(sources, entry.sourceRefs);
-        card.append(sources);
-      }
-
-      for (const candidate of entry.candidates || []) {
-        const section = element("section", "candidate");
-        section.append(element("div", "candidate-form", candidate.form));
-        section.append(element("p", "record-meta",
-          [labels[candidate.kind] || candidate.kind, candidate.reviewStatus, labels[candidate.nativeStatus] || candidate.nativeStatus]
-            .filter(Boolean).join(" · ")));
-        if (candidate.etymologyClassification) {
-          section.append(element("p", "record-meta", "Candidate origin: " + (labels[candidate.etymologyClassification] || candidate.etymologyClassification)));
-        }
-        for (const evidence of candidate.evidence || []) {
-          const evidenceBlock = element("div", "evidence");
-          evidenceBlock.append(element("p", "record-meta",
-            [evidence.language, evidence.form, labels[evidence.relationship] || evidence.relationship, evidence.status]
-              .filter(Boolean).join(" · ")));
-          addReferences(evidenceBlock, evidence.sourceRefs);
-          section.append(evidenceBlock);
-        }
-        card.append(section);
-      }
-      if (entry.nonTeluguScriptAlternativeValues?.length) {
-        card.append(element("p", "record-meta", "Not loaded as Telugu alternatives because the CSV value contains another script: " + entry.nonTeluguScriptAlternativeValues.join(" / ")));
-      }
-      searchResults.append(card);
-    }
-  }
-
-  async function refreshSearch() {
-    try {
-      const query = searchInput.value;
-      const matches = await store.search(query);
-      renderEntries(matches, query.trim());
-    } catch (error) {
-      searchResults.textContent = error.message || "The Telugu lexicon could not be loaded.";
-    }
-  }
-
   async function analyzeText() {
     tokenContainer.replaceChildren();
-    const text = textInput.value;
-    const tokens = window.TeluguLanguage.tokenizeTelugu(text);
+    const tokens = window.TeluguLanguage.tokenizeTelugu(textInput.value);
     if (!tokens.length) {
       textStatus.textContent = "No Telugu-script word forms found.";
       return;
@@ -136,24 +274,38 @@
     textStatus.textContent = unique.length + " distinct Telugu-script forms found.";
     for (const token of unique) {
       const matches = await store.search(token);
-      const chip = element("span", "token", token + (matches.length ? " · found in corpus" : " · not yet indexed"));
+      const chip = document.createElement("span");
+      chip.className = "token";
+      chip.textContent = token + (matches.length ? " · found in pilot corpus" : " · not yet indexed");
       tokenContainer.append(chip);
     }
-    if (store.getSnapshot().entryCount === 0) {
-      textStatus.textContent += " The lexicon is empty, so no word can be verified yet.";
-    }
+    textStatus.textContent += " Corpus matches are not linguistic verification.";
   }
 
-  searchInput.addEventListener("input", refreshSearch);
+  searchInput.addEventListener("input", () => { currentPage = 0; renderEntries(); });
+  categoryFilter.addEventListener("change", () => { currentPage = 0; renderEntries(); });
+  previousButton.addEventListener("click", () => {
+    currentPage = Math.max(0, currentPage - 1);
+    renderEntries();
+    document.getElementById("words-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  nextButton.addEventListener("click", () => {
+    currentPage += 1;
+    renderEntries();
+    document.getElementById("words-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   analyzeButton.addEventListener("click", analyzeText);
 
   store.load().then(async snapshot => {
+    allEntries = snapshot.entries;
     const references = await store.getReferences();
     referenceById = new Map(references.map(reference => [reference.id, reference]));
-    status.textContent = "Telugu lexicon loaded · " + snapshot.entryCount + " pilot entries · " + snapshot.pendingCount + " rows awaiting script or primary-form review · all imported forms remain unreviewed";
-    refreshSearch();
+    populateCategories();
+    status.textContent = snapshot.entryCount + " Telugu pilot entries loaded · " + snapshot.pendingCount +
+      " rows held for review. All imported forms remain unverified; community voting and public submissions are not connected yet.";
+    renderEntries();
   }).catch(error => {
     status.textContent = error.message || "Telugu lexicon unavailable.";
-    searchResults.textContent = "The application did not fall back to any other language dataset.";
+    searchResults.textContent = "The Telugu lexicon could not be loaded. No other language dataset was used as a fallback.";
   });
 })();
