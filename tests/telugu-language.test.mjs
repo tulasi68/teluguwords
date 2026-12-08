@@ -18,6 +18,11 @@ test("rejects empty, non-Telugu, and Kannada-script input", () => {
   assert.deepEqual(language.validateTeluguText("తెలుగు ಕನ್ನಡ"), { valid: false, reason: "contains_kannada_script" });
 });
 
+test("rejects mixed Telugu with Tamil, Sinhala or Devanagari script", () => {
+  assert.deepEqual(language.validateTeluguText("తేන්పు"), { valid: false, reason: "contains_non_telugu_script" });
+  assert.deepEqual(language.validateTeluguText("తెలుగు தமிழ்"), { valid: false, reason: "contains_non_telugu_script" });
+});
+
 test("allows punctuation, digits, and spaces alongside Telugu", () => {
   assert.deepEqual(language.validateTeluguText("తెలుగు 123!"), { valid: true, reason: null });
 });
