@@ -117,6 +117,6 @@ function createTeluguLexiconStore(options = {}) {
   return { load, search, getById, getReferences, getSnapshot };
 }
 
-const api = { createTeluguLexiconStore };
-if (typeof module !== "undefined" && module.exports) module.exports = api;
-else if (typeof globalThis !== "undefined") globalThis.TeluguLexiconStore = api;
+const teluguLexiconStoreApi = { createTeluguLexiconStore };
+if (typeof module !== "undefined" && module.exports) module.exports = teluguLexiconStoreApi;
+else if (typeof globalThis !== "undefined") globalThis.TeluguLexiconStore = teluguLexiconStoreApi;
