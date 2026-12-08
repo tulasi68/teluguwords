@@ -149,7 +149,7 @@
         '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
       '</div>' +
       '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
-        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu alternatives · సూచించిన తెలుగు ಪರ್ಯಾಯాలు</h3>' +
+        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu alternatives · సూచించిన తెలుగు పర్యాయాలు</h3>' +
         (choices.length > 1 ? '<div class="flex flex-col gap-2">' + candidateButtons + '</div>' :
           '<p class="text-sm text-stone-500">No Telugu alternative has been supplied for this entry yet. A native equivalent still needs to be researched and reviewed.</p>') +
       '</section>' +
