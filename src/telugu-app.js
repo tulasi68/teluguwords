@@ -144,9 +144,9 @@
         '<span class="text-xs text-stone-400">Review pending</span>' +
       '</div>' +
       '<div class="mb-3">' +
-        '<p class="text-xs font-semibold text-red-700 mb-0.5">Word used in Kannada</p>
-        <p class="text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.sourceWordAsSupplied || "—") + '</p>
-        <p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
+        '<p class="text-xs font-semibold text-red-700 mb-0.5">Word used in Kannada</p>' +
+        '<p class="text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.sourceWordAsSupplied || "—") + '</p>' +
+        '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
       '</div>' +
       '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
         '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu Alternatives</h3>' +
