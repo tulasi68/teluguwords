@@ -25,6 +25,14 @@
     .field{display:block;width:100%;margin-top:.3rem;border:1px solid #d6d3d1;border-radius:.6rem;background:white;padding:.6rem .75rem;font:inherit;font-size:.9rem}
     .field:focus{outline:2px solid #fbbf24;outline-offset:1px}
     .panel-card{background:white;border:1px solid #e7e5e4;border-radius:1rem;padding:1rem}
+    .word-card{min-width:0;display:flex;flex-direction:column}
+    .preference-choice{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;width:100%;text-align:left;border:1px solid #fcd34d;border-radius:.65rem;padding:.6rem .75rem;background:#fff;color:#7f1d1d;transition:all .15s}
+    .preference-choice:hover{border-color:#dc2626;background:#fffdf5}
+    .preference-choice-active{border:2px solid #15803d;background:#dcfce7;color:#14532d}
+    .choice-meta{font-size:.68rem;color:#78716c}
+    .preference-choice-active .choice-meta{color:#166534}
+    .word-card .field{display:block;width:100%;margin-top:.3rem;border:1px solid #d6d3d1;border-radius:.6rem;background:white;padding:.6rem .75rem;font:inherit;font-size:.9rem}
+    .word-card .field:focus{outline:2px solid #fbbf24;outline-offset:1px}
     [hidden]{display:none!important}
   </style>
 </head>
@@ -81,16 +89,17 @@
       </div>
       <div class="mb-5 text-sm text-stone-700 bg-yellow-50 border-l-4 border-red-500 rounded-r-xl px-4 py-3 shadow-sm">
         <strong>How to use:</strong><br>
-        • Choose a reviewed Telugu alternative to cast your vote. Vote totals and your current choice will appear with each word.<br>
-        • Choose <strong>Your Opinion</strong> to comment on a word or its alternatives.<br>
-        • Use <strong>Improve</strong> to suggest another Telugu word. Community suggestions will be shown for voting only after review.
+        • Choose a Telugu form to record your preference. You can change your selection at any time.<br>
+        • Click <strong>Your Opinions</strong> to save a comment about the word or its alternatives.<br>
+        • Click <strong>Improve</strong> to save a proposed replacement for later review.<br>
+        • These are local preview interactions for now. Public voting, shared vote totals and community submissions require a separate Telugu moderation service.
       </div>
-      <div id="corpus-status" class="mb-4 text-sm text-stone-500" role="status" aria-live="polite">Loading the Telugu pilot lexicon…</div>
+      <div id="corpus-status" class="mb-2 text-sm text-stone-500" role="status" aria-live="polite">Loading the Telugu pilot lexicon…</div>
+      <div id="word-stats" class="mb-4 text-sm text-stone-500" aria-live="polite"></div>
       <div id="search-results" class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-live="polite"></div>
       <div class="mt-5 panel-card">
-        <h3 class="font-semibold text-stone-800">Your Opinion</h3>
-        <p class="text-sm text-stone-600 mt-1">The opinion and discussion panel will be attached to each vocabulary entry when the Telugu corpus and moderation service are ready.</p>
-        <div class="empty-state mt-3 text-sm">Pilot entries are displayed above for research. Comments and voting are not active; every imported Telugu form and alternative still requires independent linguistic review.</div>
+        <h3 class="te font-semibold text-stone-800">మీ అభిప్రాయాలు · Your Opinions</h3>
+        <p class="text-sm text-stone-600 mt-1">Each word card has its own opinion and improvement panel, so feedback stays attached to the word being discussed. In this first interface release, notes and preferences are stored only in this browser.</p>
       </div>
       <nav id="word-pagination" class="hidden mt-7 flex items-center justify-center gap-4" aria-label="Word pages">
         <button id="word-prev" type="button" class="rounded-lg border border-amber-300 bg-white px-5 py-2.5 text-sm font-semibold text-red-800">← Previous</button>
@@ -192,7 +201,7 @@
         <li>Similarity alone does not prove cognacy.</li>
         <li>Uncertain words remain uncertain; no vocabulary or etymology is invented to fill gaps.</li>
       </ul>
-      <p class="mt-2 text-xs text-stone-500">The imported pilot vocabulary is available for inspection but remains unreviewed. Voting, comments and sentence examples will be enabled only after Telugu-specific research and review are completed.</p>
+      <p class="mt-2 text-xs text-stone-500">The imported pilot vocabulary is available for inspection but remains unreviewed. Public vote totals, shared opinions and suggestion moderation will be connected after Telugu-specific review rules and a separate moderation service are implemented.</p>
     </section>
   </main>
 
