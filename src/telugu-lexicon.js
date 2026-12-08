@@ -67,6 +67,6 @@ function validateTeluguEntry(entry) {
   return { valid: errors.length === 0, errors };
 }
 
-const api = { LANGUAGE_CODES: [...LANGUAGE_CODES], ETYMOLOGY_CLASSES: [...ETYMOLOGY_CLASSES], validateEvidence, validateTeluguEntry };
-if (typeof module !== "undefined" && module.exports) module.exports = api;
-else if (typeof globalThis !== "undefined") globalThis.TeluguLexiconModel = api;
+const teluguLexiconModelApi = { LANGUAGE_CODES: [...LANGUAGE_CODES], ETYMOLOGY_CLASSES: [...ETYMOLOGY_CLASSES], validateEvidence, validateTeluguEntry };
+if (typeof module !== "undefined" && module.exports) module.exports = teluguLexiconModelApi;
+else if (typeof globalThis !== "undefined") globalThis.TeluguLexiconModel = teluguLexiconModelApi;
