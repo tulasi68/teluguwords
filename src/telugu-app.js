@@ -150,7 +150,7 @@
   store.load().then(async snapshot => {
     const references = await store.getReferences();
     referenceById = new Map(references.map(reference => [reference.id, reference]));
-    status.textContent = "Telugu lexicon loaded · " + snapshot.entryCount + " pilot entries · " + snapshot.pendingCount + " rows awaiting a primary Telugu form · all imported forms remain unreviewed";
+    status.textContent = "Telugu lexicon loaded · " + snapshot.entryCount + " pilot entries · " + snapshot.pendingCount + " rows awaiting script or primary-form review · all imported forms remain unreviewed";
     refreshSearch();
   }).catch(error => {
     status.textContent = error.message || "Telugu lexicon unavailable.";
