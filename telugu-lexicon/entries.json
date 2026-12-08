@@ -954,30 +954,6 @@
     }
   },
   {
-    "id": "pilot-033",
-    "lemma": "తేන්పు",
-    "gloss": "South / southern",
-    "category": "Pilot import · category pending",
-    "etymology": {
-      "classification": "unknown",
-      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
-    },
-    "sourceRefs": [],
-    "candidates": [],
-    "sourceWordAsSupplied": "ದಕ್ಷಿಣ",
-    "transliteration": "tenpu",
-    "primaryCandidateReviewStatus": "needs_review",
-    "primaryCandidateNativeStatus": "uncertain",
-    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
-    "referenceData": {
-      "primaryAchchaKannada": "ತೆಂಕಣ",
-      "alternativeNativeKannada": "ತೆಂಕಣ / ದಕ್ಷಿಣ"
-    },
-    "nonTeluguScriptAlternativeValues": [
-      "தெంకణ"
-    ]
-  },
-  {
     "id": "pilot-034",
     "lemma": "మూడు",
     "gloss": "East",
