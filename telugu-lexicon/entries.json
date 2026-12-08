@@ -1,1 +1,2633 @@
-[]
+[
+  {
+    "id": "pilot-001",
+    "lemma": "పాలు",
+    "gloss": "Milk",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಕ್ಷೀರ",
+    "transliteration": "paalu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಾಲು",
+      "alternativeNativeKannada": "ಹಾಲು"
+    }
+  },
+  {
+    "id": "pilot-002",
+    "lemma": "పాము",
+    "gloss": "Snake",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಸರ್ಪ / ನಾಗ",
+    "transliteration": "paamu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಾವು",
+      "alternativeNativeKannada": "ಹಾವು"
+    }
+  },
+  {
+    "id": "pilot-003",
+    "lemma": "చెట్టు",
+    "gloss": "Tree",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-003-alt-01",
+        "form": "మ్రాను",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವೃಕ್ಷ",
+    "transliteration": "chettu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮರ / ಗಿಡ",
+      "alternativeNativeKannada": "ಮರ / ಗಿಡ"
+    }
+  },
+  {
+    "id": "pilot-004",
+    "lemma": "ఇల్లు",
+    "gloss": "Building / hall / mansion",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-004-alt-01",
+        "form": "కొట్టము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಭವನ",
+    "transliteration": "illu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮನೆ / ಕಟ್ಟಡ / ಅರಮನೆ",
+      "alternativeNativeKannada": "ಮನೆ / ಕಟ್ಟಡ / ಅರಮನೆ"
+    }
+  },
+  {
+    "id": "pilot-005",
+    "lemma": "నీరు",
+    "gloss": "Water",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-005-alt-01",
+        "form": "ఏరు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-005-alt-02",
+        "form": "నీళ్ళు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಜಲ",
+    "transliteration": "neeru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೀರು",
+      "alternativeNativeKannada": "ನೀರು"
+    }
+  },
+  {
+    "id": "pilot-006",
+    "lemma": "పువ్వు",
+    "gloss": "Flower",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-006-alt-01",
+        "form": "విరి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪುಷ್ಪ",
+    "transliteration": "puvvu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೂವು / ಅಲರು / ಮಲರು",
+      "alternativeNativeKannada": "ಹೂವು / ಅಲರು / ಮಲರು"
+    }
+  },
+  {
+    "id": "pilot-008",
+    "lemma": "బట్ట",
+    "gloss": "Cloth / Clothes",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-008-alt-01",
+        "form": "చీర",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-008-alt-02",
+        "form": "దుస్తులు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವಸ್ತ್ರ",
+    "transliteration": "batta",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬಟ್ಟೆ / ಉಡುಪು / ಉಡುಗೆ / ಸೀರೆ",
+      "alternativeNativeKannada": "ಬಟ್ಟೆ / ಉಡುಪು / ಉಡುಗೆ / ಸೀರೆ"
+    }
+  },
+  {
+    "id": "pilot-009",
+    "lemma": "కూడు",
+    "gloss": "Meal / Food",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-009-alt-01",
+        "form": "తిండి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಭೋಜನ",
+    "transliteration": "koodu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಊಟ / ತಿಂಡಿ / ಕೂಳು / ತಿನಿಸು",
+      "alternativeNativeKannada": "ಊಟ / ತಿಂಡಿ / ಕೂಳು / ತಿನಿಸು"
+    }
+  },
+  {
+    "id": "pilot-010",
+    "lemma": "ఊరు",
+    "gloss": "Village",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-010-alt-01",
+        "form": "పల్లె",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಗ್ರಾಮ",
+    "transliteration": "ooru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಳ್ಳಿ",
+      "alternativeNativeKannada": "ಹಳ್ಳಿ / ಊರು, ಪಳ್ಳಿ"
+    }
+  },
+  {
+    "id": "pilot-011",
+    "lemma": "వెలుగు",
+    "gloss": "Lamp / Light",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-011-alt-01",
+        "form": "ప్రమిద",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ದೀಪ",
+    "transliteration": "velugu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಸೊಡರು / ಹಣತೆ / ದೀವಟಿಗೆ / ಬೆಳಕು",
+      "alternativeNativeKannada": "ಸೊಡರು / ಹಣತೆ / ದೀವಟಿಗೆ / ಬೆಳಕು"
+    }
+  },
+  {
+    "id": "pilot-012",
+    "lemma": "దారి",
+    "gloss": "Path / Road",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-012-alt-01",
+        "form": "తోవ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-012-alt-02",
+        "form": "బాట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮಾರ್ಗ",
+    "transliteration": "daari",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ದಾರಿ / ಹಾದಿ / ಬೀದಿ / ಓಣಿ",
+      "alternativeNativeKannada": "ದಾರಿ / ಹಾದಿ / ಬೀದಿ / ಓಣಿ"
+    }
+  },
+  {
+    "id": "pilot-013",
+    "lemma": "ఎండ",
+    "gloss": "Sun",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-013-alt-01",
+        "form": "రవి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸೂರ್ಯ",
+    "transliteration": "enda",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೇಸರ",
+      "alternativeNativeKannada": "ಹೊತ್ತು / ಸೂರ್ಯ"
+    }
+  },
+  {
+    "id": "pilot-014",
+    "lemma": "రేయి",
+    "gloss": "Night",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-014-alt-01",
+        "form": "ఇరులు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-014-alt-02",
+        "form": "చీకటి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ರಾತ್ರಿ",
+    "transliteration": "reyi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಇರುಳು / ಕತ್ತಲು",
+      "alternativeNativeKannada": "ಇರುಳು / ಕತ್ತಲು"
+    }
+  },
+  {
+    "id": "pilot-015",
+    "lemma": "మంట",
+    "gloss": "Fire",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-015-alt-01",
+        "form": "నిప్పు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-015-alt-02",
+        "form": "కగడ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಅಗ್ನಿ",
+    "transliteration": "manta",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬೆಂಕಿ / ಕಿಚ್ಚು",
+      "alternativeNativeKannada": "ಬೆಂಕಿ / ಕಿಚ್ಚು"
+    }
+  },
+  {
+    "id": "pilot-016",
+    "lemma": "నినువు",
+    "gloss": "Sky",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-016-alt-01",
+        "form": "బాన",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಆಕಾಶ",
+    "transliteration": "ninuvu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಆಗಸ / ಬಾನು",
+      "alternativeNativeKannada": "ಆಗಸ / ಬಾನು"
+    }
+  },
+  {
+    "id": "pilot-017",
+    "lemma": "నేల",
+    "gloss": "Earth / Ground",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-017-alt-01",
+        "form": "మన్ను",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಭೂಮಿ",
+    "transliteration": "nela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೆಲ / ಮಣ್ಣು / ಇಳೆ",
+      "alternativeNativeKannada": "ನೆಲ / ಮಣ್ಣು / ಇಳೆ"
+    }
+  },
+  {
+    "id": "pilot-018",
+    "lemma": "గాలి",
+    "gloss": "Wind / Air",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-018-alt-01",
+        "form": "తెန်းగాలి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವಾಯು",
+    "transliteration": "gaali",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಗಾಳಿ",
+      "alternativeNativeKannada": "ಗಾಳಿ / ತಂಗಾಳಿ"
+    }
+  },
+  {
+    "id": "pilot-019",
+    "lemma": "వాన",
+    "gloss": "Rain",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-019-alt-01",
+        "form": "జల్లు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವರ್ಷ",
+    "transliteration": "vaana",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮಳೆ / ಸೋನೆ",
+      "alternativeNativeKannada": "ವರುಷ / ಒಂದು ಸುತ್ತಿನ ಕಾಲ"
+    }
+  },
+  {
+    "id": "pilot-020",
+    "lemma": "కొండ",
+    "gloss": "Mountain / Hill",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-020-alt-01",
+        "form": "మల",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪರ್ವತ",
+    "transliteration": "konda",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬೆಟ್ಟ / ಮಲೆ",
+      "alternativeNativeKannada": "ಬೆಟ್ಟ / ಮಲೆ"
+    }
+  },
+  {
+    "id": "pilot-021",
+    "lemma": "అడవి",
+    "gloss": "Forest",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಅರಣ್ಯ / ವನ",
+    "transliteration": "adavi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಾಡು",
+      "alternativeNativeKannada": "ಕಾಡು"
+    }
+  },
+  {
+    "id": "pilot-022",
+    "lemma": "చేయి",
+    "gloss": "Hand",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-022-alt-01",
+        "form": "కేలు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಹಸ್ತ",
+    "transliteration": "cheyi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕೈ",
+      "alternativeNativeKannada": "ಕೈ"
+    }
+  },
+  {
+    "id": "pilot-023",
+    "lemma": "కన్ను",
+    "gloss": "Eye",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-023-alt-01",
+        "form": "అవురు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನಯನ / ನೇತ್ರ / ಅಕ್ಷಿ",
+    "transliteration": "kannu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಣ್ಣು",
+      "alternativeNativeKannada": "ಕಣ್ಣು"
+    }
+  },
+  {
+    "id": "pilot-024",
+    "lemma": "తల",
+    "gloss": "Head / top",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-024-alt-01",
+        "form": "మొదులు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಶಿರ",
+    "transliteration": "thala",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತಲೆ / ನೆತ್ತಿ",
+      "alternativeNativeKannada": "ತಲೆ / ನೆತ್ತಿ"
+    }
+  },
+  {
+    "id": "pilot-025",
+    "lemma": "పళ్ళు",
+    "gloss": "Tooth",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-025-alt-01",
+        "form": "పన్ను",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ದಂತ",
+    "transliteration": "pallu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಲ್ಲು",
+      "alternativeNativeKannada": "ಹಲ್ಲು"
+    }
+  },
+  {
+    "id": "pilot-026",
+    "lemma": "కాలు",
+    "gloss": "Leg / Foot",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-026-alt-01",
+        "form": "అడుగు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪಾದ",
+    "transliteration": "kaalu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಾಲು",
+      "alternativeNativeKannada": "ಕಾಲು"
+    }
+  },
+  {
+    "id": "pilot-027",
+    "lemma": "చెవి",
+    "gloss": "Ear",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-027-alt-01",
+        "form": "చెవుడు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಕರ್ಣ",
+    "transliteration": "chevi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಿವಿ",
+      "alternativeNativeKannada": "ಕಿವಿ"
+    }
+  },
+  {
+    "id": "pilot-028",
+    "lemma": "ముక్కు",
+    "gloss": "Nose",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-028-alt-01",
+        "form": "పుటము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನಾಸಿಕ",
+    "transliteration": "mukku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮೂಗು",
+      "alternativeNativeKannada": "ಮೂಗು"
+    }
+  },
+  {
+    "id": "pilot-029",
+    "lemma": "నోరు",
+    "gloss": "Mouth",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-029-alt-01",
+        "form": "పెదవి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮುಖ / ಆಸ್ಯ",
+    "transliteration": "noru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬಾಯಿ",
+      "alternativeNativeKannada": "ಬಾಯಿ"
+    }
+  },
+  {
+    "id": "pilot-030",
+    "lemma": "నేత్తురు",
+    "gloss": "Blood",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-030-alt-01",
+        "form": "పాలావు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ರಕ್ತ",
+    "transliteration": "netthuru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೆತ್ತರು",
+      "alternativeNativeKannada": "ನೆತ್ತರು"
+    }
+  },
+  {
+    "id": "pilot-031",
+    "lemma": "వెంట్రుక",
+    "gloss": "Hair",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-031-alt-01",
+        "form": "జుట్టు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-031-alt-02",
+        "form": "ముడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಕೇಶ",
+    "transliteration": "ventruka",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕೂದಲು / ಮುಡಿ",
+      "alternativeNativeKannada": "ಕೂದಲು / ಮುಡಿ"
+    }
+  },
+  {
+    "id": "pilot-033",
+    "lemma": "తేන්పు",
+    "gloss": "South / southern",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ದಕ್ಷಿಣ",
+    "transliteration": "tenpu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತೆಂಕಣ",
+      "alternativeNativeKannada": "ತೆಂಕಣ / ದಕ್ಷಿಣ"
+    },
+    "nonTeluguScriptAlternativeValues": [
+      "தெంకణ"
+    ]
+  },
+  {
+    "id": "pilot-034",
+    "lemma": "మూడు",
+    "gloss": "East",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-034-alt-01",
+        "form": "తూర్పు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪೂರ್ವ",
+    "transliteration": "mudu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮೂಡಣ",
+      "alternativeNativeKannada": "ಮೂಡಣ"
+    }
+  },
+  {
+    "id": "pilot-035",
+    "lemma": "పడమర",
+    "gloss": "West",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಪಶ್ಚಿಮ",
+    "transliteration": "padamara",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಪಡುವಣ",
+      "alternativeNativeKannada": "ಪಡುವಣ / ಪಡುವಣ ದಿಕ್ಕು"
+    }
+  },
+  {
+    "id": "pilot-036",
+    "lemma": "మాట",
+    "gloss": "Language / Speech",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-036-alt-01",
+        "form": "పలుకు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಭಾಷೆ",
+    "transliteration": "maata",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನುಡಿ",
+      "alternativeNativeKannada": "ನುಡಿ"
+    }
+  },
+  {
+    "id": "pilot-038",
+    "lemma": "పేరు",
+    "gloss": "Name",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ನಾಮ",
+    "transliteration": "peru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೆಸರು",
+      "alternativeNativeKannada": "ಹೆಸರು"
+    }
+  },
+  {
+    "id": "pilot-039",
+    "lemma": "బ్రతుకు",
+    "gloss": "Life",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-039-alt-01",
+        "form": "ఊపిరి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಜೀವನ",
+    "transliteration": "bratuku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬದುಕು / ಬಾಳು / ಉಸಿರು",
+      "alternativeNativeKannada": "ಬದುಕು / ಬಾಳು / ಉಸಿರು"
+    }
+  },
+  {
+    "id": "pilot-040",
+    "lemma": "చావు",
+    "gloss": "Death",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಮರಣ",
+    "transliteration": "chavu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಸಾವು / ಅಳಿವು / ತೀರಿಕೊಳ್ಳುವಿಕೆ",
+      "alternativeNativeKannada": "ಸಾವು / ಅಳಿವು / ತೀರಿಕೊಳ್ಳುವಿಕೆ"
+    }
+  },
+  {
+    "id": "pilot-041",
+    "lemma": "ఏలిక",
+    "gloss": "King / Ruler",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-041-alt-01",
+        "form": "దొర",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-041-alt-02",
+        "form": "ప్రభువు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ರಾಜ",
+    "transliteration": "elika",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಅರಸು",
+      "alternativeNativeKannada": "ಅರಸು"
+    }
+  },
+  {
+    "id": "pilot-042",
+    "lemma": "తెలుపు",
+    "gloss": "Knowledge",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-042-alt-01",
+        "form": "చదువు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಜ್ಞಾನ",
+    "transliteration": "telupu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "[ / ,",
+      "alternativeNativeKannada": "ಕಲಿಕೆ / ಅರಿವು / ಅರಿಮೆ / ಅರಿವು / ಓದು / ತಿಳಿವು / ಎಚ್ಚರ"
+    }
+  },
+  {
+    "id": "pilot-043",
+    "lemma": "వినుట",
+    "gloss": "Hearing / listening / Shravana",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-043-alt-01",
+        "form": "ఆలించుట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಶ್ರವಣ",
+    "transliteration": "vinuta",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕೇಳು / ಕೇಳುವಿಕೆ / ಆಲಿಸುವಿಕೆ",
+      "alternativeNativeKannada": "ಕೇಳು / ಕೇಳುವಿಕೆ / ಆಲಿಸುವಿಕೆ"
+    }
+  },
+  {
+    "id": "pilot-044",
+    "lemma": "కొట్టడి",
+    "gloss": "Shop / marketplace",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-044-alt-01",
+        "form": "అంగడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಆಪಣ",
+    "transliteration": "kottadi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಅಂಗಡಿ",
+      "alternativeNativeKannada": "ಅಂಗಡಿ"
+    }
+  },
+  {
+    "id": "pilot-045",
+    "lemma": "మబ్బు",
+    "gloss": "Cloud",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-045-alt-01",
+        "form": "కమ్ము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮೇಘ",
+    "transliteration": "mabbu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮೋಡ / ಮುಗಿಲು",
+      "alternativeNativeKannada": "ಮೋಡ / ಮುಗಿಲು"
+    }
+  },
+  {
+    "id": "pilot-046",
+    "lemma": "అర",
+    "gloss": "Curtain / screen",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-046-alt-01",
+        "form": "తెర",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಯವನಿಕಾ",
+    "transliteration": "ara",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಪರದೆ",
+      "alternativeNativeKannada": "ಪರದೆ"
+    }
+  },
+  {
+    "id": "pilot-047",
+    "lemma": "కొత్త",
+    "gloss": "New",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-047-alt-01",
+        "form": "పిత్త",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನವ / ನವೀನ",
+    "transliteration": "kotta",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೊಸ",
+      "alternativeNativeKannada": "ಹೊಸ"
+    }
+  },
+  {
+    "id": "pilot-048",
+    "lemma": "చెరకు",
+    "gloss": "Sugarcane",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-048-alt-01",
+        "form": "చెఱకు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಇಕ್ಷು",
+    "transliteration": "ceraku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಬ್ಬು",
+      "alternativeNativeKannada": "ಕಬ್ಬು"
+    }
+  },
+  {
+    "id": "pilot-049",
+    "lemma": "ఊరు",
+    "gloss": "City",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-049-alt-01",
+        "form": "పురం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನಗರ",
+    "transliteration": "uru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೊಳಲು / ಊರು / ಪಟ್ಟಣ / ಬೀಡು",
+      "alternativeNativeKannada": "ಹೊಳಲು / ಊರು / ಪಟ್ಟಣ / ಬೀಡು"
+    }
+  },
+  {
+    "id": "pilot-050",
+    "lemma": "నేల",
+    "gloss": "Nation / country",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-050-alt-01",
+        "form": "సీమ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ರಾಷ್ಟ್ರ",
+    "transliteration": "nela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನಾಡು / ದೇಶ / ಸೀಮೆ",
+      "alternativeNativeKannada": "ನಾಡು / ದೇಶ / ಸೀಮೆ"
+    }
+  },
+  {
+    "id": "pilot-051",
+    "lemma": "ఏలుబడి",
+    "gloss": "Government",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-051-alt-01",
+        "form": "పాలన",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸರ್ಕಾರ",
+    "transliteration": "elubadi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "Outside Sanskrit-origin scope",
+      "alternativeNativeKannada": "Outside Sanskrit-origin scope"
+    }
+  },
+  {
+    "id": "pilot-052",
+    "lemma": "కూటమి",
+    "gloss": "Board",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-052-alt-01",
+        "form": "సభ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-052-alt-02",
+        "form": "గూడిక",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮಂಡಳಿ",
+    "transliteration": "kutami",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕೂಟ",
+      "alternativeNativeKannada": "ಕೂಟ"
+    }
+  },
+  {
+    "id": "pilot-053",
+    "lemma": "చట్టం",
+    "gloss": "Law / Rule",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಕಾನೂನು",
+    "transliteration": "cattam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕಟ್ಟಳೆ",
+      "alternativeNativeKannada": "ನಿಯಮ / ಕಟ್ಟಳೆ / ಕಾಯ್ದೆ"
+    }
+  },
+  {
+    "id": "pilot-054",
+    "lemma": "ధర్మం",
+    "gloss": "Justice / Verdict",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ನ್ಯಾಯ",
+    "transliteration": "dharmam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೆರವಿ / ಸರಿ / ತೀರ್ಪು / ನೀತಿ",
+      "alternativeNativeKannada": "ನೆರವಿ / ಸರಿ / ತೀರ್ಪು / ನೀತಿ"
+    }
+  },
+  {
+    "id": "pilot-056",
+    "lemma": "నాయకుడు",
+    "gloss": "Director",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-056-alt-01",
+        "form": "పెద్ద",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನಿರ್ದೇಶಕ",
+    "transliteration": "nayakudu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮುಂದಾಳು",
+      "alternativeNativeKannada": "ದಾರಿ ತೋರಿಸುವವ / ಮುನ್ನಡೆಸುವವ, ಹೊಣೆಗಾರ"
+    }
+  },
+  {
+    "id": "pilot-057",
+    "lemma": "సహాయకుడు",
+    "gloss": "Assistant / helpful",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-057-alt-01",
+        "form": "చేయూత",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸಹಾಯಕ",
+    "transliteration": "sahayakudu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನೆರವಿಗ",
+      "alternativeNativeKannada": "ನೆರವಿನ / ಜೊತೆಯ, ಸಹಾಯಕ"
+    }
+  },
+  {
+    "id": "pilot-058",
+    "lemma": "నడక",
+    "gloss": "Process",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-058-alt-01",
+        "form": "పద్ధతి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪ್ರಕ್ರಿಯೆ",
+    "transliteration": "nadaka",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನಡೆ",
+      "alternativeNativeKannada": "ನಡೆಯುವ ಬಗೆ / ಕೆಲಸದ ಸಾಲು"
+    }
+  },
+  {
+    "id": "pilot-060",
+    "lemma": "ఎన్నిక",
+    "gloss": "Election / Selection",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-060-alt-01",
+        "form": "వ్రేటు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಚುನಾವಣೆ",
+    "transliteration": "ennika",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಆಯ್ಕುಳಿ",
+      "alternativeNativeKannada": "ಆಯ್ಕುಳಿ"
+    }
+  },
+  {
+    "id": "pilot-061",
+    "lemma": "అడుగు",
+    "gloss": "Question",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಪ್ರಶ್ನೆ",
+    "transliteration": "adugu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಕೇಳ್ವೆ / ಕೇಳ್ವಿ",
+      "alternativeNativeKannada": "ಕೇಳ್ವೆ / ಕೇಳ್ವಿ"
+    }
+  },
+  {
+    "id": "pilot-062",
+    "lemma": "ఊరివాడు",
+    "gloss": "Citizen / Urbanite",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-062-alt-01",
+        "form": "పురవాసి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ನಾಗರಿಕ",
+    "transliteration": "urivadu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಊರಿಗ",
+      "alternativeNativeKannada": "ನಾಡವ / ಪಟ್ಟಣಿಗ"
+    }
+  },
+  {
+    "id": "pilot-063",
+    "lemma": "నలుగురి",
+    "gloss": "ಎಲ್ಲರ / ಊರಿನ / ನಾಡಿನ",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-063-alt-01",
+        "form": "ఇదివరకటి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-063-alt-02",
+        "form": "అందరి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸಾರ್ವಜನಿಕ",
+    "transliteration": "naluguri",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಎಲ್ಲರ",
+      "alternativeNativeKannada": "ಜನರ / ಎಲ್ಲರ / ಸಾಮಾನ್ಯ ಜನ"
+    }
+  },
+  {
+    "id": "pilot-064",
+    "lemma": "బాధ్యత",
+    "gloss": "Responsibility",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-064-alt-01",
+        "form": "భారము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಜವಾಬ್ದಾರಿ",
+    "transliteration": "badhyata",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "Outside Sanskrit-origin scope",
+      "alternativeNativeKannada": "Outside Sanskrit-origin scope"
+    }
+  },
+  {
+    "id": "pilot-065",
+    "lemma": "మందు",
+    "gloss": "Medicine / drug",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಔಷಧ",
+    "transliteration": "mandu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮದ್ದು / ಗಿಡಮೂಲಿಕೆ",
+      "alternativeNativeKannada": "ಮದ್ದು / ಗಿಡಮೂಲಿಕೆ"
+    }
+  },
+  {
+    "id": "pilot-066",
+    "lemma": "జబ్బు",
+    "gloss": "Disease / Illness",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-066-alt-01",
+        "form": "పీడ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ರೋಗ",
+    "transliteration": "jabbu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬೇನೆ / ಕಾಯಿಲೆ / ನಂಜು",
+      "alternativeNativeKannada": "ಬೇನೆ / ಕಾಯಿಲೆ / ನಂಜು"
+    }
+  },
+  {
+    "id": "pilot-068",
+    "lemma": "ఇల్లు",
+    "gloss": "Family",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-068-alt-01",
+        "form": "సంసారము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಕುಟುಂಬ",
+    "transliteration": "illu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮನೆತನ",
+      "alternativeNativeKannada": "ಮನೆತನ / ಸಂಸಾರ / ಬಳಗ"
+    }
+  },
+  {
+    "id": "pilot-069",
+    "lemma": "మేలు",
+    "gloss": "Welfare",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-069-alt-01",
+        "form": "శుభము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಕಲ್ಯಾಣ",
+    "transliteration": "melu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಒಳಿತು",
+      "alternativeNativeKannada": "ಒಳಿತು / ಏಳಿಗೆ, ಸುಖನೆಮ್ಮದಿ"
+    }
+  },
+  {
+    "id": "pilot-070",
+    "lemma": "ఆడుపడుచులు",
+    "gloss": "Women",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-070-alt-01",
+        "form": "స్త్రీలు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮಹಿಳಾ",
+    "transliteration": "adupaduchulu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೆಂಗಸರು",
+      "alternativeNativeKannada": "ಹೆಂಗಸರು"
+    }
+  },
+  {
+    "id": "pilot-071",
+    "lemma": "విడిది",
+    "gloss": "Accommodation",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-071-alt-01",
+        "form": "నివాసము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವಸತಿ",
+    "transliteration": "vididi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತಂಗುದಾಣ",
+      "alternativeNativeKannada": "ತಂಗುದಾಣ"
+    }
+  },
+  {
+    "id": "pilot-072",
+    "lemma": "కూడు",
+    "gloss": "Food / snack",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-072-alt-01",
+        "form": "తిండి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಆಹಾರ",
+    "transliteration": "kudu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತಿಂಡಿ",
+      "alternativeNativeKannada": "ಊಟ / ತಿಂಡಿ / ತುತ್ತು"
+    }
+  },
+  {
+    "id": "pilot-073",
+    "lemma": "చదువరి",
+    "gloss": "Student",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ವಿದ್ಯಾರ್ಥಿ",
+    "transliteration": "chaduvari",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಓದುಗ / ಕಲಿಯುವವ / ಕಲಿಗ",
+      "alternativeNativeKannada": "ಓದುಗ / ಕಲಿಯುವವ / ಕಲಿಗ"
+    }
+  },
+  {
+    "id": "pilot-074",
+    "lemma": "బడి",
+    "gloss": "School",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-074-alt-01",
+        "form": "పాఠశాల",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಶಾಲೆ",
+    "transliteration": "badi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಓದುಮನೆ",
+      "alternativeNativeKannada": "ಕಲಿಕೆಮನೆ / ಶಾಲೆ"
+    }
+  },
+  {
+    "id": "pilot-075",
+    "lemma": "పుస్తకాలగది",
+    "gloss": "Library",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಗ್ರಂಥಾಲಯ",
+    "transliteration": "pustakalagadi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೊತ್ತಗೆಮನೆ",
+      "alternativeNativeKannada": "ಹೊತ್ತಗೆಮನೆ / ಪುಸ್ತಕಮನೆ"
+    }
+  },
+  {
+    "id": "pilot-076",
+    "lemma": "పెద్దబడి",
+    "gloss": "University",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-076-alt-01",
+        "form": "కొలువుబడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "transliteration": "peddabadi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಿರಿಕಲಿಮನೆ",
+      "alternativeNativeKannada": "ಮಹಾಕಲಿಕೆಕೂಟ / ವಿಶ್ವವಿದ್ಯಾಲಯ"
+    }
+  },
+  {
+    "id": "pilot-077",
+    "lemma": "నుడిగట్టు",
+    "gloss": "Grammar",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-077-alt-01",
+        "form": "పలుకుబడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವ್ಯಾಕರಣ",
+    "transliteration": "nudigattu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಸೊಲ್ಲರಿಮೆ",
+      "alternativeNativeKannada": "ನುಡಿಕಟ್ಟು / ನುಡಿಗಟ್ಟು, ವ್ಯಾಕರಣ"
+    }
+  },
+  {
+    "id": "pilot-078",
+    "lemma": "నడత",
+    "gloss": "Culture",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಸಂಸ್ಕೃತಿ",
+    "transliteration": "nadata",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ನಡವಳಿಕೆ / ನಾಗರಿಕತೆ / ನಡೆನುಡಿ / ಬದುಕು",
+      "alternativeNativeKannada": "ನಡವಳಿಕೆ / ನಾಗರಿಕತೆ / ನಡೆನುಡಿ / ಬದುಕು"
+    }
+  },
+  {
+    "id": "pilot-079",
+    "lemma": "వ్రాత",
+    "gloss": "Literature",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-079-alt-01",
+        "form": "చేవ్రాత",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸಾಹಿತ್ಯ",
+    "transliteration": "vrata",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಬರಹ",
+      "alternativeNativeKannada": "ಬರಹ / ನುಡಿಬರಹ"
+    }
+  },
+  {
+    "id": "pilot-080",
+    "lemma": "పాట",
+    "gloss": "Music",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-080-alt-01",
+        "form": "తేనెపాట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸಂಗೀತ",
+    "transliteration": "pata",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಾಡು / ಹಾಡುಗಾರಿಕೆ / ಇಂಚರ / ನಾದ",
+      "alternativeNativeKannada": "ಹಾಡು / ಹಾಡುಗಾರಿಕೆ / ಇಂಚರ / ನಾದ"
+    }
+  },
+  {
+    "id": "pilot-083",
+    "lemma": "చుట్టుపక్కల",
+    "gloss": "Environment",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಪರಿಸರ",
+    "transliteration": "cuttupakkala",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಸುತ್ತುಮುತ್ತಲ",
+      "alternativeNativeKannada": "ಸುತ್ತಮುತ್ತಲು / ಸುತ್ತಣ"
+    }
+  },
+  {
+    "id": "pilot-084",
+    "lemma": "నేల",
+    "gloss": "Soil",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-084-alt-01",
+        "form": "భూమి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಮಣ್ಣು",
+    "transliteration": "nela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮಣ್ಣು",
+      "alternativeNativeKannada": "ಮಣ್ಣು"
+    }
+  },
+  {
+    "id": "pilot-085",
+    "lemma": "ఏరు",
+    "gloss": "River / Stream",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ನದಿ",
+    "transliteration": "eru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹೊಳೆ",
+      "alternativeNativeKannada": "ಹೊಳೆ"
+    }
+  },
+  {
+    "id": "pilot-087",
+    "lemma": "వారధి",
+    "gloss": "Bridge",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-087-alt-01",
+        "form": "వంతెన",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಸೇತುವೆ",
+    "transliteration": "varadhi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಸಂಕ / ಕಟ್ಟೆ / ಹೊಳೆದಾಟುವ ದಾರಿ",
+      "alternativeNativeKannada": "ಸಂಕ / ಕಟ್ಟೆ / ಹೊಳೆದಾಟುವ ದಾರಿ"
+    }
+  },
+  {
+    "id": "pilot-088",
+    "lemma": "చాటింపు",
+    "gloss": "Publicity / propaganda",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಪ್ರಚಾರ",
+    "transliteration": "catimpu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತಿಳಿವಳಿಕೆ",
+      "alternativeNativeKannada": "ಸಾರುವಿಕೆ / ಹರಡುವಿಕೆ"
+    }
+  },
+  {
+    "id": "pilot-089",
+    "lemma": "పలుకు",
+    "gloss": "Speech / Lecture",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-089-alt-01",
+        "form": "మాట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಭಾಷಣ",
+    "transliteration": "paluku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮಾತು",
+      "alternativeNativeKannada": "ಮಾತು / ನುಡಿ / ಭಾಷಣ"
+    }
+  },
+  {
+    "id": "pilot-090",
+    "lemma": "పెద్ద",
+    "gloss": "Officer / Official",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಅಧಿಕಾರಿ",
+    "transliteration": "pedda",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಮೇಲ್ವಿಚಾರಕ",
+      "alternativeNativeKannada": "ಅಧಿಕಾರ ಹೊಂದಿದವರು / ಮುಖ್ಯಸ್ಥ"
+    }
+  },
+  {
+    "id": "pilot-091",
+    "lemma": "పెద్ద",
+    "gloss": "Chief / principal",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-091-alt-01",
+        "form": "మొదటి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪ್ರಧಾನ",
+    "transliteration": "pedda",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "No viable native alternative",
+      "alternativeNativeKannada": "No viable native alternative"
+    }
+  },
+  {
+    "id": "pilot-092",
+    "lemma": "కొలువు",
+    "gloss": "Department / section / division",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-092-alt-01",
+        "form": "పొరుగు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "pilot-092-alt-02",
+        "form": "తరుగు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ವಿಭಾಗ",
+    "transliteration": "koluvu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "No viable native alternative",
+      "alternativeNativeKannada": "No viable native alternative"
+    }
+  },
+  {
+    "id": "pilot-094",
+    "lemma": "కొలువు",
+    "gloss": "Office",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-094-alt-01",
+        "form": "చావడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಕಚೇರಿ",
+    "transliteration": "koluvu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "Outside Dravidian-origin target list",
+      "alternativeNativeKannada": "Outside Dravidian-origin target list"
+    }
+  },
+  {
+    "id": "pilot-095",
+    "lemma": "దండన",
+    "gloss": "Punishment / penalty",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ಶಿಕ್ಷೆ",
+    "transliteration": "dandana",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "No viable native alternative / ದಂಡನೆ / ಬರೆ / ತಕ್ಕಪಾಠ",
+      "alternativeNativeKannada": "No viable native alternative / ದಂಡನೆ / ಬರೆ / ತಕ್ಕಪಾಠ"
+    }
+  },
+  {
+    "id": "pilot-097",
+    "lemma": "సాకు",
+    "gloss": "Nurturing / Nutrition",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-097-alt-01",
+        "form": "పెంచు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಪೋಷಣೆ",
+    "transliteration": "saku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "No viable native alternative",
+      "alternativeNativeKannada": "No viable native alternative"
+    }
+  },
+  {
+    "id": "pilot-098",
+    "lemma": "పండు",
+    "gloss": "Fruit / result / outcome",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-098-alt-01",
+        "form": "కాయ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಫಲ",
+    "transliteration": "pandu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ಹಣ್ಣು / ಕಾಯಿ",
+      "alternativeNativeKannada": "ಹಣ್ಣು / ಕಾಯಿ"
+    }
+  },
+  {
+    "id": "pilot-099",
+    "lemma": "నేలను",
+    "gloss": "Moon",
+    "category": "Pilot import · category pending",
+    "etymology": {
+      "classification": "unknown",
+      "note": "The supplied CSV does not provide Telugu etymological evidence. No origin is asserted."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "pilot-099-alt-01",
+        "form": "చంద్రుడు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ಚಂದ್ರ",
+    "transliteration": "nelanu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Pilot CSV import. Telugu form and alternatives are user-supplied and have not been independently linguistically verified.",
+    "referenceData": {
+      "primaryAchchaKannada": "ತಿಂಗಳು",
+      "alternativeNativeKannada": "ತಿಂಗಳು / ಚಂದಿರ"
+    }
+  }
+]
