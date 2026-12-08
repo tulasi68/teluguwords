@@ -117,9 +117,9 @@
 
     const selected = communityState.preferences[entry.id];
     const choices = [
-      { id: "primary", form: entry.lemma, label: "Primary Telugu form" },
+      { id: "primary", form: entry.lemma, label: "Word used in Telugu" },
       ...(entry.candidates || []).map(candidate => ({
-        id: candidate.id, form: candidate.form, label: "Alternative Telugu form"
+        id: candidate.id, form: candidate.form, label: "Telugu alternative · review pending"
       }))
     ];
 
@@ -130,7 +130,7 @@
         '" data-action="preference" data-entry-id="' + escapeHtml(entry.id) +
         '" data-choice-id="' + escapeHtml(choice.id) + '" aria-pressed="' + active + '">' +
         '<span class="te text-base font-semibold">' + escapeHtml(choice.form) + '</span>' +
-        '<span class="choice-meta">' + escapeHtml(choice.label) + (active ? " · Your preference" : " · Select") + '</span>' +
+        '<span class="choice-meta">' + escapeHtml(choice.label) + (active ? " · Your preference" : " · Vote (local preview)") + '</span>' +
         '</button>';
     }).join("");
 
@@ -144,42 +144,40 @@
         '<span class="text-xs text-stone-400">Review pending</span>' +
       '</div>' +
       '<div class="mb-3">' +
-        '<p class="text-xs font-semibold text-red-700 mb-0.5">Primary Telugu form · పరిశీలనలో ఉంది</p>' +
+        '<p class="text-xs font-semibold text-red-700 mb-0.5">Word used in Telugu · తెలుగు పదం</p>' +
         '<p class="te text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.lemma) + '</p>' +
         '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
-        (entry.sourceWordAsSupplied ? '<p class="text-xs text-stone-500 mt-2">Source word / loanword (as supplied): <span class="font-medium">' + escapeHtml(entry.sourceWordAsSupplied) + '</span></p>' : '') +
-        (entry.transliteration ? '<p class="text-xs text-stone-500 mt-1">Transliteration: ' + escapeHtml(entry.transliteration) + '</p>' : '') +
       '</div>' +
       '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
-        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu alternatives · సూచించిన తెలుగు రూపాలు</h3>' +
+        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu alternatives · సూచించిన తెలుగు ಪರ್ಯಾಯాలు</h3>' +
         (choices.length > 1 ? '<div class="flex flex-col gap-2">' + candidateButtons + '</div>' :
-          '<p class="text-sm text-stone-500">No alternative form supplied in this record yet.</p>') +
+          '<p class="text-sm text-stone-500">No Telugu alternative has been supplied for this entry yet. A native equivalent still needs to be researched and reviewed.</p>') +
       '</section>' +
       '<div class="mt-3 rounded-lg border border-orange-200 bg-orange-50 px-3 py-2 text-xs text-orange-900">' +
-        'All imported forms and alternatives are unverified. Selecting a form records only your preference on this device; it is not a public vote and does not certify the word as native Telugu.' +
+        'All imported forms and alternatives are unverified. Selecting a form records your vote preference on this device only. It is not a public vote, and none of these unverified forms is being certified as native Telugu.' +
       '</div>' +
       '<div class="mt-3 pt-3 border-t border-stone-100">' +
-        '<p class="text-xs text-stone-500 mb-2">Choose one option for this word · you can change your preference</p>' +
+        '<p class="text-xs text-stone-500 mb-2">Choose one option for this word · you can change your vote</p>' +
         '<div class="flex flex-wrap items-center gap-x-5 gap-y-2">' +
           '<button type="button" data-action="toggle-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-amber-700 hover:text-amber-900">Improve</button>' +
           '<button type="button" data-action="toggle-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="text-sm font-medium text-sky-700 hover:text-sky-900">Your Opinions' + (hasCommunityDraft ? " · saved on this device" : "") + '</button>' +
         '</div>' +
         '<div class="hidden mt-3 p-3 bg-stone-50 rounded-lg border border-stone-200" data-panel="improve">' +
-          '<label class="block text-xs text-stone-600 mb-1">Suggest another Telugu form</label>' +
-          '<input type="text" maxlength="120" class="field te" data-input="improve" value="' + escapeHtml(improvement) + '" placeholder="మీ సూచించిన తెలుగు పదం…">' +
+          '<label class="block text-xs text-stone-600 mb-1">Suggest a better Telugu alternative</label>' +
+          '<input type="text" maxlength="120" class="field te" data-input="improve" value="' + escapeHtml(improvement) + '" placeholder="మీరు సూచించే తెలుగు పదం…">' +
           '<div class="flex flex-wrap gap-2 mt-2">' +
-            '<button type="button" data-action="save-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-amber-600 text-white">Save suggestion draft</button>' +
+            '<button type="button" data-action="save-improve" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-amber-600 text-white">Add</button>' +
             '<button type="button" data-action="cancel-improve" class="px-4 py-1.5 text-sm rounded-lg border border-stone-300">Cancel</button>' +
           '</div>' +
-          '<p class="text-xs text-stone-500 mt-2">Saved locally for this prototype. It is not submitted for public review or voting.</p>' +
+          '<p class="text-xs text-stone-500 mt-2">Your suggestion is saved only in this browser. It is not yet submitted for public review or voting.</p>' +
         '</div>' +
         '<div class="hidden mt-3 p-3 bg-sky-50 rounded-lg border border-sky-200" data-panel="opinion">' +
-          '<p class="text-xs text-stone-600 mb-2">Share your opinion about this word or its alternatives.</p>' +
-          '<textarea maxlength="1200" rows="3" class="field" data-input="opinion" placeholder="Write your opinion (up to 1,200 characters)…">' + escapeHtml(opinion) + '</textarea>' +
+          '<p class="text-xs text-stone-600 mb-2">Share your opinion about this word or its suggested alternatives.</p>' +
+          '<textarea maxlength="1200" rows="3" class="field" data-input="opinion" placeholder="Write your thoughts (up to 1,200 characters)…">' + escapeHtml(opinion) + '</textarea>' +
           '<div class="flex flex-wrap items-center justify-between gap-2 mt-2">' +
-            '<span class="text-xs text-stone-500">Your note stays in this browser on this device.</span>' +
+            '<span class="text-xs text-stone-500">No login required for this local preview. Your note stays in this browser.</span>' +
             '<div class="flex items-center gap-2">' +
-              '<button type="button" data-action="save-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-sky-700 text-white">Save opinion</button>' +
+              '<button type="button" data-action="save-opinion" data-entry-id="' + escapeHtml(entry.id) + '" class="px-4 py-1.5 text-sm rounded-lg bg-sky-700 text-white">Post comment</button>' +
               '<button type="button" data-action="cancel-opinion" class="px-4 py-1.5 text-sm rounded-lg border border-stone-300">Cancel</button>' +
             '</div>' +
           '</div>' +
@@ -235,7 +233,7 @@
       if (!value) { card.querySelector('[data-input="opinion"]').focus(); return; }
       communityState.opinions[entryId] = value;
       if (saveCommunityState()) {
-        status.textContent = "Your opinion has been saved on this device only.";
+        status.textContent = "Your comment has been saved on this device only; it has not been published publicly.";
         renderEntries();
       }
       return;
