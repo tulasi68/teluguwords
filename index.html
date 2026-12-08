@@ -71,7 +71,7 @@
 
     <section id="words-panel">
       <div class="mb-5 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
-        <div><h2 class="te text-xl font-bold text-stone-900">పదాల ఎంపిక</h2><p id="word-dataset-description" class="text-sm text-stone-600 mt-1">Browse the Telugu word collection. Search by Telugu word or English meaning.</p></div>
+        <div><h2 class="te text-xl font-bold text-stone-900">పదాల ఎంపిక</h2><p id="word-dataset-description" class="text-sm text-stone-600 mt-1">Browse the imported Telugu pilot records. Search by Telugu word, English meaning or source word.</p></div>
         <div class="flex flex-col sm:flex-row gap-2">
           <input id="lexicon-search" type="search" placeholder="తెలుగు పదం లేదా English meaning" aria-label="Search Telugu word or English meaning" class="px-3 py-2.5 text-sm border border-yellow-300 rounded-xl bg-white w-full sm:w-64" autocomplete="off">
           <select id="category-filter" class="px-3 py-2.5 text-sm border border-yellow-300 rounded-xl bg-white w-full sm:w-auto" aria-label="Filter by category">
@@ -85,12 +85,12 @@
         • Choose <strong>Your Opinion</strong> to comment on a word or its alternatives.<br>
         • Use <strong>Improve</strong> to suggest another Telugu word. Community suggestions will be shown for voting only after review.
       </div>
-      <div id="corpus-status" class="mb-4 text-sm text-stone-500" role="status" aria-live="polite">Loading the Telugu lexicon…</div>
+      <div id="corpus-status" class="mb-4 text-sm text-stone-500" role="status" aria-live="polite">Loading the Telugu pilot lexicon…</div>
       <div id="search-results" class="grid grid-cols-1 md:grid-cols-2 gap-5" aria-live="polite"></div>
       <div class="mt-5 panel-card">
         <h3 class="font-semibold text-stone-800">Your Opinion</h3>
         <p class="text-sm text-stone-600 mt-1">The opinion and discussion panel will be attached to each vocabulary entry when the Telugu corpus and moderation service are ready.</p>
-        <div class="empty-state mt-3 text-sm">No Telugu word entries yet. Comments and voting are not active until reviewed Telugu entries are added.</div>
+        <div class="empty-state mt-3 text-sm">Pilot entries are displayed above for research. Comments and voting are not active; every imported Telugu form and alternative still requires independent linguistic review.</div>
       </div>
       <nav id="word-pagination" class="hidden mt-7 flex items-center justify-center gap-4" aria-label="Word pages">
         <button id="word-prev" type="button" class="rounded-lg border border-amber-300 bg-white px-5 py-2.5 text-sm font-semibold text-red-800">← Previous</button>
@@ -180,7 +180,7 @@
         </div>
         <p id="text-status" class="mt-3 text-sm text-stone-600" aria-live="polite"></p>
         <div id="text-tokens" class="flex flex-wrap gap-2 mt-3" aria-live="polite"></div>
-        <p class="mt-3 text-xs leading-5 text-stone-600">The current Telugu corpus is empty. Text analysis can identify Telugu-script word forms, but it cannot yet find reviewed alternatives or replace words. Your original text is not rewritten.</p>
+        <p class="mt-3 text-xs leading-5 text-stone-600">The pilot corpus can be searched, but its entries are not yet linguistically approved. Text analysis identifies Telugu-script word forms and checks for matches; it does not verify etymology or replace words. Your original text is not rewritten.</p>
       </div>
     </section>
 
@@ -192,7 +192,7 @@
         <li>Similarity alone does not prove cognacy.</li>
         <li>Uncertain words remain uncertain; no vocabulary or etymology is invented to fill gaps.</li>
       </ul>
-      <p class="mt-2 text-xs text-stone-500">The vocabulary, voting, comments and sentence examples remain empty until Telugu-specific research and review are completed.</p>
+      <p class="mt-2 text-xs text-stone-500">The imported pilot vocabulary is available for inspection but remains unreviewed. Voting, comments and sentence examples will be enabled only after Telugu-specific research and review are completed.</p>
     </section>
   </main>
 
