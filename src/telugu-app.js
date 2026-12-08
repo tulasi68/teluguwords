@@ -74,6 +74,9 @@
       const card = element("article", "result");
       card.append(element("div", "lemma", entry.lemma));
       card.append(element("p", "muted", entry.gloss));
+      if (entry.sourceWordAsSupplied) card.append(element("p", "record-meta", "CSV source-word field (as supplied): " + entry.sourceWordAsSupplied));
+      if (entry.transliteration) card.append(element("p", "record-meta", "Transliteration: " + entry.transliteration));
+      card.append(element("p", "record-meta", "Primary Telugu form: needs linguistic review · origin not yet established"));
       card.append(element("span", "pill", entry.category));
       if (entry.etymology?.classification) {
         card.append(element("p", "record-meta", "Entry origin: " + (labels[entry.etymology.classification] || entry.etymology.classification)));
@@ -103,6 +106,9 @@
           section.append(evidenceBlock);
         }
         card.append(section);
+      }
+      if (entry.nonTeluguScriptAlternativeValues?.length) {
+        card.append(element("p", "record-meta", "Not loaded as Telugu alternatives because the CSV value contains another script: " + entry.nonTeluguScriptAlternativeValues.join(" / ")));
       }
       searchResults.append(card);
     }
@@ -144,9 +150,7 @@
   store.load().then(async snapshot => {
     const references = await store.getReferences();
     referenceById = new Map(references.map(reference => [reference.id, reference]));
-    status.textContent = snapshot.entryCount === 0
-      ? "Telugu lexicon loaded · 0 published entries · research and source review in progress"
-      : "Telugu lexicon loaded · " + snapshot.entryCount + " entries";
+    status.textContent = "Telugu lexicon loaded · " + snapshot.entryCount + " pilot entries · " + snapshot.pendingCount + " rows awaiting a primary Telugu form · all imported forms remain unreviewed";
     refreshSearch();
   }).catch(error => {
     status.textContent = error.message || "Telugu lexicon unavailable.";
