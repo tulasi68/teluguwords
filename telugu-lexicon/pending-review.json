@@ -24,6 +24,20 @@
     "reason": "No primary Telugu form was supplied; retained for research and completion."
   },
   {
+    "entryId": 33,
+    "sourceWordAsSupplied": "ದಕ್ಷಿಣ",
+    "englishMeaning": "South / southern",
+    "primaryAchchaKannada": "ತೆಂಕಣ",
+    "alternativeNativeKannada": "ತೆಂಕಣ / ದಕ್ಷಿಣ",
+    "primaryAchchaTelugu": "తేන්పు",
+    "teluguTransliteration": "tenpu",
+    "alternativeNativeTeluguRaw": "தெంకణ",
+    "nonTeluguScriptAlternativeValues": [
+      "தெంకణ"
+    ],
+    "reason": "Held from the live lexicon because the supplied primary Telugu field contains Sinhala-script characters; the alternative contains Tamil and Telugu characters. Both require correction or linguistic review."
+  },
+  {
     "entryId": 37,
     "sourceWordAsSupplied": "ಮಿತ್ರ",
     "englishMeaning": "Friend / ally",
