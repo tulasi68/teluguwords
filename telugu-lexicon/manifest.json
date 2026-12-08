@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "language": "te",
-  "entryCount": 88,
+  "entryCount": 87,
   "entriesFile": "entries.json",
   "referencesFile": "references.json",
   "pendingFile": "pending-review.json",
-  "pendingCount": 12,
+  "pendingCount": 13,
   "importBatch": "telugu-enriched-100-pilot"
 }
