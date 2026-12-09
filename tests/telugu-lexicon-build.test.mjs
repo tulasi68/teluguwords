@@ -36,10 +36,13 @@ test("repository Telugu lexicon source passes its dedicated validator", () => {
   const entries = JSON.parse(readFileSync(new URL("../telugu-lexicon/entries.json", import.meta.url), "utf8"));
   const pending = JSON.parse(readFileSync(new URL("../telugu-lexicon/pending-review.json", import.meta.url), "utf8"));
   assert.match(output, new RegExp("validation passed: " + manifest.entryCount + " entries"));
-  assert.equal(manifest.entryCount, 87);
-  assert.equal(entries.length, 87);
-  assert.equal(manifest.pendingCount, 13);
-  assert.equal(pending.length, 13);
+  assert.equal(manifest.entryCount, 4618);
+  assert.equal(entries.length, 4618);
+  assert.equal(manifest.pendingCount, 0);
+  assert.equal(pending.length, 0);
+  assert.equal(manifest.sourceRowCount, 4620);
+  assert.equal(manifest.skippedRows, 2);
+  assert.equal(manifest.skippedCandidates, 1);
   assert.ok(entries.every(entry => entry.primaryCandidateReviewStatus === "needs_review"));
   assert.ok(entries.every(entry => entry.primaryCandidateNativeStatus === "uncertain"));
   assert.ok(entries.every(entry => entry.etymology.classification === "unknown"));
