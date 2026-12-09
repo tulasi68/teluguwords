@@ -1,10 +1,14 @@
 {
   "schemaVersion": 1,
   "language": "te",
-  "entryCount": 0,
+  "entryCount": 4618,
   "entriesFile": "entries.json",
   "referencesFile": "references.json",
   "pendingFile": "pending-review.json",
   "pendingCount": 0,
-  "importBatch": "telugu-categorized-csv-2026-12-pending-full-upload"
+  "importBatch": "teluguwords-csv-2026-12-09",
+  "sourceFile": "TeluguWords.csv",
+  "sourceRowCount": 4620,
+  "skippedRows": 2,
+  "skippedCandidates": 1
 }

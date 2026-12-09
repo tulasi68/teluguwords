@@ -1,120 +1,97 @@
 /**
- * Convert TeluguWords_categorized.csv into telugu-lexicon/entries.json
- * Usage: node scripts/import-categorized-csv.mjs [path/to/csv]
+ * Import the authoritative root TeluguWords.csv into the Telugu-owned corpus.
+ * Usage: node scripts/import-categorized-csv.mjs [path/to.csv]
  */
-import fs from 'fs';
-import path from 'path';
-import { fileURLToPath } from 'url';
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, '..');
-const csvPath = process.argv[2] || path.join(root, 'telugu-lexicon/imports/TeluguWords_categorized.csv');
-const outEntries = path.join(root, 'telugu-lexicon/entries.json');
-const outManifest = path.join(root, 'telugu-lexicon/manifest.json');
-
-function nfc(s) { return String(s || '').normalize('NFC').trim(); }
-
-function cleanForms(s) {
-  if (!s) return [];
-  const parts = s.split(/[,/|]/);
-  const out = [];
-  const seen = new Set();
-  for (let p of parts) {
-    p = nfc(p).replace(/^["']|["']$/g, '');
-    if (!p || seen.has(p)) continue;
-    if (/[\u0C00-\u0C7F]/.test(p)) {
-      out.push(p);
-      seen.add(p);
-    }
-  }
-  return out;
-}
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const csvPath = path.resolve(process.argv[2] || path.join(root, "TeluguWords.csv"));
+const dataDir = path.join(root, "telugu-lexicon");
+const outEntries = path.join(dataDir, "entries.json");
+const outManifest = path.join(dataDir, "manifest.json");
 
 function parseCsv(text) {
-  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean);
-  const headers = lines[0].split(',').map(h => h.trim());
   const rows = [];
-  for (let i = 1; i < lines.length; i++) {
-    const row = {};
-    let field = '';
-    let inQuote = false;
-    let col = 0;
-    const line = lines[i];
-    for (let j = 0; j < line.length; j++) {
-      const c = line[j];
-      if (c === '"') { inQuote = !inQuote; continue; }
-      if (c === ',' && !inQuote) {
-        row[headers[col]] = field;
-        field = '';
-        col++;
-        continue;
-      }
-      field += c;
-    }
-    row[headers[col]] = field;
-    rows.push(row);
+  let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    if (quoted) {
+      if (char === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (char === '"') quoted = false;
+      else field += char;
+    } else if (char === '"') quoted = true;
+    else if (char === ",") { row.push(field); field = ""; }
+    else if (char === "\n") { row.push(field.replace(/\r$/, "")); rows.push(row); row = []; field = ""; }
+    else field += char;
   }
+  if (quoted) throw new Error("CSV contains an unclosed quoted field.");
+  if (field.length || row.length) { row.push(field.replace(/\r$/, "")); rows.push(row); }
   return rows;
 }
-
-const text = fs.readFileSync(csvPath, 'utf8');
-const rows = parseCsv(text);
-const entries = [];
-let skipped = 0;
-for (const r of rows) {
-  const eid = (r['Entry ID'] || '').trim();
-  const source = nfc(r['Telugu Word / Equivalent']);
-  const gloss = nfc(r['English Meaning']) || '—';
-  const natives = cleanForms(r['Native Dravidian / Achcha Telugu Equivalent']);
-  const category = nfc(r['Category / Domain']) || 'Uncategorized';
-  let lemma, alts;
-  if (natives.length) {
-    lemma = natives[0];
-    alts = natives.slice(1);
-  } else if (/[\u0C00-\u0C7F]/.test(source)) {
-    lemma = source.split('/')[0].trim();
-    alts = [];
-  } else {
-    skipped++;
-    continue;
+function normalize(value) { return String(value || "").normalize("NFC").trim(); }
+function isValidTelugu(value) {
+  return /[\u0C05-\u0C39\u0C58-\u0C5A\u0C60-\u0C61]/u.test(value) &&
+    !/[\u0C80-\u0CFF\u0900-\u097F\u0B80-\u0BFF\u0D80-\u0DFF]/u.test(value);
+}
+function cleanForms(value, stats) {
+  const forms = [], seen = new Set();
+  for (let form of String(value || "").split(/[,/|]/)) {
+    form = normalize(form).replace(/^["']|["']$/g, "");
+    if (!form || seen.has(form)) continue;
+    if (isValidTelugu(form)) { forms.push(form); seen.add(form); }
+    else if (/[\u0C00-\u0C7F]/u.test(form)) stats.skippedCandidates++;
   }
-  const candidates = alts.map((form, i) => ({
-    id: `entry-${eid}-alt-${String(i + 1).padStart(2, '0')}`,
-    form,
-    kind: 'unclassified',
-    reviewStatus: 'needs_review',
-    nativeStatus: 'uncertain',
-    etymologyClassification: 'unknown',
-    evidence: []
-  }));
-  entries.push({
-    id: `entry-${eid}`,
-    lemma,
-    gloss,
-    category,
-    etymology: {
-      classification: 'unknown',
-      note: 'Imported from TeluguWords_categorized.csv. No etymological claim is made; review required.'
-    },
-    sourceRefs: [],
-    candidates,
-    sourceWordAsSupplied: source,
-    primaryCandidateReviewStatus: 'needs_review',
-    primaryCandidateNativeStatus: 'uncertain',
-    editorialNote: 'Bulk CSV import of Achcha Telugu equivalents. Forms are user-supplied and require linguistic verification.'
-  });
+  return forms;
 }
 
-fs.writeFileSync(outEntries, JSON.stringify(entries, null, 2), 'utf8');
+const rows = parseCsv(fs.readFileSync(csvPath, "utf8"));
+const expected = ["Entry ID", "Telugu Word / Equivalent", "English Meaning", "Native Dravidian / Achcha Telugu Equivalent", "Category / Domain"];
+const headers = (rows[0] || []).map((value, index) => normalize(index === 0 ? value.replace(/^\uFEFF/, "") : value));
+if (JSON.stringify(headers) !== JSON.stringify(expected)) throw new Error("Unexpected CSV header.");
+const column = Object.fromEntries(headers.map((header, index) => [header, index]));
+const ids = new Set(), entries = [];
+const stats = { skippedRows: 0, skippedCandidates: 0 };
+for (const row of rows.slice(1).filter(item => item.some(value => normalize(value)))) {
+  if (row.length !== headers.length) throw new Error("Malformed CSV row: " + row[column["Entry ID"]]);
+  const id = normalize(row[column["Entry ID"]]);
+  if (!/^\d+$/.test(id) || ids.has(id)) throw new Error("Missing or duplicate Entry ID: " + id);
+  ids.add(id);
+  const source = normalize(row[column["Telugu Word / Equivalent"]]);
+  const gloss = normalize(row[column["English Meaning"]]) || "—";
+  const forms = cleanForms(row[column["Native Dravidian / Achcha Telugu Equivalent"]], stats);
+  const lemma = forms.length ? forms[0] : source.split("/")[0].trim();
+  const alternatives = forms.slice(1);
+  if (!isValidTelugu(lemma)) { stats.skippedRows++; continue; }
+  entries.push({
+    id: "entry-" + id,
+    lemma,
+    gloss,
+    category: normalize(row[column["Category / Domain"]]) || "Uncategorized",
+    etymology: { classification: "unknown", note: "Imported from TeluguWords.csv. No etymological claim is made; review required." },
+    sourceRefs: [],
+    candidates: alternatives.map((form, index) => ({
+      id: "entry-" + id + "-alt-" + String(index + 1).padStart(2, "0"),
+      form, kind: "unclassified", reviewStatus: "needs_review", nativeStatus: "uncertain",
+      etymologyClassification: "unknown", evidence: []
+    })),
+    sourceWordAsSupplied: source,
+    primaryCandidateReviewStatus: "needs_review",
+    primaryCandidateNativeStatus: "uncertain",
+    editorialNote: "Bulk CSV import of Achcha Telugu equivalents. Forms are user-supplied and require linguistic verification."
+  });
+}
 const manifest = {
-  schemaVersion: 1,
-  language: 'te',
-  entryCount: entries.length,
-  entriesFile: 'entries.json',
-  referencesFile: 'references.json',
-  pendingFile: 'pending-review.json',
-  pendingCount: 0,
-  importBatch: 'telugu-categorized-csv-2026-12'
+  schemaVersion: 1, language: "te", entryCount: entries.length,
+  entriesFile: "entries.json", referencesFile: "references.json",
+  pendingFile: "pending-review.json", pendingCount: 0,
+  importBatch: "teluguwords-csv-" + new Date().toISOString().slice(0, 10),
+  sourceFile: path.relative(root, csvPath).replace(/\\/g, "/"),
+  sourceRowCount: rows.length - 1, ...stats
 };
-fs.writeFileSync(outManifest, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
-console.log(`Wrote ${entries.length} entries (skipped ${skipped}) to ${outEntries}`);
+fs.mkdirSync(dataDir, { recursive: true });
+fs.writeFileSync(outEntries, JSON.stringify(entries, null, 2) + "\n", "utf8");
+fs.writeFileSync(outManifest, JSON.stringify(manifest, null, 2) + "\n", "utf8");
+console.log("Imported " + entries.length + " Telugu entries from " + (rows.length - 1) + " source rows.");
+console.log("Skipped " + stats.skippedRows + " invalid rows and " + stats.skippedCandidates + " invalid candidate forms.");

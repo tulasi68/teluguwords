@@ -50,14 +50,14 @@ See [IMPORT-PROVENANCE.md](./IMPORT-PROVENANCE.md) for the source revision, impo
 
 ## Current browser preview
 
-The root page is now a small Telugu-only preview shell. It loads the Telugu language utilities and the Telugu-owned lexicon store only. The current corpus intentionally contains zero entries, so search will show an empty state rather than inventing vocabulary or loading Kannada data.
+The root page is now a small Telugu-only preview shell. It loads the Telugu language utilities and the Telugu-owned lexicon store only. The current corpus is imported from the root `TeluguWords.csv` file. All imported forms are marked for linguistic review; the import does not claim that any form is historically attested or etymologically verified.
 
 The preview currently supports:
-- searching the Telugu lexicon once independently reviewed records are added;
+- searching the imported Telugu vocabulary by word, English meaning or category;
 - displaying candidate classifications, evidence relationships, review status and registered source references;
 - extracting Telugu-script word forms from pasted text;
 - clearly reporting that the empty corpus cannot verify words.
 
-Run `npm test` for the regression suite and `npm run validate:lexicon` to validate the Telugu-owned corpus, source references and manifest. An empty corpus is a valid state.
+Run `npm test` for the regression suite and `npm run validate:lexicon` to validate the Telugu-owned corpus, source references and manifest. The corpus importer is reproducible with `node scripts/import-categorized-csv.mjs`.
 
 Community voting, public submissions, AI rewriting, sentence review, coinage assessment and production services have not yet been ported. The old Kannada application source files remain disconnected legacy code and must not be re-enabled as the Telugu application.

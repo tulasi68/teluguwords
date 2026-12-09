@@ -23,3 +23,8 @@ Telugu vocabulary will be researched and authored independently. Kannada data is
 ## Licence
 
 No root LICENSE file was present in the pinned source revision. Confirm the intended licence before external redistribution.
+
+
+## Telugu vocabulary import
+
+The active Telugu corpus is imported from the repository-root `TeluguWords.csv` (4,620 source rows). Invalid rows and invalid-script candidate forms are excluded by the importer; every retained primary entry and candidate is marked `needs_review` / `uncertain`. No etymological or native-origin claim is inferred from the CSV. Rebuild the app corpus with `node scripts/import-categorized-csv.mjs`.
