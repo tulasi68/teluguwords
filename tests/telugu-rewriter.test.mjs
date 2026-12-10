@@ -45,3 +45,17 @@ test("does not rewrite unknown words or non-Telugu text", () => {
   ]);
   assert.equal(rewriter.rewrite("Hello, తెలుగు మాట.").text, "Hello, తెలుగు మాట.");
 });
+
+test("applies a user-selected equivalent for an ambiguous word", () => {
+  const rewriter = createTeluguRewriter([
+    { lemma: "కూడు", sourceWordAsSupplied: "భోజనం" },
+    { lemma: "తిండి", sourceWordAsSupplied: "భోజనం" }
+  ]);
+  const result = rewriter.rewrite("భోజనం సిద్ధమైంది.", { "భోజనం": "తిండి" });
+  assert.equal(result.text, "తిండి సిద్ధమైంది.");
+  assert.equal(result.replacements, 1);
+  assert.deepEqual(result.ambiguous, []);
+  assert.deepEqual(result.changes, [
+    { source: "భోజనం", target: "తిండి", count: 1 }
+  ]);
+});
