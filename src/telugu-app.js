@@ -25,6 +25,7 @@
   const store = window.TeluguLexiconStore.createTeluguLexiconStore();
   let allEntries = [];
   let rewriter = null;
+  let lastRewriteInput = "";
   let currentPage = 0;
   let referenceById = new Map();
   let communityState = readCommunityState();
@@ -355,32 +356,21 @@
     }
   }
 
-  function analyzeText() {
-    tokenContainer.replaceChildren();
-    rewriteOutput.value = "";
-    const input = textInput.value;
-    if (!input.trim()) {
-      textStatus.textContent = "Enter Telugu text to rewrite.";
-      return;
-    }
-    if (!rewriter) {
-      textStatus.textContent = "The Telugu vocabulary is still loading. Please try again in a moment.";
-      return;
-    }
-
-    const result = rewriter.rewrite(input);
+  function renderRewriteResult(result) {
     rewriteOutput.value = result.text;
+    tokenContainer.replaceChildren();
     textStatus.textContent = result.replacements
       ? result.replacements + " exact word match(es) rewritten."
       : "No unambiguous exact vocabulary matches were found.";
     if (result.ambiguous.length) {
       textStatus.textContent += " " + result.ambiguous.length +
-        " ambiguous word(s) were left unchanged.";
+        " word(s) need your choice.";
     }
-    if (!result.replacements) {
+
+    if (!result.replacements && !result.ambiguous.length) {
       const note = document.createElement("p");
       note.className = "text-sm text-stone-600";
-      note.textContent = "No words were changed. Words outside the dictionary and words with multiple possible equivalents are kept as written.";
+      note.textContent = "No words were changed. Words outside the dictionary are kept as written.";
       tokenContainer.append(note);
     }
     if (result.changes.length) {
@@ -396,18 +386,58 @@
         tokenContainer.append(item);
       });
     }
-    if (result.ambiguous.length) {
+    if (result.ambiguousOptions.length) {
       const heading = document.createElement("p");
       heading.className = "text-sm font-semibold text-amber-800 mt-3 mb-1";
-      heading.textContent = "Needs your choice — left unchanged";
+      heading.textContent = "Choose the Telugu equivalent for these words";
       tokenContainer.append(heading);
-      const note = document.createElement("p");
-      note.className = "text-sm text-stone-600";
-      note.textContent = result.ambiguous.join(" · ");
-      tokenContainer.append(note);
+      result.ambiguousOptions.forEach(item => {
+        const row = document.createElement("label");
+        row.className = "flex flex-wrap items-center gap-2 text-sm text-stone-700 py-1";
+        const source = document.createElement("span");
+        source.className = "te font-semibold";
+        source.textContent = item.source + " →";
+        const select = document.createElement("select");
+        select.className = "rounded-lg border border-stone-300 bg-white px-2 py-1 te";
+        select.dataset.sourceWord = item.source;
+        select.add(new Option("Choose an equivalent…", ""));
+        item.options.forEach(option => select.add(new Option(option, option)));
+        row.append(source, select);
+        tokenContainer.append(row);
+      });
+      const apply = document.createElement("button");
+      apply.type = "button";
+      apply.dataset.action = "apply-rewrite-choices";
+      apply.className = "mt-2 rounded-lg bg-amber-700 px-4 py-2 text-sm font-semibold text-white";
+      apply.textContent = "Apply selected words";
+      tokenContainer.append(apply);
     }
   }
 
+  function analyzeText() {
+    tokenContainer.replaceChildren();
+    rewriteOutput.value = "";
+    lastRewriteInput = textInput.value;
+    if (!lastRewriteInput.trim()) {
+      textStatus.textContent = "Enter Telugu text to rewrite.";
+      return;
+    }
+    if (!rewriter) {
+      textStatus.textContent = "The Telugu vocabulary is still loading. Please try again in a moment.";
+      return;
+    }
+    renderRewriteResult(rewriter.rewrite(lastRewriteInput));
+  }
+
+  tokenContainer.addEventListener("click", event => {
+    const button = event.target.closest('[data-action="apply-rewrite-choices"]');
+    if (!button || !rewriter) return;
+    const choices = {};
+    tokenContainer.querySelectorAll("select[data-source-word]").forEach(select => {
+      if (select.value) choices[select.dataset.sourceWord] = select.value;
+    });
+    renderRewriteResult(rewriter.rewrite(lastRewriteInput, choices));
+  });
   async function copyRewrittenText() {
     const value = rewriteOutput.value;
     if (!value.trim()) {
