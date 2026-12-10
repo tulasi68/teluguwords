@@ -1,7 +1,7 @@
 "use strict";
 
-const TELUGU_WORD_RE = /[\\u0C00-\\u0C7F]+/gu;
-const SOURCE_SPLIT_RE = /[\\/,;|]+/u;
+const TELUGU_WORD_RE = /[\u0C00-\u0C7F]+/gu;
+const SOURCE_SPLIT_RE = /[\/,;|]+/u;
 
 function createTeluguRewriter(entries = []) {
   const targets = new Set();
@@ -15,7 +15,7 @@ function createTeluguRewriter(entries = []) {
     const sourceText = String(entry.sourceWordAsSupplied || "").normalize("NFC");
     for (const part of sourceText.split(SOURCE_SPLIT_RE)) {
       const source = part.trim();
-      if (!source || !/^[\\u0C00-\\u0C7F]+$/u.test(source)) continue;
+      if (!source || !/^[\u0C00-\u0C7F]+$/u.test(source)) continue;
       if (!sourceTargets.has(source)) sourceTargets.set(source, new Set());
       sourceTargets.get(source).add(target);
     }
