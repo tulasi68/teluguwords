@@ -13,6 +13,10 @@
   const pageStatus = document.getElementById("word-page-status");
   const previousButton = document.getElementById("word-prev");
   const nextButton = document.getElementById("word-next");
+  const sentenceGrid = document.getElementById("contextual-grid");
+  const sentenceSearch = document.getElementById("sentence-search");
+  const sentenceDomainFilter = document.getElementById("source-domain-filter");
+  let sentenceExamples = [];
   const PAGE_SIZE = 20;
   const STORAGE_KEY = "teluguwords-community-preview-v1";
 
@@ -21,6 +25,91 @@
   let currentPage = 0;
   let referenceById = new Map();
   let communityState = readCommunityState();
+
+  function renderSentenceExamples() {
+    if (!sentenceGrid) return;
+    const query = String(sentenceSearch?.value || "").normalize("NFC").trim().toLocaleLowerCase();
+    const kind = sentenceDomainFilter?.value || "all";
+    const visible = sentenceExamples.filter(item => {
+      if (kind !== "all" && item.kind !== kind) return false;
+      const haystack = [item.english, item.officialTelugu, item.acchaTelugu, item.transliteration,
+        item.originalSentence, item.proposedSentence].join(" ").normalize("NFC").toLocaleLowerCase();
+      return !query || haystack.includes(query);
+    });
+    sentenceGrid.replaceChildren();
+    if (!visible.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = sentenceExamples.length ? "No matching examples. Try another word or category." : "Loading sentence examples…";
+      sentenceGrid.append(empty);
+      return;
+    }
+    visible.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "bg-white border border-stone-200 rounded-xl p-4 shadow-sm";
+      const heading = document.createElement("h3");
+      heading.className = "font-semibold text-stone-800";
+      heading.textContent = item.english;
+      const category = document.createElement("p");
+      category.className = "text-xs text-stone-500 mt-1 mb-3";
+      category.textContent = item.kind === "department" ? "Government department" : item.kind === "role" ? "Public office / role" : "Public organisation";
+      const pair = document.createElement("div");
+      pair.className = "grid grid-cols-1 md:grid-cols-2 gap-3";
+      const original = document.createElement("div");
+      original.className = "rounded-lg bg-stone-50 p-3";
+      const originalLabel = document.createElement("p");
+      originalLabel.className = "text-xs uppercase tracking-wide text-stone-500 mb-2";
+      originalLabel.textContent = "Official Sanskritized Telugu";
+      const originalText = document.createElement("p");
+      originalText.className = "te leading-7 text-stone-800";
+      originalText.textContent = item.originalSentence;
+      original.append(originalLabel, originalText);
+      const proposed = document.createElement("div");
+      proposed.className = "rounded-lg bg-amber-50 p-3";
+      const proposedLabel = document.createElement("p");
+      proposedLabel.className = "text-xs uppercase tracking-wide text-amber-800 mb-2";
+      proposedLabel.textContent = "Pure Dravidian Telugu (Accha Telugu)";
+      const proposedText = document.createElement("p");
+      proposedText.className = "te leading-7 text-stone-800";
+      proposedText.textContent = item.proposedSentence;
+      proposed.append(proposedLabel, proposedText);
+      pair.append(original, proposed);
+      const transliteration = document.createElement("p");
+      transliteration.className = "text-xs text-stone-500 mt-3";
+      transliteration.textContent = "Roman transliteration: " + item.transliteration;
+      const note = document.createElement("p");
+      note.className = "text-xs text-stone-500 mt-2";
+      note.textContent = "Illustrative sentence pair · wording supplied for community review; naturalness and official usage have not yet been independently verified.";
+      card.append(heading, category, pair, transliteration, note);
+      sentenceGrid.append(card);
+    });
+  }
+
+  async function loadSentenceExamples() {
+    if (!sentenceGrid) return;
+    try {
+      const response = await fetch("./telugu-lexicon/government-departments.json", { cache: "no-cache" });
+      if (!response.ok) throw new Error("Sentence examples could not be loaded (" + response.status + ").");
+      const data = await response.json();
+      if (data.schemaVersion !== 1 || data.language !== "te" || !Array.isArray(data.entries) ||
+          data.entries.length !== data.entryCount ||
+          data.entries.some(item => !item.id || !item.english || !item.officialTelugu || !item.acchaTelugu ||
+            !item.originalSentence || !item.proposedSentence || !item.transliteration ||
+            !["department", "role", "organization"].includes(item.kind))) {
+        throw new Error("Government vocabulary sentence data is invalid.");
+      }
+      sentenceExamples = data.entries;
+      if (sentenceDomainFilter) sentenceDomainFilter.replaceChildren(
+        new Option("All categories", "all"),
+        new Option("Government departments", "department"),
+        new Option("Public offices / roles", "role"),
+        new Option("Public organisations", "organization")
+      );
+      renderSentenceExamples();
+    } catch (error) {
+      sentenceGrid.textContent = error.message || "Sentence examples are temporarily unavailable.";
+    }
+  }
 
   function readCommunityState() {
     try {
@@ -294,7 +383,7 @@
     renderEntries();
     document.getElementById("words-panel").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  analyzeButton.addEventListener("click", analyzeText);
+  analyzeButton.addEventListener("click", analyzeText);\n  sentenceSearch?.addEventListener("input", renderSentenceExamples);\n  sentenceDomainFilter?.addEventListener("change", renderSentenceExamples);\n  loadSentenceExamples();
 
   store.load().then(async snapshot => {
     allEntries = snapshot.entries;
