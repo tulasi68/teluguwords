@@ -59,3 +59,10 @@ test("applies a user-selected equivalent for an ambiguous word", () => {
     { source: "భోజనం", target: "తిండి", count: 1 }
   ]);
 });
+
+test("the live Telugu vocabulary rewrites the supplied example", async () => {
+  const { readFileSync } = await import("node:fs");
+  const entries = JSON.parse(readFileSync(new URL("../telugu-lexicon/entries.json", import.meta.url), "utf8"));
+  const rewriter = createTeluguRewriter(entries);
+  assert.equal(rewriter.rewrite("క్షీరం తాగండి.").text, "పాలు తాగండి.");
+});
