@@ -210,7 +210,7 @@
 
     const selected = communityState.preferences[entry.id];
     const choices = [
-      { id: "primary", form: entry.lemma, label: entry.category === "Public Place Signboards" ? "Approved for rewriting" : "Approved for rewriting" },
+      { id: "primary", form: entry.lemma, label: "Approved for rewriting" },
       ...(entry.candidates || []).map(candidate => ({
         id: candidate.id, form: candidate.form, label: "Telugu alternative · review pending"
       }))
@@ -235,7 +235,7 @@
     card.innerHTML =
       '<div class="flex items-start justify-between gap-2 mb-3">' +
         '<span class="text-xs font-bold uppercase tracking-wide text-red-800 bg-yellow-100 px-2 py-1 rounded-full">' + escapeHtml(entry.category || "Uncategorised") + '</span>' +
-        '<span class="text-xs text-stone-400">Review pending</span>' +
+        '<span class="text-xs text-stone-400">Approved for rewriting</span>' +
       '</div>' +
       '<div class="mb-3">' +
         '<p class="text-xs font-semibold text-red-700 mb-0.5">' + (entry.category === "Public Place Signboards" ? "English Sign Text" : "Word used in Kannada") + '</p>' +
