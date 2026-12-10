@@ -158,7 +158,8 @@
     "sourceWordAsSupplied": "పక్షి",
     "primaryCandidateReviewStatus": "needs_review",
     "primaryCandidateNativeStatus": "uncertain",
-    "editorialNote": "Bulk CSV import of Achcha Telugu equivalents. Forms are user-supplied and require linguistic verification."
+    "editorialNote": "Bulk CSV import of Achcha Telugu equivalents. Forms are user-supplied and require linguistic verification. The bird entry was already present in the Nature category; transliteration label added from the user's latest list.",
+    "transliteration": "Piṭṭa (user-supplied native Telugu form; review pending)"
   },
   {
     "id": "entry-8",
@@ -97033,5 +97034,184 @@
     "primaryCandidateReviewStatus": "needs_review",
     "primaryCandidateNativeStatus": "uncertain",
     "editorialNote": "Bulk CSV import of Achcha Telugu equivalents. Forms are user-supplied and require linguistic verification."
+  },
+  {
+    "id": "entry-4621",
+    "lemma": "బరువు",
+    "gloss": "Weight",
+    "category": "Weights & Measures",
+    "transliteration": "Baruvu",
+    "sourceWordAsSupplied": "బరువు / తూకం",
+    "candidates": [
+      {
+        "id": "entry-4621-alt-01",
+        "form": "తూకం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4622",
+    "lemma": "త్రాసు",
+    "gloss": "Scale / Balance",
+    "category": "Weights & Measures",
+    "transliteration": "Trāsu",
+    "sourceWordAsSupplied": "త్రాసు / వెయింగ్ మెషీన్",
+    "candidates": [
+      {
+        "id": "entry-4622-alt-01",
+        "form": "తూకం కడ్డీ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4623",
+    "lemma": "పాలు",
+    "gloss": "Quantity / Amount",
+    "category": "Weights & Measures",
+    "transliteration": "Pālu",
+    "sourceWordAsSupplied": "పరిమాణం / మొత్తం",
+    "candidates": [
+      {
+        "id": "entry-4623-alt-01",
+        "form": "మోతాదు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4623-alt-02",
+        "form": "వంతు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4624",
+    "lemma": "సగం",
+    "gloss": "Half / Quarter / Three-Quarter",
+    "category": "Weights & Measures",
+    "transliteration": "Sagam",
+    "sourceWordAsSupplied": "సగం / పావు / ముప్పావు",
+    "candidates": [
+      {
+        "id": "entry-4624-alt-01",
+        "form": "పావు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4624-alt-02",
+        "form": "ముప్పావు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4625",
+    "lemma": "ఒకటిన్నర",
+    "gloss": "One and a Half",
+    "category": "Weights & Measures",
+    "transliteration": "Okaṭinnara",
+    "sourceWordAsSupplied": "ఒకటిన్నర",
+    "candidates": [],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4626",
+    "lemma": "తూము",
+    "gloss": "Grain Measure (Traditional)",
+    "category": "Weights & Measures",
+    "transliteration": "Tūmu",
+    "sourceWordAsSupplied": "తూము / కుంచం / మానిక",
+    "candidates": [
+      {
+        "id": "entry-4626-alt-01",
+        "form": "కుంచం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4626-alt-02",
+        "form": "మానిక",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
   }
 ]
