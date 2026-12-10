@@ -193,7 +193,7 @@
     const end = Math.min(startIndex + PAGE_SIZE, filtered.length);
     const stats = document.getElementById("word-stats");
     if (stats) stats.textContent = filtered.length
-      ? "Showing " + start + "–" + end + " of " + filtered.length + " entries · " + allEntries.length + " pilot entries in the unified list"
+      ? "Showing " + start + "–" + end + " of " + filtered.length + " entries"
       : "0 entries found";
     if (pagination) pagination.classList.toggle("hidden", filtered.length <= PAGE_SIZE);
     if (pageStatus) pageStatus.textContent = filtered.length
@@ -212,7 +212,7 @@
     const choices = [
       { id: "primary", form: entry.lemma, label: "Approved for rewriting" },
       ...(entry.candidates || []).map(candidate => ({
-        id: candidate.id, form: candidate.form, label: "Telugu alternative · review pending"
+        id: candidate.id, form: candidate.form, label: "Telugu alternative"
       }))
     ];
 
@@ -238,7 +238,7 @@
         '<span class="text-xs text-stone-400">Approved for rewriting</span>' +
       '</div>' +
       '<div class="mb-3">' +
-        '<p class="text-xs font-semibold text-red-700 mb-0.5">' + (entry.category === "Public Place Signboards" ? "English Sign Text" : "Word used in Kannada") + '</p>' +
+        '<p class="text-xs font-semibold text-red-700 mb-0.5">' + (entry.category === "Public Place Signboards" ? "English Sign Text" : "Word used in Telugu") + '</p>' +
         '<p class="text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.sourceWordAsSupplied || "—") + '</p>' +
         (entry.category === "Public Place Signboards"
           ? '<p class="text-xs font-semibold text-stone-500 mt-2 mb-0.5">Common / Formal Telugu</p><p class="te text-base text-stone-800">' + escapeHtml(entry.commonFormalTelugu || "—") + '</p>'
@@ -487,7 +487,7 @@
     const references = await store.getReferences();
     referenceById = new Map(references.map(reference => [reference.id, reference]));
     populateCategories();
-    status.textContent = allEntries.length + " Telugu vocabulary entries loaded and available for exact-match rewriting.";
+    status.textContent = "";
     renderEntries();
   }).catch(error => {
     status.textContent = error.message || "Telugu lexicon unavailable.";
