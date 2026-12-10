@@ -210,7 +210,7 @@
 
     const selected = communityState.preferences[entry.id];
     const choices = [
-      { id: "primary", form: entry.lemma, label: entry.category === "Public Place Signboards" ? "Accha Telugu · review pending" : "Native Telugu · review pending" },
+      { id: "primary", form: entry.lemma, label: entry.category === "Public Place Signboards" ? "Approved for rewriting" : "Approved for rewriting" },
       ...(entry.candidates || []).map(candidate => ({
         id: candidate.id, form: candidate.form, label: "Telugu alternative · review pending"
       }))
