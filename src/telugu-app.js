@@ -6,9 +6,11 @@
   const categoryFilter = document.getElementById("category-filter");
   const searchResults = document.getElementById("search-results");
   const textInput = document.getElementById("text-input");
-  const analyzeButton = document.getElementById("analyze-text");
+  const rewriteButton = document.getElementById("rewrite-text");
   const textStatus = document.getElementById("text-status");
-  const tokenContainer = document.getElementById("text-tokens");
+  const tokenContainer = document.getElementById("rewrite-details");
+  const rewriteOutput = document.getElementById("rewrite-output");
+  const copyRewriteButton = document.getElementById("copy-rewrite");
   const pagination = document.getElementById("word-pagination");
   const pageStatus = document.getElementById("word-page-status");
   const previousButton = document.getElementById("word-prev");
@@ -22,6 +24,7 @@
 
   const store = window.TeluguLexiconStore.createTeluguLexiconStore();
   let allEntries = [];
+  let rewriter = null;
   let currentPage = 0;
   let referenceById = new Map();
   let communityState = readCommunityState();
@@ -352,23 +355,82 @@
     }
   }
 
-  async function analyzeText() {
+  function analyzeText() {
     tokenContainer.replaceChildren();
-    const tokens = window.TeluguLanguage.tokenizeTelugu(textInput.value);
-    if (!tokens.length) {
-      textStatus.textContent = "No Telugu-script word forms found.";
+    rewriteOutput.value = "";
+    const input = textInput.value;
+    if (!input.trim()) {
+      textStatus.textContent = "Enter Telugu text to rewrite.";
       return;
     }
-    const unique = [...new Set(tokens)];
-    textStatus.textContent = unique.length + " distinct Telugu-script forms found.";
-    for (const token of unique) {
-      const matches = await store.search(token);
-      const chip = document.createElement("span");
-      chip.className = "token";
-      chip.textContent = token + (matches.length ? " · found in pilot corpus" : " · not yet indexed");
-      tokenContainer.append(chip);
+    if (!rewriter) {
+      textStatus.textContent = "The Telugu vocabulary is still loading. Please try again in a moment.";
+      return;
     }
-    textStatus.textContent += " Corpus matches are not linguistic verification.";
+
+    const result = rewriter.rewrite(input);
+    rewriteOutput.value = result.text;
+    textStatus.textContent = result.replacements
+      ? result.replacements + " exact word match(es) rewritten."
+      : "No unambiguous exact vocabulary matches were found.";
+    if (result.ambiguous.length) {
+      textStatus.textContent += " " + result.ambiguous.length +
+        " ambiguous word(s) were left unchanged.";
+    }
+    if (!result.replacements) {
+      const note = document.createElement("p");
+      note.className = "text-sm text-stone-600";
+      note.textContent = "No words were changed. Words outside the dictionary and words with multiple possible equivalents are kept as written.";
+      tokenContainer.append(note);
+    }
+    if (result.changes.length) {
+      const heading = document.createElement("p");
+      heading.className = "text-sm font-semibold text-stone-700 mb-2";
+      heading.textContent = "Changes made";
+      tokenContainer.append(heading);
+      result.changes.forEach(change => {
+        const item = document.createElement("p");
+        item.className = "text-sm text-stone-700";
+        item.textContent = change.source + " → " + change.target +
+          (change.count > 1 ? " · " + change.count + " occurrences" : "");
+        tokenContainer.append(item);
+      });
+    }
+    if (result.ambiguous.length) {
+      const heading = document.createElement("p");
+      heading.className = "text-sm font-semibold text-amber-800 mt-3 mb-1";
+      heading.textContent = "Needs your choice — left unchanged";
+      tokenContainer.append(heading);
+      const note = document.createElement("p");
+      note.className = "text-sm text-stone-600";
+      note.textContent = result.ambiguous.join(" · ");
+      tokenContainer.append(note);
+    }
+  }
+
+  async function copyRewrittenText() {
+    const value = rewriteOutput.value;
+    if (!value.trim()) {
+      textStatus.textContent = "Rewrite some text before copying.";
+      return;
+    }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(value);
+        textStatus.textContent = "Rewritten Telugu text copied to the clipboard.";
+      } else {
+        rewriteOutput.focus();
+        rewriteOutput.select();
+        const copied = document.execCommand("copy");
+        textStatus.textContent = copied
+          ? "Rewritten Telugu text copied to the clipboard."
+          : "Select the rewritten text and copy it.";
+      }
+    } catch {
+      rewriteOutput.focus();
+      rewriteOutput.select();
+      textStatus.textContent = "Select the rewritten text and copy it.";
+    }
   }
 
   searchInput.addEventListener("input", () => { currentPage = 0; renderEntries(); });
@@ -383,18 +445,19 @@
     renderEntries();
     document.getElementById("words-panel").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  analyzeButton.addEventListener("click", analyzeText);
+  rewriteButton.addEventListener("click", analyzeText);
+  copyRewriteButton.addEventListener("click", copyRewrittenText);
   sentenceSearch?.addEventListener("input", renderSentenceExamples);
   sentenceDomainFilter?.addEventListener("change", renderSentenceExamples);
   loadSentenceExamples();
 
   store.load().then(async snapshot => {
     allEntries = snapshot.entries;
+    rewriter = window.TeluguRewriter.createTeluguRewriter(allEntries);
     const references = await store.getReferences();
     referenceById = new Map(references.map(reference => [reference.id, reference]));
     populateCategories();
-    status.textContent = snapshot.entryCount + " Telugu pilot entries loaded · " + snapshot.pendingCount +
-      " rows held for review. All imported forms remain unverified; community voting and public submissions are not connected yet.";
+    status.textContent = allEntries.length + " Telugu vocabulary entries loaded and available for exact-match rewriting.";
     renderEntries();
   }).catch(error => {
     status.textContent = error.message || "Telugu lexicon unavailable.";
