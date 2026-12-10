@@ -10,5 +10,7 @@
   "sourceFile": "TeluguWords.csv",
   "sourceRowCount": 4620,
   "skippedRows": 2,
-  "skippedCandidates": 1
+  "skippedCandidates": 1,
+  "featuredEntriesFile": "public-place-signboards.json",
+  "featuredEntryCount": 20
 }
