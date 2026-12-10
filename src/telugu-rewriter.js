@@ -22,14 +22,14 @@ function createTeluguRewriter(entries = []) {
   }
 
   const unambiguous = new Map();
-  const ambiguous = new Set();
+  const ambiguous = new Map();
   for (const [source, options] of sourceTargets) {
     if (targets.has(source)) continue;
     if (options.size === 1) unambiguous.set(source, [...options][0]);
-    else if (options.size > 1) ambiguous.add(source);
+    else if (options.size > 1) ambiguous.set(source, [...options].sort());
   }
 
-  function rewrite(text) {
+  function rewrite(text, overrides = {}) {
     const original = String(text ?? "");
     const counts = new Map();
     const unresolved = new Set();
@@ -37,13 +37,17 @@ function createTeluguRewriter(entries = []) {
 
     const rewritten = original.replace(TELUGU_WORD_RE, word => {
       const token = word.normalize("NFC");
-      const replacement = unambiguous.get(token);
+      let replacement = unambiguous.get(token);
+      if (!replacement && ambiguous.has(token)) {
+        const selected = overrides[token];
+        if (selected && ambiguous.get(token).includes(selected)) replacement = selected;
+        else unresolved.add(token);
+      }
       if (replacement) {
         replacements += 1;
         counts.set(token, (counts.get(token) || 0) + 1);
         return replacement;
       }
-      if (ambiguous.has(token)) unresolved.add(token);
       return word;
     });
 
@@ -52,10 +56,14 @@ function createTeluguRewriter(entries = []) {
       replacements,
       changes: [...counts].map(([source, count]) => ({
         source,
-        target: unambiguous.get(source),
+        target: unambiguous.get(source) || overrides[source],
         count
       })),
-      ambiguous: [...unresolved].sort()
+      ambiguous: [...unresolved].sort(),
+      ambiguousOptions: [...unresolved].sort().map(source => ({
+        source,
+        options: ambiguous.get(source)
+      }))
     };
   }
 
