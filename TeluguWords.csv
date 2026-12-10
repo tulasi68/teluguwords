@@ -4625,3 +4625,39 @@
 4624,సగం / పావు / ముప్పావు,Half / Quarter / Three-Quarter,సగం / పావు / ముప్పావు,Weights & Measures
 4625,ఒకటిన్నర,One and a Half,ఒకటిన్నర,Weights & Measures
 4626,తూము / కుంచం / మానిక,Grain Measure (Traditional),తూము / కుంచం / మానిక,Weights & Measures
+4627,"వాతావరణం / శీతోష్ణస్థితి",Weather / Climate,"గాలి-వాన తీరు / వాతావరణం",Weather & Climate
+4628,"సూర్యుడు / ఎండ",Sun / Sunshine,"పొద్దు / ఎండ",Weather & Climate
+4629,"చంద్రుడు / వెన్నెల",Moon / Moonlight,"నెల / వెన్నెల",Weather & Climate
+4630,"ఆకాశం / మేఘాలు",Sky / Clouds,"నింగి / మబ్బులు",Weather & Climate
+4631,"వర్షం / వాన",Rain,"వాన",Weather & Climate
+4632,"గాలి / చలిగాలి",Wind / Breeze,"గాలి / తెమ్మెర",Weather & Climate
+4633,"తుఫాను / గాలివాన",Storm / Cyclone,"గాలివాన / పెనుగాలి",Weather & Climate
+4634,"మెరుపు / ఉరుము",Lightning / Thunder,"మెరుపు / ఉరుము",Weather & Climate
+4635,"వేడి / ఎండాకాలం",Heat / Summer,"కాక / ఎండాకాలం",Weather & Climate
+4636,"చలి / శీతాకాలం",Cold / Winter,"చలి / చలికాలం",Weather & Climate
+4637,"భావన / మనోభావం",Emotion / Feeling,"మనసు తలంపు / తలపు",Emotions & Feelings
+4638,"సంతోషం / ఆనందం",Joy / Happiness,"ఇంపు / సంతోషం / ఉబ్బసం",Emotions & Feelings
+4639,"దుఃఖం / శోకం / బాధ",Sorrow / Grief,"బాధ / దిగులు / కన్నీరు",Emotions & Feelings
+4640,"కోపం / ఆగ్రహం",Anger,"కోపం / కసి / మంట",Emotions & Feelings
+4641,"భయం / ఆందోళన",Fear / Terror,"బెదురు / భయం",Emotions & Feelings
+4642,"ప్రేమ / ఆప్యాయత",Love / Affection,"ఇష్టం / ప్రేమ / ఆప్యాయత",Emotions & Feelings
+4643,"ఆశ్చర్యం / అబ్బురం",Surprise / Wonder,"అబ్బురం / వింత",Emotions & Feelings
+4644,"సిగ్గు / లజ్జ",Shame / Embarrassment,"సిగ్గు",Emotions & Feelings
+4645,"అసూయ / ఈర్ష్య",Jealousy / Envy,"కుళ్లు / కడుపుమంట",Emotions & Feelings
+4646,"ప్రశాంతత / నెమ్మది",Peace / Calmness,"నెమ్మది / కుదురు",Emotions & Feelings
+4647,"ఆశ / కోరిక",Hope / Wish,"ఆశ / కోరిక",Emotions & Feelings
+4648,"ఆందోళన / చింత",Worry / Anxiety,"దిగులు / బెంగ",Emotions & Feelings
+4649,"అమ్మకానికి / అద్దెకు",For Sale / For Rent,"అమ్మకానికి / అద్దెకు",Commerce & Retail
+4650,"షాపు / దుకాణం / అంగడి",Shop / Store,"అంగడి / కొట్టు",Commerce & Retail
+4651,"సూపర్ మార్కెట్ / కిరాణా కొట్టు",Supermarket / General Store,"సరుకుల అంగడి / సరుకుల కూటం",Commerce & Retail
+4652,"హోల్‌సేల్ / టోకు వ్యాపారం",Wholesale,"టోకు అమ్మకం / మూట బేరం",Commerce & Retail
+4653,"రిటైల్ / చిల్లర వ్యాపారం",Retail,"చిల్లర అమ్మకం / చిల్లర బేరం",Commerce & Retail
+4654,"గోదాము / గిడ్డంగి",Warehouse / Godown,"గిడ్డంగి / సరుకుల నిల్వ ఇల్లు",Commerce & Retail
+4655,"షోరూమ్ / ప్రదర్శనశాల",Showroom / Display,"చూపుడు అంగడి / చూపు ఇల్లు",Commerce & Retail
+4656,"బ్రాంచ్ / శాఖ",Branch,"పాయ / తోడు అంగడి",Commerce & Retail
+4657,"సరుకులు / వస్తువులు",Goods / Merchandise,"సరుకులు",Commerce & Retail
+4658,"ధర / రేటు / వెల",Price / Rate,"వెల",Commerce & Retail
+4659,"ఫిక్స్‌డ్ రేటు / స్థిర ధర",Fixed Price,"కట్టుబడి వెల / మారని వెల",Commerce & Retail
+4660,"డిస్కౌంట్ / తగ్గింపు / ఆఫర్",Discount / Offer,"తగ్గింపు / వెల తగ్గింపు",Commerce & Retail
+4661,"క్లియరెన్స్ సేల్",Clearance Sale,"మిగులు సరుకుల అమ్మకం",Commerce & Retail
+4662,"ఫ్రీ / ఉచితం",Free,"ఊరికే / వెలలేనిది",Commerce & Retail
