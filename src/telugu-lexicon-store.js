@@ -34,15 +34,20 @@ function createTeluguLexiconStore(options = {}) {
           (manifest.pendingFile && (!Number.isInteger(manifest.pendingCount) || manifest.pendingCount < 0))) {
         throw new Error("Unsupported or incomplete Telugu lexicon manifest.");
       }
-      const [entryData, referenceData, pendingData] = await Promise.all([
+      const [entryData, referenceData, pendingData, featuredData] = await Promise.all([
         getJson(manifest.entriesFile),
         getJson(manifest.referencesFile),
-        manifest.pendingFile ? getJson(manifest.pendingFile) : Promise.resolve([])
+        manifest.pendingFile ? getJson(manifest.pendingFile) : Promise.resolve([]),
+        manifest.featuredEntriesFile ? getJson(manifest.featuredEntriesFile) : Promise.resolve([])
       ]);
       if (!Array.isArray(entryData) || entryData.length !== manifest.entryCount) {
         throw new Error("Telugu lexicon entry count does not match its manifest.");
       }
       if (!Array.isArray(referenceData)) throw new Error("Telugu reference registry must be an array.");
+      if (!Array.isArray(featuredData) ||
+          (Number.isInteger(manifest.featuredEntryCount) && featuredData.length !== manifest.featuredEntryCount)) {
+        throw new Error("Featured Telugu entry count does not match its manifest.");
+      }
       if (!Array.isArray(pendingData) || pendingData.length !== (manifest.pendingCount || 0)) {
         throw new Error("Telugu pending-review count does not match its manifest.");
       }
@@ -58,7 +63,7 @@ function createTeluguLexiconStore(options = {}) {
       }
 
       const nextById = new Map();
-      for (const entry of entryData) {
+      for (const entry of [...featuredData, ...entryData]) {
         const validation = model.validateTeluguEntry(entry);
         if (!validation.valid) throw new Error("Invalid Telugu lexicon entry " + (entry && entry.id || "(unknown)") + ": " + validation.errors.join("; "));
         if (nextById.has(entry.id)) throw new Error("Duplicate Telugu lexicon entry ID: " + entry.id);
