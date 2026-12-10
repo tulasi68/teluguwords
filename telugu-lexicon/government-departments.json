@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "language": "te",
+  "title": "Government departments, public offices and organisations",
+  "source": "User-supplied vocabulary list",
+  "entryCount": 39,
+  "reviewNote": "The Telugu labels are retained as supplied. Sentence frames are illustrative and are not an endorsement of official status or linguistic naturalness.",
+  "entries": [
+    {
+      "id": "agriculture-cooperation",
+      "english": "Agriculture & Co-operation",
+      "officialTelugu": "వ్యవసాయ, సహకార శాఖ",
+      "acchaTelugu": "సేద్యం, తోడ్పాటు పట్టు",
+      "transliteration": "Sēdyam, Tōḍpāṭu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“వ్యవసాయ, సహకార శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“సేద్యం, తోడ్పాటు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "animal-husbandry-fisheries",
+      "english": "Animal Husbandry & Fisheries",
+      "officialTelugu": "పశుసంవర్ధక, మత్స్య శాఖ",
+      "acchaTelugu": "పశువుల పెంపకం, చేపల పట్టు",
+      "transliteration": "Paśuvula Pempakam, Cēpala Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“పశుసంవర్ధక, మత్స్య శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పశువుల పెంపకం, చేపల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "backward-classes-welfare",
+      "english": "Backward Classes Welfare",
+      "officialTelugu": "వెనుకబడిన తరగతుల సంక్షేమ శాఖ",
+      "acchaTelugu": "వెనుకబడిన తెగల మేలు పట్టు",
+      "transliteration": "Venukabaḍina Tegala Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“వెనుకబడిన తరగతుల సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“వెనుకబడిన తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "consumer-affairs-food-civil-supplies",
+      "english": "Consumer Affairs, Food & Civil Supplies",
+      "officialTelugu": "వినియోగదారుల వ్యవహారాలు, ఆహార, పౌర సరఫరాల శాఖ",
+      "acchaTelugu": "కొనుగోలుదారుల పనులు, తిండి, ఊరి అందజేతల పట్టు",
+      "transliteration": "Konugōludārula Panulu, Tiṇḍi, Ūri Andajētala Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“వినియోగదారుల వ్యవహారాలు, ఆహార, పౌర సరఫరాల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కొనుగోలుదారుల పనులు, తిండి, ఊరి అందజేతల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "education-school-higher",
+      "english": "Education (School & Higher)",
+      "officialTelugu": "విద్యా శాఖ (పాఠశాల, ఉన్నత)",
+      "acchaTelugu": "చదువుల పట్టు (బడి, పైచదువులు)",
+      "transliteration": "Caduvula Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“విద్యా శాఖ (పాఠశాల, ఉన్నత)” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“చదువుల పట్టు (బడి, పైచదువులు)” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "energy",
+      "english": "Energy",
+      "officialTelugu": "ఇంధన శాఖ",
+      "acchaTelugu": "వెలుగు / బలగపు పట్టు",
+      "transliteration": "Velugu / Balagapu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“ఇంధన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“వెలుగు / బలగపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "environment-forests",
+      "english": "Environment & Forests",
+      "officialTelugu": "పర్యావరణ, అటవీ శాఖ",
+      "acchaTelugu": "చుట్టుపక్కల, అడవుల పట్టు",
+      "transliteration": "Cuṭṭupakkala, Aḍavula Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“పర్యావరణ, అటవీ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“చుట్టుపక్కల, అడవుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "finance",
+      "english": "Finance",
+      "officialTelugu": "ఆర్థిక శాఖ",
+      "acchaTelugu": "డబ్బు / సొమ్ము పట్టు",
+      "transliteration": "Ḍabbu / Sommu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“ఆర్థిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“డబ్బు / సొమ్ము పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "general-administration",
+      "english": "General Administration (GAD)",
+      "officialTelugu": "సాధారణ పరిపాలన శాఖ",
+      "acchaTelugu": "మామూలు ఏలుబడి పట్టు",
+      "transliteration": "Māmūlu Ēlubaḍi Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“సాధారణ పరిపాలన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“మామూలు ఏలుబడి పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "health-medical-family-welfare",
+      "english": "Health, Medical & Family Welfare",
+      "officialTelugu": "ఆరోగ్య, వైద్య, కుటుంబ సంక్షేమ శాఖ",
+      "acchaTelugu": "ఒంటి బాగు, మందుల, ఇంటిల్లిపాది మేలు పట్టు",
+      "transliteration": "Oṇṭi Bāgu, Mandula, Iṇṭillipādi Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“ఆరోగ్య, వైద్య, కుటుంబ సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఒంటి బాగు, మందుల, ఇంటిల్లిపాది మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "home-affairs",
+      "english": "Home Affairs",
+      "officialTelugu": "అంతరంగిక (హోమ్) శాఖ",
+      "acchaTelugu": "లోపలి / ఇంటి వ్యవహారాల పట్టు",
+      "transliteration": "Lōpali Vyavahārāla Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“అంతరంగిక (హోమ్) శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“లోపలి / ఇంటి వ్యవహారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "housing",
+      "english": "Housing",
+      "officialTelugu": "గృహ నిర్మాణ శాఖ",
+      "acchaTelugu": "ఇళ్ల కట్టడాల పట్టు",
+      "transliteration": "Iḷḷa Kaṭṭaḍāla Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“గృహ నిర్మాణ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఇళ్ల కట్టడాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "industries-commerce",
+      "english": "Industries & Commerce",
+      "officialTelugu": "పరిశ్రమలు, వాణిజ్య శాఖ",
+      "acchaTelugu": "కర్మాగారాలు, బేరసారాల పట్టు",
+      "transliteration": "Karmāgārālu, Bērasārāla Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“పరిశ్రమలు, వాణిజ్య శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కర్మాగారాలు, బేరసారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "information-technology",
+      "english": "Information Technology (IT)",
+      "officialTelugu": "సమాచార సాంకేతిక శాఖ",
+      "acchaTelugu": "కబుర్ల పనితనం పట్టు",
+      "transliteration": "Kaburla Panitanam Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“సమాచార సాంకేతిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కబుర్ల పనితనం పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "labour-employment",
+      "english": "Labour & Employment",
+      "officialTelugu": "కార్మిక, ఉపాధి శాఖ",
+      "acchaTelugu": "పనివారి, కూలి పనుల పట్టు",
+      "transliteration": "Panivāri, Kūli Panula Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“కార్మిక, ఉపాధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పనివారి, కూలి పనుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "law-justice",
+      "english": "Law & Justice",
+      "officialTelugu": "న్యాయ శాఖ",
+      "acchaTelugu": "కట్టుబాటు / తీర్పుల పట్టు",
+      "transliteration": "Kaṭṭubāṭu / Tīrpula Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“న్యాయ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కట్టుబాటు / తీర్పుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "minorities-welfare",
+      "english": "Minorities Welfare",
+      "officialTelugu": "అల్పసంఖ్యాక వర్గాల సంక్షేమ శాఖ",
+      "acchaTelugu": "తక్కువ మంది తెగల మేలు పట్టు",
+      "transliteration": "Takkuva Mandi Tegala Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“అల్పసంఖ్యాక వర్గాల సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“తక్కువ మంది తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "municipal-administration-urban-development",
+      "english": "Municipal Administration & Urban Dev.",
+      "officialTelugu": "పురపాలక పరిపాలన, పట్టణాభివృద్ధి శాఖ",
+      "acchaTelugu": "పట్టణాల ఏలుబడి, పెంపు పట్టు",
+      "transliteration": "Paṭṭaṇāla Ēlubaḍi, Pempu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“పురపాలక పరిపాలన, పట్టణాభివృద్ధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పట్టణాల ఏలుబడి, పెంపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "panchayat-raj-rural-development",
+      "english": "Panchayat Raj & Rural Development",
+      "officialTelugu": "పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి శాఖ",
+      "acchaTelugu": "పల్లెల ఏలుబడి, ఊళ్ల పెంపు పట్టు",
+      "transliteration": "Pallela Ēlubaḍi, Ūḷḷa Pempu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పల్లెల ఏలుబడి, ఊళ్ల పెంపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "planning",
+      "english": "Planning",
+      "officialTelugu": "ప్రణాళిక శాఖ",
+      "acchaTelugu": "కట్టడి / ఏర్పాటు పట్టు",
+      "transliteration": "Kaṭṭaḍi / Ērpāṭu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“ప్రణాళిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కట్టడి / ఏర్పాటు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "revenue",
+      "english": "Revenue",
+      "officialTelugu": "రెవెన్యూ / భూ పరిపాలన శాఖ",
+      "acchaTelugu": "రాబడి / నేల ఏలుబడి పట్టు",
+      "transliteration": "Rābaḍi / Nēla Ēlubaḍi Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“రెవెన్యూ / భూ పరిపాలన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“రాబడి / నేల ఏలుబడి పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "social-welfare",
+      "english": "Social Welfare",
+      "officialTelugu": "సాంఘిక సంక్షేమ శాఖ",
+      "acchaTelugu": "జనం / సంఘపు మేలు పట్టు",
+      "transliteration": "Janam / Saṅghapu Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“సాంఘిక సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“జనం / సంఘపు మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "transport-roads-buildings",
+      "english": "Transport, Roads & Buildings",
+      "officialTelugu": "రవాణా, రహదారులు, భవనాల శాఖ",
+      "acchaTelugu": "రాకపోకలు, దారులు, మేడల పట్టు",
+      "transliteration": "Rākapōkalu, Dārulu, Mēḍala Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“రవాణా, రహదారులు, భవనాల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“రాకపోకలు, దారులు, మేడల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "tribal-welfare",
+      "english": "Tribal Welfare",
+      "officialTelugu": "గిరిజన సంక్షేమ శాఖ",
+      "acchaTelugu": "కొండకోనల తెగల మేలు పట్టు",
+      "transliteration": "Koṇḍakōnala Tegala Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“గిరిజన సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కొండకోనల తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "water-resources-irrigation",
+      "english": "Water Resources / Irrigation",
+      "officialTelugu": "జల వనరుల / నీటిపారుదల శాఖ",
+      "acchaTelugu": "నీటి వనరుల / నీళ్ల పారుదల పట్టు",
+      "transliteration": "Nīṭi Vanarula / Nīḷḷa Pārudala Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“జల వనరుల / నీటిపారుదల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“నీటి వనరుల / నీళ్ల పారుదల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "women-child-welfare",
+      "english": "Women & Child Welfare",
+      "officialTelugu": "స్త్రీ, శిశు సంక్షేమ శాఖ",
+      "acchaTelugu": "ఆడవారి, పసిపిల్లల మేలు పట్టు",
+      "transliteration": "Āḍavāri, Pasipillala Mēlu Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“స్త్రీ, శిశు సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఆడవారి, పసిపిల్లల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "youth-tourism-culture",
+      "english": "Youth, Tourism & Culture",
+      "officialTelugu": "యువజన, పర్యాటక, సాంస్కృతిక శాఖ",
+      "acchaTelugu": "పడుచువారి, తిరుగుడు, ఆచారాల పట్టు",
+      "transliteration": "Paḍucuvāri, Tiruguḍu, Ācārāla Paṭṭu",
+      "kind": "department",
+      "originalSentence": "“యువజన, పర్యాటక, సాంస్కృతిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పడుచువారి, తిరుగుడు, ఆచారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "village-revenue-officer",
+      "english": "Village Revenue Officer (VRO)",
+      "officialTelugu": "గ్రామ రెవెన్యూ అధికారి",
+      "acchaTelugu": "ఊరి రాబడి కొలువుకాడు",
+      "transliteration": "Ūri Rābaḍi Koluvukāḍu",
+      "kind": "role",
+      "originalSentence": "“గ్రామ రెవెన్యూ అధికారి” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఊరి రాబడి కొలువుకాడు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "village-revenue-assistant",
+      "english": "Village Revenue Assistant (VRA)",
+      "officialTelugu": "గ్రామ రెవెన్యూ సహాయకుడు",
+      "acchaTelugu": "ఊరి రాబడి తోడుకాడు",
+      "transliteration": "Ūri Rābaḍi Tōḍukāḍu",
+      "kind": "role",
+      "originalSentence": "“గ్రామ రెవెన్యూ సహాయకుడు” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఊరి రాబడి తోడుకాడు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "panchayat-secretary",
+      "english": "Panchayat Secretary",
+      "officialTelugu": "పంచాయతీ కార్యదర్శి",
+      "acchaTelugu": "పల్లె కూటమి వ్రాయసకాడు",
+      "transliteration": "Palle Kūṭami Vrāyasakāḍu",
+      "kind": "role",
+      "originalSentence": "“పంచాయతీ కార్యదర్శి” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“పల్లె కూటమి వ్రాయసకాడు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "sarpanch-village-head",
+      "english": "Sarpanch / Village Head",
+      "officialTelugu": "సర్పంచ్ / గ్రామ అధ్యక్షుడు",
+      "acchaTelugu": "ఊరి పెద్ద / పల్లె ఏలిక",
+      "transliteration": "Ūri Pedda / Palle Ēlika",
+      "kind": "role",
+      "originalSentence": "“సర్పంచ్ / గ్రామ అధ్యక్షుడు” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఊరి పెద్ద / పల్లె ఏలిక” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "village-accountant-karanam",
+      "english": "Village Accountant (Historical Karanam)",
+      "officialTelugu": "కరణం",
+      "acchaTelugu": "ఊరి లెక్కల వ్రాయసకాడు",
+      "transliteration": "Ūri Lekkala Vrāyasakāḍu",
+      "kind": "role",
+      "originalSentence": "“కరణం” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఊరి లెక్కల వ్రాయసకాడు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "road-transport-corporation",
+      "english": "Road Transport Corporation (RTC)",
+      "officialTelugu": "రోడ్డు రవాణా సంస్థ",
+      "acchaTelugu": "దారి రాకపోకల కూటమి",
+      "transliteration": "Dāri Rākapōkala Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“రోడ్డు రవాణా సంస్థ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“దారి రాకపోకల కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "electricity-transmission-distribution",
+      "english": "Electricity Transmission / Distribution",
+      "officialTelugu": "విద్యుత్ సరఫరా సంస్థ",
+      "acchaTelugu": "మెరుపు వెలుగు అందజేత కూటమి",
+      "transliteration": "Merupu Velugu Andajēta Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“విద్యుత్ సరఫరా సంస్థ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“మెరుపు వెలుగు అందజేత కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "pollution-control-board",
+      "english": "Pollution Control Board",
+      "officialTelugu": "కాలుష్య నియంత్రణ మండలి",
+      "acchaTelugu": "మురికి అడ్డుకట్ట కూటమి",
+      "transliteration": "Muriki Aḍḍukaṭṭa Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“కాలుష్య నియంత్రణ మండలి” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“మురికి అడ్డుకట్ట కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "housing-board",
+      "english": "Housing Board",
+      "officialTelugu": "గృహ నిర్మాణ మండలి",
+      "acchaTelugu": "ఇళ్ల కట్టడాల కూటమి",
+      "transliteration": "Iḷḷa Kaṭṭaḍāla Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“గృహ నిర్మాణ మండలి” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఇళ్ల కట్టడాల కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "tourism-development-corporation",
+      "english": "Tourism Development Corporation",
+      "officialTelugu": "పర్యాటక అభివృద్ధి సంస్థ",
+      "acchaTelugu": "తిరుగుడు పెంపు కూటమి",
+      "transliteration": "Tiruguḍu Pempu Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“పర్యాటక అభివృద్ధి సంస్థ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“తిరుగుడు పెంపు కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "civil-supplies-corporation",
+      "english": "Civil Supplies Corporation",
+      "officialTelugu": "పౌర సరఫరాల సంస్థ",
+      "acchaTelugu": "ఊరి సరుకుల అందజేత కూటమి",
+      "transliteration": "Ūri Sarukula Andajēta Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“పౌర సరఫరాల సంస్థ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“ఊరి సరుకుల అందజేత కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    },
+    {
+      "id": "industrial-infrastructure-corp",
+      "english": "Industrial Infrastructure Corp. (APIIC / TGIIC)",
+      "officialTelugu": "పారిశ్రామిక మౌలిక సదుపాయాల సంస్థ",
+      "acchaTelugu": "కర్మాగారాల పునాది ఏర్పాట్ల కూటమి",
+      "transliteration": "Karmāgārāla Punādi Ērpāṭla Kūṭami",
+      "kind": "organization",
+      "originalSentence": "“పారిశ్రామిక మౌలిక సదుపాయాల సంస్థ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
+      "proposedSentence": "“కర్మాగారాల పునాది ఏర్పాట్ల కూటమి” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+    }
+  ]
+}
