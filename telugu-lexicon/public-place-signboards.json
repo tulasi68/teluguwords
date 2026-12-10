@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sign-entrance",
+    "lemma": "లోపలికి దారి / చేరు దారి",
+    "gloss": "Entrance",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Entrance",
+    "commonFormalTelugu": "ప్రవేశం / లోపలికి దారి",
+    "transliteration": "Lōpaliki Dāri",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-exit",
+    "lemma": "బయటకు దారి / వెడలు దారి",
+    "gloss": "Exit",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Exit",
+    "commonFormalTelugu": "నిష్క్రమణ / బయటకు దారి",
+    "transliteration": "Bayaṭaku Dāri",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-no-entry",
+    "lemma": "లోపలికి రాకూడదు / చొరబాటు లేదు",
+    "gloss": "No Entry",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "No Entry",
+    "commonFormalTelugu": "ప్రవేశం లేదు / రాకూడదు",
+    "transliteration": "Rākūḍadu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-danger-high-voltage",
+    "lemma": "ముప్పు / నిప్పులాంటి మెరుపు",
+    "gloss": "Danger / High Voltage",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Danger / High Voltage",
+    "commonFormalTelugu": "ప్రమాదం / అధిక విద్యుత్",
+    "transliteration": "Muppu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-push",
+    "lemma": "నెట్టండి / తోయండి",
+    "gloss": "Push",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Push",
+    "commonFormalTelugu": "తోయండి / నెట్టండి",
+    "transliteration": "Neṭṭaṇḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-pull",
+    "lemma": "లాగండి",
+    "gloss": "Pull",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Pull",
+    "commonFormalTelugu": "లాగండి",
+    "transliteration": "Lāgaṇḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-open",
+    "lemma": "తెరిచి ఉంది / తెరువు",
+    "gloss": "Open",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Open",
+    "commonFormalTelugu": "తెరిచి ఉంది",
+    "transliteration": "Terici Undi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-closed",
+    "lemma": "మూసి ఉంది / మూత",
+    "gloss": "Closed",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Closed",
+    "commonFormalTelugu": "మూసి ఉంది",
+    "transliteration": "Mūsi Undi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-parking",
+    "lemma": "బండ్ల నిలుపు చోటు",
+    "gloss": "Parking",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Parking",
+    "commonFormalTelugu": "పార్కింగ్ / వాహనాల నిలుపు",
+    "transliteration": "Baṇḍla Nilupu Cōṭu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-no-parking",
+    "lemma": "బండ్లు నిలపరాదు",
+    "gloss": "No Parking",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "No Parking",
+    "commonFormalTelugu": "పార్కింగ్ నిషిద్ధం / నిలపరాదు",
+    "transliteration": "Baṇḍlu Nilaparādu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-one-way",
+    "lemma": "ఒకే వైపు దారి",
+    "gloss": "One Way",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "One Way",
+    "commonFormalTelugu": "ఏకముఖ దారి",
+    "transliteration": "Okē Vaipu Dāri",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-speed-limit",
+    "lemma": "వడి కట్టుబాటు",
+    "gloss": "Speed Limit",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Speed Limit",
+    "commonFormalTelugu": "వేగ పరిమితి",
+    "transliteration": "Vaḍi Kaṭṭubāṭu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-caution-danger",
+    "lemma": "కనిపెట్టి నడవండి / ముప్పు",
+    "gloss": "Caution / Danger",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Caution / Danger",
+    "commonFormalTelugu": "జాగ్రత్త / ప్రమాదం",
+    "transliteration": "Kanipeṭṭi Naḍavaṇḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-restroom-toilet",
+    "lemma": "నీళ్ల ఇల్లు / మరుగుదొడ్డి",
+    "gloss": "Restroom / Toilet",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Restroom / Toilet",
+    "commonFormalTelugu": "మరుగుదొడ్డి / శౌచాలయం",
+    "transliteration": "Marugudoḍḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-drinking-water",
+    "lemma": "మంచినీళ్లు",
+    "gloss": "Drinking Water",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Drinking Water",
+    "commonFormalTelugu": "మంచినీరు / త్రాగునీరు",
+    "transliteration": "Mañcinīḷḷu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-reception-enquiry",
+    "lemma": "అడుగుడు చావడి / విచారణ",
+    "gloss": "Reception / Enquiry",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Reception / Enquiry",
+    "commonFormalTelugu": "విచారణ / రిసెప్షన్",
+    "transliteration": "Aḍuguḍu Cāvaḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-no-smoking",
+    "lemma": "పొగ తాగరాదు",
+    "gloss": "No Smoking",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "No Smoking",
+    "commonFormalTelugu": "ధూమపానం నిషిద్ధం",
+    "transliteration": "Poga Tāgarādu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-silence-please",
+    "lemma": "చప్పుడు చేయకండి / నెమ్మదిగా",
+    "gloss": "Silence Please",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Silence Please",
+    "commonFormalTelugu": "నిశ్శబ్దం పాటించండి",
+    "transliteration": "Cappuḍu Cēyakaṇḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-no-photography",
+    "lemma": "బొమ్మలు తీయరాదు",
+    "gloss": "No Photography",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "No Photography",
+    "commonFormalTelugu": "ఫోటోలు తీయరాదు",
+    "transliteration": "Bommalu Tīyarādu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-keep-clean",
+    "lemma": "ఊరు / చోటు శుభ్రంగా ఉంచండి",
+    "gloss": "Keep Clean",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied signboard wording; linguistic and public-safety review pending."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Keep Clean",
+    "commonFormalTelugu": "పరిశుభ్రత పాటించండి",
+    "transliteration": "Śubhraṅgā Uñcaṇḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  }
+]
