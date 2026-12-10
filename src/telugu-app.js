@@ -71,7 +71,7 @@
       if (!query) return true;
       const searchable = [
         entry.lemma, entry.gloss, entry.category, entry.sourceWordAsSupplied,
-        entry.transliteration, ...(entry.candidates || []).map(item => item.form)
+        entry.commonFormalTelugu, entry.transliteration, ...(entry.candidates || []).map(item => item.form)
       ].join(" ").normalize("NFC").toLocaleLowerCase();
       return searchable.includes(query);
     });
@@ -117,7 +117,7 @@
 
     const selected = communityState.preferences[entry.id];
     const choices = [
-      { id: "primary", form: entry.lemma, label: "Native Telugu · review pending" },
+      { id: "primary", form: entry.lemma, label: entry.category === "Public Place Signboards" ? "Accha Telugu · review pending" : "Native Telugu · review pending" },
       ...(entry.candidates || []).map(candidate => ({
         id: candidate.id, form: candidate.form, label: "Telugu alternative · review pending"
       }))
@@ -145,13 +145,15 @@
         '<span class="text-xs text-stone-400">Review pending</span>' +
       '</div>' +
       '<div class="mb-3">' +
-        '<p class="text-xs font-semibold text-red-700 mb-0.5">Word used in Kannada</p>' +
+        '<p class="text-xs font-semibold text-red-700 mb-0.5">' + (entry.category === "Public Place Signboards" ? "English Sign Text" : "Word used in Kannada") + '</p>' +
         '<p class="text-2xl font-semibold text-red-900 break-words">' + escapeHtml(entry.sourceWordAsSupplied || "—") + '</p>' +
-        '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>' +
+        (entry.category === "Public Place Signboards"
+          ? '<p class="text-xs font-semibold text-stone-500 mt-2 mb-0.5">Common / Formal Telugu</p><p class="te text-base text-stone-800">' + escapeHtml(entry.commonFormalTelugu || "—") + '</p>'
+          : '<p class="text-sm text-stone-600 mt-1">' + escapeHtml(entry.gloss) + '</p>') +
       '</div>' +
       '<section class="rounded-xl bg-yellow-50/70 border border-yellow-200 px-3 py-3">' +
-        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">Suggested Telugu Alternatives</h3>' +
-        '<div class="grid grid-cols-[112px_1fr] gap-2 py-2 border-b border-stone-100"><span class="text-xs text-stone-500">Native Telugu</span><span class="te text-base text-stone-800">' + escapeHtml(entry.lemma) + '</span></div>' +
+        '<h3 class="text-xs font-semibold uppercase tracking-wide text-stone-600 mb-2">' + (entry.category === "Public Place Signboards" ? "Pure Dravidian Telugu (Accha Telugu)" : "Suggested Telugu Alternatives") + '</h3>' +
+        '<div class="grid grid-cols-[112px_1fr] gap-2 py-2 border-b border-stone-100"><span class="text-xs text-stone-500">' + (entry.category === "Public Place Signboards" ? "Accha Telugu" : "Native Telugu") + '</span><span class="te text-base text-stone-800">' + escapeHtml(entry.lemma) + (entry.transliteration ? '<span class="block text-xs text-stone-500 mt-1">' + escapeHtml(entry.transliteration) + '</span>' : '') + '</span></div>' +
         (choices.length > 1 ? '<div class="flex flex-col gap-2 mt-2">' + candidateButtons + '</div>' : '') +
       '</section>' +
       '<div class="mt-3 pt-3 border-t border-stone-100">' +
