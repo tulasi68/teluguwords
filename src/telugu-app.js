@@ -383,7 +383,10 @@
     renderEntries();
     document.getElementById("words-panel").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  analyzeButton.addEventListener("click", analyzeText);\n  sentenceSearch?.addEventListener("input", renderSentenceExamples);\n  sentenceDomainFilter?.addEventListener("change", renderSentenceExamples);\n  loadSentenceExamples();
+  analyzeButton.addEventListener("click", analyzeText);
+  sentenceSearch?.addEventListener("input", renderSentenceExamples);
+  sentenceDomainFilter?.addEventListener("change", renderSentenceExamples);
+  loadSentenceExamples();
 
   store.load().then(async snapshot => {
     allEntries = snapshot.entries;
