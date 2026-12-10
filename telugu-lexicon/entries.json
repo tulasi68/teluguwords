@@ -97213,5 +97213,963 @@
     "primaryCandidateReviewStatus": "needs_review",
     "primaryCandidateNativeStatus": "uncertain",
     "editorialNote": "Added from the user's vocabulary list. Forms and transliteration are retained as supplied; independent linguistic verification is pending."
+  },
+  {
+    "id": "entry-4627",
+    "lemma": "గాలి-వాన తీరు",
+    "gloss": "Weather / Climate",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4627-alt-01",
+        "form": "వాతావరణం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "వాతావరణం / శీతోష్ణస్థితి",
+    "transliteration": "Gāli-Vāna Tīru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4628",
+    "lemma": "పొద్దు",
+    "gloss": "Sun / Sunshine",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4628-alt-01",
+        "form": "ఎండ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "సూర్యుడు / ఎండ",
+    "transliteration": "Poddu / Eṇḍa",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4629",
+    "lemma": "నెల",
+    "gloss": "Moon / Moonlight",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4629-alt-01",
+        "form": "వెన్నెల",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "చంద్రుడు / వెన్నెల",
+    "transliteration": "Nela / Vennela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4630",
+    "lemma": "నింగి",
+    "gloss": "Sky / Clouds",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4630-alt-01",
+        "form": "మబ్బులు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఆకాశం / మేఘాలు",
+    "transliteration": "Niṅgi / Mabbulu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4631",
+    "lemma": "వాన",
+    "gloss": "Rain",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "వర్షం / వాన",
+    "transliteration": "Vāna",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4632",
+    "lemma": "గాలి",
+    "gloss": "Wind / Breeze",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4632-alt-01",
+        "form": "తెమ్మెర",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "గాలి / చలిగాలి",
+    "transliteration": "Gāli / Temmera",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4633",
+    "lemma": "గాలివాన",
+    "gloss": "Storm / Cyclone",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4633-alt-01",
+        "form": "పెనుగాలి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "తుఫాను / గాలివాన",
+    "transliteration": "Gālivāna / Penugāli",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4634",
+    "lemma": "మెరుపు",
+    "gloss": "Lightning / Thunder",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4634-alt-01",
+        "form": "ఉరుము",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "మెరుపు / ఉరుము",
+    "transliteration": "Merupu / Urumu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4635",
+    "lemma": "కాక",
+    "gloss": "Heat / Summer",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4635-alt-01",
+        "form": "ఎండాకాలం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "వేడి / ఎండాకాలం",
+    "transliteration": "Kāka / Eṇḍākālam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4636",
+    "lemma": "చలి",
+    "gloss": "Cold / Winter",
+    "category": "Weather & Climate",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4636-alt-01",
+        "form": "చలికాలం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "చలి / శీతాకాలం",
+    "transliteration": "Cali / Calikālam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4637",
+    "lemma": "మనసు తలంపు",
+    "gloss": "Emotion / Feeling",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4637-alt-01",
+        "form": "తలపు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "భావన / మనోభావం",
+    "transliteration": "Talapu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4638",
+    "lemma": "ఇంపు",
+    "gloss": "Joy / Happiness",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4638-alt-01",
+        "form": "సంతోషం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4638-alt-02",
+        "form": "ఉబ్బసం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "సంతోషం / ఆనందం",
+    "transliteration": "Impu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4639",
+    "lemma": "బాధ",
+    "gloss": "Sorrow / Grief",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4639-alt-01",
+        "form": "దిగులు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4639-alt-02",
+        "form": "కన్నీరు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "దుఃఖం / శోకం / బాధ",
+    "transliteration": "Digulu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4640",
+    "lemma": "కోపం",
+    "gloss": "Anger",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4640-alt-01",
+        "form": "కసి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4640-alt-02",
+        "form": "మంట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "కోపం / ఆగ్రహం",
+    "transliteration": "Kasi / Maṇṭa",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4641",
+    "lemma": "బెదురు",
+    "gloss": "Fear / Terror",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4641-alt-01",
+        "form": "భయం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "భయం / ఆందోళన",
+    "transliteration": "Beduru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4642",
+    "lemma": "ఇష్టం",
+    "gloss": "Love / Affection",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4642-alt-01",
+        "form": "ప్రేమ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      },
+      {
+        "id": "entry-4642-alt-02",
+        "form": "ఆప్యాయత",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ప్రేమ / ఆప్యాయత",
+    "transliteration": "Iṣṭam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4643",
+    "lemma": "అబ్బురం",
+    "gloss": "Surprise / Wonder",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4643-alt-01",
+        "form": "వింత",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఆశ్చర్యం / అబ్బురం",
+    "transliteration": "Abburam / Vinta",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4644",
+    "lemma": "సిగ్గు",
+    "gloss": "Shame / Embarrassment",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "సిగ్గు / లజ్జ",
+    "transliteration": "Siggu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4645",
+    "lemma": "కుళ్లు",
+    "gloss": "Jealousy / Envy",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4645-alt-01",
+        "form": "కడుపుమంట",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "అసూయ / ఈర్ష్య",
+    "transliteration": "Kuḷḷu / Kaḍupumaṇṭa",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4646",
+    "lemma": "నెమ్మది",
+    "gloss": "Peace / Calmness",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4646-alt-01",
+        "form": "కుదురు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ప్రశాంతత / నెమ్మది",
+    "transliteration": "Nemmadi / Kuduru",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4647",
+    "lemma": "ఆశ",
+    "gloss": "Hope / Wish",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4647-alt-01",
+        "form": "కోరిక",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఆశ / కోరిక",
+    "transliteration": "Kōrika",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4648",
+    "lemma": "దిగులు",
+    "gloss": "Worry / Anxiety",
+    "category": "Emotions & Feelings",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4648-alt-01",
+        "form": "బెంగ",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఆందోళన / చింత",
+    "transliteration": "Benga",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4649",
+    "lemma": "అమ్మకానికి",
+    "gloss": "For Sale / For Rent",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4649-alt-01",
+        "form": "అద్దెకు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "అమ్మకానికి / అద్దెకు",
+    "transliteration": "Ammakāniki / Addeku",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4650",
+    "lemma": "అంగడి",
+    "gloss": "Shop / Store",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4650-alt-01",
+        "form": "కొట్టు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "షాపు / దుకాణం / అంగడి",
+    "transliteration": "Aṅgaḍi / Koṭṭu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4651",
+    "lemma": "సరుకుల అంగడి",
+    "gloss": "Supermarket / General Store",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4651-alt-01",
+        "form": "సరుకుల కూటం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "సూపర్ మార్కెట్ / కిరాణా కొట్టు",
+    "transliteration": "Sarukula Aṅgaḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4652",
+    "lemma": "టోకు అమ్మకం",
+    "gloss": "Wholesale",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4652-alt-01",
+        "form": "మూట బేరం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "హోల్‌సేల్ / టోకు వ్యాపారం",
+    "transliteration": "Ṭōku Ammakam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4653",
+    "lemma": "చిల్లర అమ్మకం",
+    "gloss": "Retail",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4653-alt-01",
+        "form": "చిల్లర బేరం",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "రిటైల్ / చిల్లర వ్యాపారం",
+    "transliteration": "Cillara Ammakam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4654",
+    "lemma": "గిడ్డంగి",
+    "gloss": "Warehouse / Godown",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4654-alt-01",
+        "form": "సరుకుల నిల్వ ఇల్లు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "గోదాము / గిడ్డంగి",
+    "transliteration": "Giḍḍaṅgi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4655",
+    "lemma": "చూపుడు అంగడి",
+    "gloss": "Showroom / Display",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4655-alt-01",
+        "form": "చూపు ఇల్లు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "షోరూమ్ / ప్రదర్శనశాల",
+    "transliteration": "Cūpuḍu Aṅgaḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4656",
+    "lemma": "పాయ",
+    "gloss": "Branch",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4656-alt-01",
+        "form": "తోడు అంగడి",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "బ్రాంచ్ / శాఖ",
+    "transliteration": "Pāya / Tōḍu Aṅgaḍi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4657",
+    "lemma": "సరుకులు",
+    "gloss": "Goods / Merchandise",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "సరుకులు / వస్తువులు",
+    "transliteration": "Sarukulu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4658",
+    "lemma": "వెల",
+    "gloss": "Price / Rate",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "ధర / రేటు / వెల",
+    "transliteration": "Vela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4659",
+    "lemma": "కట్టుబడి వెల",
+    "gloss": "Fixed Price",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4659-alt-01",
+        "form": "మారని వెల",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఫిక్స్‌డ్ రేటు / స్థిర ధర",
+    "transliteration": "Kaṭṭubaḍi Vela",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4660",
+    "lemma": "తగ్గింపు",
+    "gloss": "Discount / Offer",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4660-alt-01",
+        "form": "వెల తగ్గింపు",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "డిస్కౌంట్ / తగ్గింపు / ఆఫర్",
+    "transliteration": "Taggimpu",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4661",
+    "lemma": "మిగులు సరుకుల అమ్మకం",
+    "gloss": "Clearance Sale",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "క్లియరెన్స్ సేల్",
+    "transliteration": "Migulu Sarukula Ammakam",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
+  },
+  {
+    "id": "entry-4662",
+    "lemma": "ఊరికే",
+    "gloss": "Free",
+    "category": "Commerce & Retail",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied form; no etymological claim is made. Linguistic review required."
+    },
+    "sourceRefs": [],
+    "candidates": [
+      {
+        "id": "entry-4662-alt-01",
+        "form": "వెలలేనిది",
+        "kind": "unclassified",
+        "reviewStatus": "needs_review",
+        "nativeStatus": "uncertain",
+        "etymologyClassification": "unknown",
+        "evidence": []
+      }
+    ],
+    "sourceWordAsSupplied": "ఫ్రీ / ఉచితం",
+    "transliteration": "Ūrikē / Velalēnidi",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's supplied list. Telugu forms and transliteration are retained as supplied; native-origin and usage claims have not been independently verified."
   }
 ]
