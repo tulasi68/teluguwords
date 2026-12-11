@@ -27,4 +27,4 @@ No root LICENSE file was present in the pinned source revision. Confirm the inte
 
 ## Telugu vocabulary import
 
-The active Telugu corpus is imported from the repository-root `TeluguWords.csv` (4,620 source rows). Invalid rows and invalid-script candidate forms are excluded by the importer; every retained primary entry and candidate is marked `needs_review` / `uncertain`. No etymological or native-origin claim is inferred from the CSV. Rebuild the app corpus with `node scripts/import-categorized-csv.mjs`.
+The active Telugu corpus is imported from the repository-root `TeluguWords.csv` (5386 source rows). The 878-line supplemental vocabulary list is stored in four manifest-linked JSON shards: 154 headwords merge additional candidates into existing entries and 724 create new entries. The browser store validates the supplemental records and keeps all added forms marked `needs_review` / `uncertain`; no etymological or native-origin claim is inferred from the supplied list. Running `node scripts/import-categorized-csv.mjs` rebuilds the complete corpus directly from the CSV.
