@@ -1,4 +1,4 @@
-﻿Entry ID,Telugu Word / Equivalent,English Meaning,Native Dravidian / Achcha Telugu Equivalent,Category / Domain
+﻿﻿Entry ID,Telugu Word / Equivalent,English Meaning,Native Dravidian / Achcha Telugu Equivalent,Category / Domain
 1,క్షీరం,Milk,"పాలు,",Nature
 2,సర్పం / నాగం,Snake,"పాము,",Nature
 3,వృక్షం,Tree,"చెట్టు,మ్రాని",Nature
@@ -14,11 +14,11 @@
 13,సూర్యుడు,Sun,"ఎండ,పొద్దు",Geography
 14,రాత్రి,Night,"రేయి,చీకటి,ఇరులు",Nature
 15,అగ్ని,Fire,"నిప్పు,మంట,సెగ",Nature
-16,ఆకాశం,Sky,"నిగ్గడము,బయలు,వినువు",Geography
+16,ఆకాశం,Sky,"నిగ్గడము,బయలు,వినువు, ఆకాశం, నింగి",Geography
 17,భూమి,Earth / Ground,"నేల,మన్ను,ఇల",Health
 18,వాయువు,Wind / Air,"గాలి,తెန်းగాలి",Geography
 19,సంవత్సరం,Rain,"వాన,జల్లు",Geography
-20,పర్వతం,Mountain / Hill,"కొండ,మల",Geography
+20,పర్వతం,Mountain / Hill,"కొండ,మల, గట్టు, గుబ్బలి",Geography
 21,అరణ్యం / వనం,Forest,"అడవి,కాట",Health
 22,హస్తం,Hand,"చేయి,",Health
 23,నయనం / నేత్రం / అక్షి,Eye,"కన్ను,చూపు",Health
@@ -63,7 +63,7 @@
 62,నాగరిక,Citizen / Urbanite,"పురవాసి,ఊరివాడు",Civic & Government
 63,సార్వజనిక,ಎಲ್ಲರ / ಊರಿನ / ನಾಡಿನ,"నలుగురి,పొరుగు",Newspaper / General Corpus
 64,బాధ్యత,Responsibility,"బరువు,బాధ్యత",Newspaper / General Corpus
-65,ఔషధం,Medicine / drug,"మందు,",Health
+65,ఔషధం,Medicine / drug,"మందు,, నోమందు",Health
 66,వ్యాధి,Disease / Illness,"జబ్బు,రోగాలు",Health
 67,చికిత్స,Treatment,",",Health
 68,కుటుంబం,Family,"ఇల్లు,",Household
@@ -88,18 +88,18 @@
 87,వంతెన,Bridge,"వంక,వంతెన,సేతువు",Newspaper / General Corpus
 88,ప్రచారం,Publicity / propaganda,"చాటింపు,డప్పు,ప్రకటన",Civic & Government
 89,భాషణం,Speech / Lecture,"మాట,పలుకు,ఉపన్యాసం",Society
-90,అధికారి,Officer / Official,"పెద్ద,పెద్దమనిషి",Civic & Government
+90,అధికారి,Officer / Official,"పెద్ద,పెద్దమనిషి, అధికారి, మణీయారి, మణ్యారి, ఏలిక",Civic & Government
 91,ప్రధానం,Chief / principal,",",Newspaper / General Corpus
 92,విభాగం,Department / section / division,",",Health
 93,సంవిధానం,Constitution,",",Civic & Government
-94,కార్యాలయం,Office,",",Newspaper / General Corpus
+94,కార్యాలయం,Office,",, ఆఫీసు, కార్యాలయం, కెరసమిలి, కెల్సమిలి",Newspaper / General Corpus
 95,శిక్ష,Punishment / penalty,",",Newspaper / General Corpus
 96,ఆయోగం,Commission,",",Civic & Government
 97,పోషణ,Nurturing / Nutrition,",",Health
 98,ఫలం,Fruit / result / outcome,"పండు,కాయ",Nature
 99,చంద్రుడు,Moon,",చందురుడు",Geography
 100,శరీరం,Body,",ఒడలు,ఒళ్ళు",Health
-101,హర్షం,Joy,"విందు,సంతోసము",Abstract
+101,హర్షం,Joy,"విందు,సంతోసము, సంతోషం, ఆనందం, పరసు, తులకరం, పాంపేరి",Abstract
 102,దుఃఖం,Sorrow / Grief / Sadness,",ఏడుపు",Abstract
 103,ప్రేమ,Love / affection,"వలపు,అక్కర",People
 104,భయం,Fear,"అంకు,బెదురు",Health
@@ -112,7 +112,7 @@
 111,సైన్యం,Army,"దండు,మూక",Health
 112,యుద్ధం,War / battle,"పోరు,కొట్లాట",Society
 113,శాంతి,Peace / tranquility,",",Society
-114,అధికారం,Authority / power / right,"ఏలుబడి,చెల్లుబడి",Civic & Government
+114,అధికారం,Authority / power / right,"ఏలుబడి,చెల్లుబడి, అధికారం, పెత్తనం, మణీయం, మణీవం",Civic & Government
 115,శిక్షణం,Education / Learning,"చదువు,నేర్పు",Health
 116,గణితం,Mathematics,"లెక్క,ఎన్కి",Newspaper / General Corpus
 117,విజ్ఞానం,Science,",",Newspaper / General Corpus
@@ -121,7 +121,7 @@
 120,సమస్య,Problem / difficulty,"చిక్కు,ఇబ్బంది",Abstract
 121,సహాయం,Help / assistance,"చేయూత,తోడు,ఊత",Newspaper / General Corpus
 122,ప్రగతి,Progress / advancement,"ముందంజ,ఎదుగుదల",Newspaper / General Corpus
-123,అభివృద్ధి,Development / growth,"ఎదుగుదల,పెరుగుదల",Household
+123,అభివృద్ధి,Development / growth,"ఎదుగుదల,పెరుగుదల, అభివృద్ధి, ప్రెంపు",Household
 124,వ్యవస్థ,System / arrangement,"ఏర్పాటు,కట్టుబాటు",Newspaper / General Corpus
 125,సంపర్కం,Connection / contact,"కలయిక,లంకె",Civic & Government
 126,పత్రిక,Newspaper / periodical,",",Newspaper / General Corpus
@@ -129,13 +129,13 @@
 128,అంగులి,Finger / Toe,"వేలు,",Newspaper / General Corpus
 129,నఖం,Nail (finger),"గోరు,",Newspaper / General Corpus
 130,ముఖం,Face,"మోము,మోర",Newspaper / General Corpus
-131,హృదయం,Heart,"గుండె,ఎద",Health
+131,హృదయం,Heart,"గుండె,ఎద, మనసు, హృదయం, గుండియ, ఎడఁద, ఎడంద, డెందం, కందన, కందనకాయ, నలంవు, నల్లంపు",Health
 132,ఉదరం,Stomach,"కడుపు,పొట్ట",Health
 133,అస్థి,Bone,"ఎముక,బొక్క",Health
 134,శ్వాసం,Breath,"ఊపిరి,ఉసిరు",Newspaper / General Corpus
 135,నక్షత్రం,Star,"చుక్క,",Geography
 136,పర్ణం,Leaf,"ఆకు,రెమ్మ",Nature
-137,బీజం,Seed,",విత్తు,గింజ",Nature
+137,బీజం,Seed,",విత్తు,గింజ, విత్తనం, వేద, గురుము",Nature
 138,మూలం,Root / Base,"వేరు,తొడుగు,అడుగు",Nature
 139,తృణం,Grass,"గడ్డి,పచ్చిక",Nature
 140,శిల,Rock / boulder,"బండ,బండరాయి,రాతి",Newspaper / General Corpus
@@ -143,7 +143,7 @@
 142,రజతం,Silver,"వెండి,",Household
 143,విషం,Poison,"నెంజు,గరళము",Newspaper / General Corpus
 144,ప్రకాశం,Light / brightness,"వెలుగు,కాంతి",Nature
-145,అంధకారం,Darkness,"చీకటి,ఇరులు",Nature
+145,అంధకారం,Darkness,"చీకటి,ఇరులు, చీఁకటి",Nature
 146,శైత్యం,Cold,"చలి,వణకుడు",Newspaper / General Corpus
 147,ధూమం,Smoke,"పొగ,",Nature
 148,జ్వాల,Flame,"మంట,ఉరి,సెగ",Nature
@@ -173,7 +173,7 @@
 172,మధువు,Honey,"తేనె,తెనె",Nature
 173,ఘృతం,Ghee,"నేయి,నేతి",Household
 174,లవణం,Salt,"ఉప్పు,",Household
-175,అన్నం,Cooked food / rice,"బువ్వ,కూడు",Household
+175,అన్నం,Cooked food / rice,"బువ్వ,కూడు, అన్నం, ఓమటి, ఆరోగిణం, దోమటి, సాదం",Household
 176,జలాశయం,Reservoir / Dam,"చెరువు,కొలను",Geography
 177,క్షుధ,Hunger,"ఆకలి,",Health
 178,స్మరణ,Memory,"నెలవు,జ్ఞాపకము",Abstract
@@ -193,7 +193,7 @@
 192,ప్రాతః,Morning,"వేకువ,రేపకడ",Abstract
 193,మధ్యాహ్నం,Noon / afternoon,"నడుపగలు,",Newspaper / General Corpus
 194,ఆది,Beginning,"మొదలు,",Abstract
-195,అంత్యం,End / Conclusion,"తుది,చివర,కడ",Newspaper / General Corpus
+195,అంత్యం,End / Conclusion,"తుది,చివర,కడ, చివరి, మలి, కొసాటి",Newspaper / General Corpus
 196,అర్ధం,Half,"అర,నడుమ",Abstract
 197,కార్యం,Work / Task,"పని,కొలువు",Newspaper / General Corpus
 198,ఆరంభం,Beginning / Start,"మొదలు,తొలుత",Geography
@@ -202,22 +202,22 @@
 201,జననం,Birth,"పుట్టుక,పుట్టు",Newspaper / General Corpus
 202,విద్యా,Learning / education (attributive),"చదువు,నేర్పు",Health
 203,పుస్తకం,Book,",",Society
-204,అక్షరం,Letter / script,",",Newspaper / General Corpus
+204,అక్షరం,Letter / script,",, వ్రాత, వ్రాయి, వ్రా, వ్రాలు",Newspaper / General Corpus
 205,వైద్యుడు,Doctor / Healer,"వైద్యుడు,",Health
 206,భారం,Weight / Burden,"బరువు,మోత",Abstract
 207,సేవ,Service,"సేవ,",Society
-208,కథ,Story,"కథ,",Newspaper / General Corpus
+208,కథ,Story,"కథ,, మాట, వాకువ",Newspaper / General Corpus
 209,పరిహారం,Solution / relief / compensation,"తీర్పు,",Finance
-210,అవకాశం,Opportunity / Chance,"చోటు,సందు",Newspaper / General Corpus
-211,పద్ధతి,Method / custom,"తీరు,నడత,వడువు",Society
+210,అవకాశం,Opportunity / Chance,"చోటు,సందు, వీలు, అస్కారం, అదను",Newspaper / General Corpus
+211,పద్ధతి,Method / custom,"తీరు,నడత,వడువు, పద్ధతి, కైవడి, ఓజ, చాడ్పు, చొప్పు, జోక, తెన్ను, పగిది, పదురు, పన్ను, పరసు, పోడిమి, మాడిక, మాడికి, మాడ్కి, విన్ననువు, వైనం, సవతు, సాతు",Society
 212,వ్యత్యాసం,ಬೇರೆತನ / ಏರುಪೇರು / ಬದಲು,"తేడా,మార్పు,ఏరుపేరు",Geography
-213,అనుభవం,Experience,"ఎరుగు,తెలుపు,అనుభూతి",Newspaper / General Corpus
+213,అనుభవం,Experience,"ఎరుగు,తెలుపు,అనుభూతి, ఎరుక, బొపాందు",Newspaper / General Corpus
 214,కోపం,Anger,",మంట,ఉడుకు",Nature
 215,ద్వేషం,Hatred,"పగ,కసి,విరోధము",Newspaper / General Corpus
 216,ధైర్యం,Courage,",గుండెవరము,బిగువు",Newspaper / General Corpus
 217,నమ్మకం,Trust / belief,"నమ్మకం,బరువు,భరోసా",Society
 218,అహంకారం,Arrogance,"గర్వము,బడాయి,పొగరు",Nature
-219,కరుణ,Compassion / Pity,"జాలి,కరుణ,కనికరము",Newspaper / General Corpus
+219,కరుణ,Compassion / Pity,"జాలి,కరుణ,కనికరము, దయ, కనికరం, అక్కటేక, ఒరిమ, నిబ్బుజీకం, ప్రామి",Newspaper / General Corpus
 220,పత్రం,Letter / sheet / document,"ఆకు,లేతఆకు",Nature
 221,మృగం,Deer / Wild animal,",పురుగు,జంతువు",Nature
 222,సమయ,Time,",కాలము",Abstract
@@ -234,44 +234,44 @@
 233,భ్రాతృం,Brother,"అన్న,తమ్ముడు",People
 234,భగిని,Sister,"అక్క,తంగెలి",People
 235,పత్ని,Wife,"పెళ్ళాము,ఇల్లాలు",People
-236,అతిథి,Guest / Relative,"చుట్టము,విందుడు",People
+236,అతిథి,Guest / Relative,"చుట్టము,విందుడు, చుట్టం, విరుందు",People
 237,సమాజం,Society / Community,",",Society
-238,ఆజ్ఞ,Order / command,"ఆన,",Civic & Government
+238,ఆజ్ఞ,Order / command,"ఆన,, ఉత్తరువు",Civic & Government
 239,నియమం,Rule,"కట్టుబాటు,ఏర్పాటు",Civic & Government
-240,అన్యాయం,Injustice,"తప్పు,అక్రమము",Civic & Government
-241,అపరాధం,Crime / offence,"తప్పు,నేరము,కొరత",Civic & Government
+240,అన్యాయం,Injustice,"తప్పు,అక్రమము, అకపాటి",Civic & Government
+241,అపరాధం,Crime / offence,"తప్పు,నేరము,కొరత, నేరం, నేఱం",Civic & Government
 242,సమావేశం,Meeting / assembly,"కూటము,కొలువు,గుంపు",Civic & Government
 243,స్వాతంత్ర్యం,Freedom / Independence,",",Abstract
-244,ఉపాధ్యాయుడు,Teacher,"నేర్పురి,నేర్పరి,చదువరి",Health
+244,ఉపాధ్యాయుడు,Teacher,"నేర్పురి,నేర్పరి,చదువరి, ఉపాధ్యాయుడు, గురువు, ఎఱపరి",Health
 245,పరీక్ష,Exam / test,"పరీక్ష,",Society
 246,వాక్యం,Sentence / Phrase,"పలుకు,మాట,నుడి",Newspaper / General Corpus
-247,అర్థం,Meaning,",",Abstract
+247,అర్థం,Meaning,",, అర్థం, భావం, తెల్లం",Abstract
 248,కవిత,Poem,"పాట,",People
-249,యంత్రం,Machine / Tool,"పనిముట్టు,కట్టుదిట్టము",Technology
+249,యంత్రం,Machine / Tool,"పనిముట్టు,కట్టుదిట్టము, యంత్రం, మర, క్రాలుమాటు, క్రాల్మూటు",Technology
 250,తంత్రజ్ఞానం,Technology,",",Technology
 251,ప్రయోగం,Experiment / application,"నడపు,వాడుక",Technology
 252,సంశోధన,Research / investigation,"వెతుకులాట,అరయుట",Health
 253,వేగం,Speed,",",Abstract
-254,ఉష్ణం,Heat / warm / hot,"వేడి,సెక",Health
+254,ఉష్ణం,Heat / warm / hot,"వేడి,సెక, వేఁడి",Health
 255,శీతం,Cold / Cool,"చలి,",Newspaper / General Corpus
 256,పానీయ,Beverage / Drink,"నీరు,చలిది",Geography
 257,కవాటం,Window / shutter,"తలుపు,కిటికీ",Technology
 258,శయ్య,Bed / Mattress,"పాన్పు,మంచము",Household
 259,చింతన,Thought / thinking,"తలపు,ఎంచిక",Health
-260,అజ్ఞానం,Ignorance,"మరులు,మబ్బి",Newspaper / General Corpus
+260,అజ్ఞానం,Ignorance,"మరులు,మబ్బి, తెలియకపోవడం, అజ్ఞానం, ఎఱుఁగమి, తెలియమి, బైజ, మఱకువ, మబ్బు",Newspaper / General Corpus
 261,విస్మరణ,Forgetfulness,"మరపు,",Newspaper / General Corpus
 262,మూర్ఖం,Fool,"మూర్ఖుడు,",Newspaper / General Corpus
 263,నిర్ధారం,Decision,"తెగవడి,కొలువు",Abstract
-264,సందేహం,Doubt / suspicion,",",Abstract
-265,కల్పన,Imagination,"ఊహ,",Geography
+264,సందేహం,Doubt / suspicion,",, సందేహం, అనుమానం, మలికితం, బిమ్మిటి, అరగలి, అంజా, తడుమన, మెర",Abstract
+265,కల్పన,Imagination,"ఊహ,, కల్పన, పుండలం",Geography
 266,తర్కం,Logic / Reasoning,"వాదము,",Newspaper / General Corpus
 267,సత్యం,Truth,"నిజము,దిటము",Abstract
-268,అసత్యం,Lie / falsehood,"అబద్ధము,",Abstract
+268,అసత్యం,Lie / falsehood,"అబద్ధము,, అబద్ధం, కల్ల",Abstract
 269,రహస్యం,Secret,"గుట్టు,మర్మము",Newspaper / General Corpus
 270,ప్రజ్ఞ,Consciousness / awareness,"ఎచ్చరిక,అరివు",Society
 271,ధ్యానం,Meditation / focus,"ఎరుక,ధ్యాస,మనసు",Newspaper / General Corpus
 272,ఆశయం,Intention / aim / theme,"కోరిక,ఎన్నిక,తలపు",Health
-273,ఉద్దేశం,Purpose / objective,"నెపము,చూపు,గురి",Geography
+273,ఉద్దేశం,Purpose / objective,"నెపము,చూపు,గురి, ఉద్దేశం, మొనలు",Geography
 274,సమ్మతి,Consent / agreement,"ఒప్పులు,మెప్పు",Newspaper / General Corpus
 275,విరోధం,Opposition / resistance,"అడ్డము,ఎదురు,తడవు",Newspaper / General Corpus
 276,ధ్యాస,Movement / attention,"నడక,జాడ,పోకడ",Newspaper / General Corpus
@@ -304,11 +304,11 @@
 303,విదాయం,Farewell,"వీడ్కోలు,పంపగివి",Newspaper / General Corpus
 304,చర్చ,Discussion,"ముచ్చట,మాటామంతి",Newspaper / General Corpus
 305,వాదం,Argument,"చదవు,పోట్లాట",Newspaper / General Corpus
-306,మౌనం,Silence,"మూగ,నిశ్శబ్దము",Newspaper / General Corpus
+306,మౌనం,Silence,"మూగ,నిశ్శబ్దము, మౌనం, మిన్నకం",Newspaper / General Corpus
 307,శపథం,Oath / vow,",నానె",Newspaper / General Corpus
 308,వచనం,Promise / word,"మాట,నుడి",Newspaper / General Corpus
 309,సూచన,Notice / Instruction,"పురికొలుపు,జాడ",Abstract
-310,అనుమతి,Permission / Approval,"ఒప్పుదల,సమ్మతి",Civic & Government
+310,అనుమతి,Permission / Approval,"ఒప్పుదల,సమ్మతి, సెలవు",Civic & Government
 311,నిరాకరణ,Rejection,"వదలక,నిరాకరణ",Newspaper / General Corpus
 312,ప్రకటణ,Announcement / Publication,"చాటింపు,ప్రకటన",Civic & Government
 313,సుందరం,Beautiful / lovely,"అందము,చెలవు",Abstract
@@ -357,7 +357,7 @@
 356,కర,Tax,"సుంకము,పన్ను",Health
 357,సంపత్తు,Wealth / property,"సిరి,సంపద",Finance
 358,దారిద్ర్యం,Poverty,"పేదరికము,కొరత,లేమి",Finance
-359,భండారం,Treasury / storehouse,"కొట్టారము,బొక్కసము,కణజము",Household
+359,భండారం,Treasury / storehouse,"కొట్టారము,బొక్కసము,కణజము, గిడ్డంగి, నిల్వ-గది, ఉరుప్రాకం, గరిసియం, గర్షియం",Household
 360,పరిమాణం,Quantity / measurement,"కొలత,తూనిక",Newspaper / General Corpus
 361,దూరం,Distance,"చోటు,అంతరము",Newspaper / General Corpus
 362,సమీపం,Near / close,"దగ్గర,దరి,చేరువ",Health
@@ -365,7 +365,7 @@
 364,గాఢం,Deep / dense,"లోతు,దట్టము,గట్టి",Newspaper / General Corpus
 365,ఉన్నతం,Higher / Elevated,"ఎత్తు,పైకి,మీదు",Newspaper / General Corpus
 366,కనిష్ఠం,Minimum / at least,"తక్కువ,చిన్న,అల్పము",Geography
-367,ఉత్సవం,Festival / celebration,"పండుగ,వేడుక",Nature
+367,ఉత్సవం,Festival / celebration,"పండుగ,వేడుక, సాకం",Nature
 368,పరంపర,Tradition / Heritage,"నడత,ఆచారము,వాడుక",Society
 369,దానం,Donation / charity,"ఇచ్చుట,ధర్మము",Finance
 370,పూజ,Worship,"నమస్కారము,పూజ,సేవ",Society
@@ -407,7 +407,7 @@
 406,తైలం,Oil,"నూనె,ప్రోయు",Household
 407,తండులం,Rice,",నూక",Household
 408,శాకం,Vegetable,"కూర,ఆకుకూర",Nature
-409,అవధి,Duration / deadline,"గడువు,వడి",Newspaper / General Corpus
+409,అవధి,Duration / deadline,"గడువు,వడి, హద్దు, మేర",Newspaper / General Corpus
 410,క్రమం,Order / step / action,"వరుస,తెన్ను,తీరు",Civic & Government
 411,విధానం,Procedure / method,"తీరు,",Civic & Government
 412,ఆధారం,ತಳಹದಿ / ಆಸರೆ / ನೆಲೆ,"అండ,ఆసరా,నిలవు",Newspaper / General Corpus
@@ -416,7 +416,7 @@
 415,సామర్థ్యం,Capability / strength,"ఓపిక,సత్తువ,బలము",Abstract
 416,ప్రయోజనం,Benefit / usefulness,"మేలు,లాభం,కొఱ్ఱు",Finance
 417,అనావశ్యకం,Unnecessary,"కొరరాని,వృధా",Newspaper / General Corpus
-418,అపాయం,Danger,"కీడు,ప్రమాదం,ముప్పు",Abstract
+418,అపాయం,Danger,"కీడు,ప్రమాదం,ముప్పు, దెప్పరము",Abstract
 419,సురక్షితం,Safe / secure,"భద్రం,కాపుదల",Health
 420,స్వచ్ఛం,Clean / clear,"తేట,నిర్మలమైన",Health
 421,ప్రతిమ,Statue / image,"బమ్మ,రూపు",Newspaper / General Corpus
@@ -486,11 +486,11 @@
 485,కృష్ణం / శ్యామం,Black,"నలుపు,నల్లని",Newspaper / General Corpus
 486,రక్తవర్ణం,Red,"ఎరుపు,ఎర్రని",Newspaper / General Corpus
 487,పీతం,Yellow,"పసుపు,పసుపటి",Newspaper / General Corpus
-488,హరితం,Green,"ఆకుపచ్చ,పచ్చని",Nature
+488,హరితం,Green,"ఆకుపచ్చ,పచ్చని, ఆకుపచ్చన, మదుపు",Nature
 489,నీలం,Blue,",చిలుకనీలం",Newspaper / General Corpus
 490,ధూమ్రం,Grey,"బూడిద,బూడిదరంగు",Nature
 491,కపిలం,Brown,"గోధుమ,గోధుమరంగు",Household
-492,ఆకారం,Shape / form,"రూపు,తొడుగు",Household
+492,ఆకారం,Shape / form,"రూపు,తొడుగు, మైగిరి",Household
 493,వృత్తం,Circle,"చుట్టు,గుండ్రము",Newspaper / General Corpus
 494,చతురస్రం,Square,",నాలుగుమూలలు",Newspaper / General Corpus
 495,త్రికోనం,Triangle,"మూడుమూలలు,",Newspaper / General Corpus
@@ -513,26 +513,26 @@
 512,శతం,Hundred,",నూరు",Abstract
 513,సహస్రం,Thousand,"వేయి,వేరు",Nature
 514,అధిక,More / excess,"ఎక్కువ,మిగులు",Newspaper / General Corpus
-515,అల్పం,Less / Little,"తక్కువ,కొద్ది,కొంచెం",Newspaper / General Corpus
+515,అల్పం,Less / Little,"తక్కువ,కొద్ది,కొంచెం, అలఁతి",Newspaper / General Corpus
 516,క్షణం,Moment / Instant,"తరియ,సెప్పు,రెప్పపాటు",Abstract
 517,యుగం,Era / age,"కాలము,తరము",Abstract
-518,కళ,Art / skill,"నేర్పు,కౌశలము,చేతిపని",Society
+518,కళ,Art / skill,"నేర్పు,కౌశలము,చేతిపని, కళ, చెకుందం",Society
 519,కలావిదం,Artist,"శిల్పి,పనివాడు",People
 520,శిల్పం,Sculpture,"చెక్కడము,చెక్కుట",Newspaper / General Corpus
 521,శిల్పి,Sculptor / artisan,"చెక్కడగాడు,బొమ్మచేయువాడు",People
-522,నాటకం,Drama / play,"ఆట,",Society
+522,నాటకం,Drama / play,"ఆట,, నాటకం, పంజలి, పరియాటం",Society
 523,పాత్రం,Role / character,",రూపు",Civic & Government
 524,రంగభూమి,Stage / theatre,"రంగస్థలము,ఆటపట్టు",Geography
 525,గాయనం,Singing,"పాట,",Newspaper / General Corpus
 526,వాద్యం,Musical instrument,"డోలు,మ్రోత",Society
 527,తాళం,Rhythm / beat,"నడక,తిరుగు,దెబ్బ",Household
 528,గ్రంథం,Book / treatise / scripture,"పుస్తకము,సువడి,సుడి",Society
-529,అధ్యాయం,Chapter,"భాగము,రేవు,తెగ",Newspaper / General Corpus
+529,అధ్యాయం,Chapter,"భాగము,రేవు,తెగ, పాఠం, సంచం",Newspaper / General Corpus
 530,పుటం,Page,"ఆకు,పొర",Nature
 531,శీర్షిక,Title / heading,"తలగడ,పేరు,పిలుపు",Health
 532,పీఠిక,Preface / introduction,"మునుపటి,మొదటిమాట,ముందుమాట",Newspaper / General Corpus
 533,ఉపసంహారం,Conclusion / Epilogue,"ముగింపు,కడపటి,తుది",Newspaper / General Corpus
-534,అనువాదం,Translation,"మార్పు,తెరుగు,తిరుగుడు",Newspaper / General Corpus
+534,అనువాదం,Translation,"మార్పు,తెరుగు,తిరుగుడు, మార్పు-మాట, అనువాదం, నుడింపు, నుడింత, తెనిగింపు, నుడిమార్పు",Newspaper / General Corpus
 535,విమర్శ,Critique / review / scrutiny,"పరీక్ష,చూపు,వెదకు",Society
 536,ఉపమ,Simile / comparison,"పోలిక,సరి,పోలు",Newspaper / General Corpus
 537,వ్యంగ్యం,Satire / sarcasm,"చాటుమాట,ఎగతాళి,వెక్కిరింత",Newspaper / General Corpus
@@ -558,7 +558,7 @@
 557,ధ్వంసం,Demolition / destruction,"పడగొట్టుట,కూల్చుట",Newspaper / General Corpus
 558,బాలిక,Girl,"పిల్ల,చుట్టపుత్రిక",People
 559,యువకం,Young man,"ఈడువాడు,బాలుడు",People
-560,యువతి,Young woman,"ఈడుది,ప్రాయపుది",People
+560,యువతి,Young woman,"ఈడుది,ప్రాయపుది, యువతి, పడుచుది, పరువానిత, పరువరాలు, కోడెత",People
 561,వృద్ధ,Old woman / elderly woman,"ముసలిది,అజ్జి",People
 562,స్వామి,Lord / master / owner,"ఏలిక,దొర,ఏలుబడిదారు",People
 563,సేవకుడు,Servant / worker,"బంటు,పనివాడు",People
@@ -576,21 +576,21 @@
 575,పాపం,Sin / wrongdoing,"తప్పు,నేరము,చెడ్డ",Newspaper / General Corpus
 576,పుణ్యం,Virtue / merit,"మేలు,ఒప్పు,మంచిది",Newspaper / General Corpus
 577,కీర్తి,Fame / glory,",పేరు,పొగడ్త",Nature
-578,అపకీర్తి,Infamy / disgrace,"చెడ్డపేరు,నింద",Newspaper / General Corpus
+578,అపకీర్తి,Infamy / disgrace,"చెడ్డపేరు,నింద, అపకీర్తి, సడి",Newspaper / General Corpus
 579,గౌరవం,Respect / honour,"మర్యాద,కొలువు",Abstract
-580,అవమానం,Insult / humiliation,",సిగ్గు,చులకన",Newspaper / General Corpus
+580,అవమానం,Insult / humiliation,",సిగ్గు,చులకన, అవమానం, కించపరచడం, విన్నం",Newspaper / General Corpus
 581,వినయం,Humility / politeness,"అణకువ,",Newspaper / General Corpus
-582,ఔదార్యం,Generosity,"దాత,ఉదారము",Newspaper / General Corpus
+582,ఔదార్యం,Generosity,"దాత,ఉదారము, దారாள-గుణం, దాతృత్వం, కైజాలు, పోనిమ్మరం",Newspaper / General Corpus
 583,కృపణతనం,Miserliness,",లోభము",Newspaper / General Corpus
 584,ద్రోహం,Betrayal / treachery,",మోసము,వంచన",Health
 585,వంచన,Cheating / fraud,"మోసము,వంచన,కపటము",Newspaper / General Corpus
 586,త్యాగం,Sacrifice / renunciation,"విడచుట,వదలుట,విడుపు",Newspaper / General Corpus
 587,సహన,Patience / tolerance,"ఓర్పు,",Newspaper / General Corpus
-588,ఉత్సాహం,Enthusiasm,",",Newspaper / General Corpus
+588,ఉత్సాహం,Enthusiasm,",, ఉత్సాహం, హుషారు, తలఁగు",Newspaper / General Corpus
 589,ఆలస్యం,Laziness,",మందకొడి",Newspaper / General Corpus
 590,శ్రద్ధ,Dedication / sincerity,"దీక్ష,శ్రద్ధ",Newspaper / General Corpus
 591,నిర్లక్ష్యం,Neglect / indifference,",",Newspaper / General Corpus
-592,అసూయ,Jealousy / envy,"అసూయ,",Newspaper / General Corpus
+592,అసూయ,Jealousy / envy,"అసూయ,, కుళ్లు, కుళ్ళు, ఓర్వలేనితనం",Newspaper / General Corpus
 593,తృప్తి,Satisfaction / contentment,",",Civic & Government
 594,నిశ్వాసం,Exhale / sigh,"నిట్టూర్పు,",Newspaper / General Corpus
 595,స్వేదం,Sweat,"చెమట,",Newspaper / General Corpus
@@ -670,9 +670,9 @@
 669,జారుడు నేల - జాగ్రత్త,Slippery Floor - Caution,",",Civic & Government
 670,అధిసూచన,Notification,"ప్రకటన,తెలియజేయుట",Government Portal
 671,సుత్తోల,Circular,"చుట్టులేఖ,",Government Portal
-672,ఆదేశం,Order / Directive,"ఆజ్ఞ,హుకుము,సెలవు",Government Portal
+672,ఆదేశం,Order / Directive,"ఆజ్ఞ,హుకుము,సెలవు, ఆదేశం, ఉత్తరువు",Government Portal
 673,ప్రభుత్వ ఆదేశం,Government Order (GO),",",Government Portal
-674,అనుష్ఠానం,Implementation / execution,"అమలు,సాధించుట",Government Portal
+674,అనుష్ఠానం,Implementation / execution,"అమలు,సాధించుట, ఆచరణ, పాటింపు",Government Portal
 675,అనుష్ఠించు / అమలుపరచు,Implement,"అమలుచేయు,",Government Portal
 676,మంజూరు,Sanction / Approval,"ఒప్పుదల,సమ్మతి,ఆమోదం",Government Portal
 677,మంజూరు చేయి,Sanction / Grant,"ఆమోదించు,ఒప్పుకొను",Finance
@@ -782,7 +782,7 @@
 781,వ్యతిరేక పదాలు,Antonyms / Opposites,"ఎదురుమాటలు,తిరుగుమాటలు",Signboards - 3(School & Education)
 782,పర్యాయ పదాలు,Synonyms,"ఒకేమాట,సరిపోలుమాట",Signboards - 3(School & Education)
 783,ఏకవచనం,Singular,"ఒకటి,",Signboards - 3(School & Education)
-784,బహువచనం,Plural,"చాలామంది,ఎక్కువమంది",Signboards - 3(School & Education)
+784,బహువచనం,Plural,"చాలామంది,ఎక్కువమంది, బహువచనం, ప్రైక్కరం, పెక్కరం",Signboards - 3(School & Education)
 785,వర్తమానకాలం,Present Tense,"నేటికాలം,",Signboards - 3(School & Education)
 786,భవిష్యత్కాలం,Future Tense,"ముటికాలం,",Signboards - 3(School & Education)
 787,పర్యావరణ అధ్యయనం,Environmental Studies,",",Signboards - 3(School & Education)
@@ -800,7 +800,7 @@
 799,మధురం,Sweet,"తీపి,తేట",Nature
 800,ఆమ్లం,Sour,"పులుపు,",Nature
 801,కటు,Bitter / Pungent,"చేదు,",Nature
-802,ప్రారంభం,Start / Beginning,",మొదలు",Geography
+802,ప్రారంభం,Start / Beginning,",మొదలు, ఎత్తనగోలు, ఎలగోలు, తలపాటు, తొలుతం, మునుకోలు",Geography
 803,ప్రభాతం,Morning / Dawn,"తెల్లవార,",Abstract
 804,నిమిషం,Minute / Moment,"రెప్పపాటు,",Abstract
 805,శీఘ్రం,Quickly / Soon,"త్వరగా,వేగంగా",Abstract
@@ -812,16 +812,16 @@
 811,భాగం,Part / Share / Piece,"పాలు,కోత",Finance
 812,సంపూర్ణ,Complete / whole / full,"నిండు,నిండిన",Abstract
 813,ప్రత్యేకం,Separate / Individual,"వేరు,వేరైన",Nature
-814,ఉపయోగం,Use / Utility,"వాడుక,చెల్లుబడి",Newspaper / General Corpus
+814,ఉపయోగం,Use / Utility,"వాడుక,చెల్లుబడి, ఉపయోగం, పనిపాటు",Newspaper / General Corpus
 815,ఉపయుక్త,ಬಳಕೆಗೆ ಬರುವ / ಕೆಲಸಕ್ಕೆ ಬರುವ / ಒಳಿತಾದ,"పనికివచ్చే,మేలైన",Newspaper / General Corpus
 816,సంగ్రహణ,Collection / Gathering,"కూడబెట్టడం,ఏరుకోవడం",Geography
 817,వితరణ,Distribution,"పంచుట,ఇచ్చుట",Newspaper / General Corpus
 818,స్వీకారం,Acceptance / Receipt,"పుచ్చుకొనుట,చేకొనుట",Finance
 819,ప్రయత్నం,Effort / Attempt,"పాట్లు,వెతకడం,ఒత్తిడి",Newspaper / General Corpus
-820,సాధ్యం,Possible,"వీలైన,సక్కని",Newspaper / General Corpus
+820,సాధ్యం,Possible,"వీలైన,సక్కని, సాధ్యం, వీలు, ఇతి, అయితి",Newspaper / General Corpus
 821,అసాధ్యం,Impossible,"వీలుకాని,కానిది",Newspaper / General Corpus
 822,ఖచ్చితమైన,Certain / definite / accurate,"దిటమైన,గట్టి,నిక్కమైన",Newspaper / General Corpus
-823,అనిశ్చితం,Uncertain,"తెలియని,మారుతున్న",Newspaper / General Corpus
+823,అనిశ్చితం,Uncertain,"తెలియని,మారుతున్న, నిశ్చయంలేనిది, ఊగిసలాట, ఊగిస",Newspaper / General Corpus
 824,ముఖ్యం,Main / Chief,"పెద్ద,మునుపటి,తొలి",Newspaper / General Corpus
 825,అప్రధానం,Minor / Secondary,"చిన్న,కొద్ది,అల్ప",Newspaper / General Corpus
 826,ధన్యమైన,Thanks / Gratitude,"మేలు,నంది",Newspaper / General Corpus
@@ -834,7 +834,7 @@
 833,అరణ్యం,Forest,"అడవి,కాడు",Health
 834,వాలూకం,Sand,"ఇసుక,",Newspaper / General Corpus
 835,పంకం,Mud,"బురద,కైక",Newspaper / General Corpus
-836,తరంగం,Wave,"కెరటము,",Newspaper / General Corpus
+836,తరంగం,Wave,"కెరటము,, అల, కెరటం, కెఱటం, అక్కలి, కటుడు, కఱడం, దొరగడ, నెత్తఱి",Newspaper / General Corpus
 837,ప్రవాహం,Flow / flood / current,"ఏరు,",Geography
 838,సర్పం,Snake,"పాము,",Nature
 839,పిపీలికా,Ant,"చీమ,",Newspaper / General Corpus
@@ -850,7 +850,7 @@
 849,కిరణం,Ray of light,",",Nature
 850,తమస్సు,Darkness,"చీకటి,ఇరులు",Nature
 851,కందరం,Valley / Gorge,"లోయ,కనుమ",Geography
-852,ఋతువు,Season,"కాలము,",Geography
+852,ఋతువు,Season,"కాలము,, కాలం, ఋతువు, కందువ",Geography
 853,గ్రీష్మం,Summer,"ఎండకాలము,",Geography
 854,వసంతం,Spring,",",Geography
 855,శరత్,Autumn,"శరదృతువు,",Geography
@@ -864,7 +864,7 @@
 863,నేత్రం,Eye,"కన్ను,చూపు",Health
 864,వదనం,Mouth,"నోరు,పెదవి",Health
 865,ఓష్ఠం,Lip,"పెదవి,పెదవిరచ",Newspaper / General Corpus
-866,కంఠం,Throat / neck / voice,"గొంతుక,గొంతు,ముత్తు",Nature
+866,కంఠం,Throat / neck / voice,"గొంతుక,గొంతు,ముత్తు, కుతి, కుత్తుక, మెడ, పీక, అట్టు",Nature
 867,స్కంధం,Shoulder,"భుజము,ఎముక",Newspaper / General Corpus
 868,వక్షం,Chest,"రొమ్ము,గుండె",Newspaper / General Corpus
 869,పృష్ఠం,Back,"వీపు,ముందర",Abstract
@@ -908,13 +908,13 @@
 907,విస్మృతి,Forgetfulness,"మఱపు,",Newspaper / General Corpus
 908,ఆలోచన,Thought,"తలపు,ఎంచు",Health
 909,నిర్ణయం,Decision,"తేల్పు,",Abstract
-910,కారణం,ನೆಪ / ಹಿನ್ನೆಲೆ / ಏಕೆಂದರೆ,"నెపము,జాడ",Newspaper / General Corpus
+910,కారణం,ನೆಪ / ಹಿನ್ನೆಲೆ / ಏಕೆಂದರೆ,"నెపము,జాడ, కారణం, మూలం, కతం",Newspaper / General Corpus
 911,విశ్వాసం,Trust / faith / confidence,"నమ్మిక,కోడె",Society
 912,కష్టం,Difficult / Hard,"పాట్లు,ఇబ్బంది",Newspaper / General Corpus
 913,సులభం,Easy / simple (native),"తేలిక,సులువు",Newspaper / General Corpus
 914,మందగతి / మెల్లగా,Slow,"మెల్లన,నదుము",Abstract
 915,ఉత్తమం,Good / Best,"మంచి,మేలు",Abstract
-916,అధమం,Bad / Inferior,"చెడ్డ,కీడు",Abstract
+916,అధమం,Bad / Inferior,"చెడ్డ,కీడు, తక్కువ, నీచం, క్రించు, కీత, తఱ్ఱ, తీసికట్టు, అటారు, పాదలి",Abstract
 917,బంధనం,Imprisonment / Bondage,"కట్టు,సెరె",Finance
 918,దయ,Kindness / Mercy,"దయ,కనికరం",Newspaper / General Corpus
 919,లజ్జ,Shame / Shyness,"సిగ్గు,నాచిక",Abstract
@@ -943,17 +943,17 @@
 942,ప్రతిస్పర్ధి,Competitor / Rival,"ఎదురింటివాడు,",Newspaper / General Corpus
 943,నివాసి,Resident,"కాపురముండువాడు,",Newspaper / General Corpus
 944,ప్రవాసి,Traveler / Tourist,"బాటసారి,",Newspaper / General Corpus
-945,పదం,Word,"పలుకు,మాట",Newspaper / General Corpus
+945,పదం,Word,"పలుకు,మాట, పదం, నుడువు, సవన, సవిక, ఆడకం, దబ్బు",Newspaper / General Corpus
 946,గీత,Song,"పాట,",Newspaper / General Corpus
 947,సంఘం,Association / Group,"కొటారం,కూటమి,గుంపు",Society
 948,దేవాలయం,Temple,"గుడి,కొవెల",Society
-949,ఆచారం,Custom / Practice,"నడత,",Civic & Government
+949,ఆచారం,Custom / Practice,"నడత,, కట్టుబాటు, గరుసు",Civic & Government
 950,వంశం,Lineage / Generation,"తరము,ఏలుబడి",Newspaper / General Corpus
 951,వర్తమానం,Present,"నేడు,ఇందినాటి",Abstract
 952,వార్త,News,"సొది,వార్త",Newspaper / General Corpus
 953,మార్కెట్,Market,"సంత,అంగడి",Finance
 954,ప్రయాణికుల విశ్రాంతి గృహం,Rest house / Hall,"విడిది,చావడి",Health
-955,ఉద్యోగం,Job / Employment,"పని,కొలువు",Newspaper / General Corpus
+955,ఉద్యోగం,Job / Employment,"పని,కొలువు, ఉద్యోగం",Newspaper / General Corpus
 956,నిరుద్యోగం,Unemployment,",",Newspaper / General Corpus
 957,రాష్ట్రం,State / Land,"నేల,సీమ",Civic & Government
 958,దేశం,Country / Nation,"సీమ,నేల",Geography
@@ -965,9 +965,9 @@
 964,ఆడళితాధికారి,Administrator,"ఏలిక,పెద్దమనుషి",Newspaper / General Corpus
 965,సచివాలయం,Secretariat,",",Newspaper / General Corpus
 966,విధానసభ,Legislative Assembly,"పెద్దకొలువు,ఊరికొలువు",Health
-967,హక్కు,Right / Entitlement,"చెల్లుబడి,దక్కేది",Abstract
-968,కర్తవ్యం,Duty / Responsibility,"బాధ్యత,మోపు",Finance
-969,ఒప్పందం,Agreement / Contract,"కుదురు,ఒడంబడిక",Civic & Government
+967,హక్కు,Right / Entitlement,"చెల్లుబడి,దక్కేది, హక్కు, అధికారం, తారిమి, తార్మి",Abstract
+968,కర్తవ్యం,Duty / Responsibility,"బాధ్యత,మోపు, విధి, వలసు, చేకలి, చేవలసు",Finance
+969,ఒప్పందం,Agreement / Contract,"కుదురు,ఒడంబడిక, ఒప్పందం, మాట, కట్టుబడి",Civic & Government
 970,సాక్షి,Witness,"ఎరుకలవాడు,కనుగొన్నవాడు",People
 971,ఫిర్యాదు,Complaint,"కొరత,అడుగు",Geography
 972,విచారణ,Inquiry / investigation / trial,"విచారణ,వెతకడం",Finance
@@ -975,8 +975,8 @@
 974,సదుపాయం,Facility / amenity,",వెసులుబాటు",Newspaper / General Corpus
 975,లేఖనం,Article / essay / writing,"వ్రాత,రచన",Society
 976,రచయిత,Writer / Author,"వ్రాసరి,వ్రాసెడువాడు",People
-977,అధ్యయనం,Study,"చదువు,నేర్పు",Society
-978,అంకం,Mark / Score,"లక్క,గుర్తు",Newspaper / General Corpus
+977,అధ్యయనం,Study,"చదువు,నేర్పు, అధ్యయనం, చదువరం, చదువానికం",Society
+978,అంకం,Mark / Score,"లక్క,గుర్తు, అంకె, సంఖ్య, అయిక, ఐక",Newspaper / General Corpus
 979,ఇతిహాసం,History,",",Society
 980,భూగోళం,Geography,"నేలబొమ్మ,భూమిరూపము",Geography
 981,ఉదాహరణ,ದೃಷ್ಟಾಂತ / ತೋರುಗತೆ / ಸ್ಯಾಂಪಲ್ ಬದಲು ತೋರು,"ఉదాహరణ,మచ్చు",Newspaper / General Corpus
@@ -995,7 +995,7 @@
 994,దోషం,Error / Bug,"తప్పు,తొట్రుపాటు,లోటు",Newspaper / General Corpus
 995,భద్రత,Security / Safety,"కాపు,చేవ,నెమ్మది",Abstract
 996,గుప్తపదం,Password,"మరుగుమాట,దాగుడుమాట",Technology
-997,అన్వేషణ,Search,"వెతుకులాట,వేట",Health
+997,అన్వేషణ,Search,"వెతుకులాట,వేట, వెదుకులాట",Health
 998,హంచిక,Allocation / Distribution,"పంచుట,పాలు,పంపిణీ",Nature
 999,నవీకరణం,Renewal / renovation,"కొత్తచేయుట,తిరగజేయుట",Newspaper / General Corpus
 1000,తంత్రాంశం,Software,"పనిపట్టు,నుడిపట్టు",Technology
@@ -1008,7 +1008,7 @@
 1007,మార్గదర్శనం,Guidance,దారిచూపు / మార్గదర్శనం,Geography
 1008,నిర్వహణ,Management / Maintenance,నిర్వహణ / చూసుకోవడం,Newspaper / General Corpus
 1009,చలన,Motion / Movement,కదలిక / చలనం,Newspaper / General Corpus
-1010,ఆచరణ,Observance / Celebration,ఆచరణ / వేడుక,Society
+1010,ఆచరణ,Observance / Celebration,"ఆచరణ / వేడుక, పాటించడం, ఆచరణ, కాసల్పన",Society
 1011,అభ్యాసం,Practice / Habit,అలవాటు / సాధన,Civic & Government
 1012,బోధన,Teaching / Instruction,బోధన / నేర్పడం,Household
 1013,బోధక,Instructor / Tutor,నేర్పేవాడు / బోధకుడు,Newspaper / General Corpus
@@ -1036,7 +1036,7 @@
 1035,ఉపదేశం,Advice / instruction,హితవు / ఉపదేశం,Geography
 1036,సలహ,Advice / suggestion / cue,సలహా / సూచన,Newspaper / General Corpus
 1037,వివరం,Detail / pros & cons / explanation,వివరం / వివరంగా,Geography
-1038,అభిప్రాయం,Opinion / view,అభిప్రాయం / తలంపు,Health
+1038,అభిప్రాయం,Opinion / view,"అభిప్రాయం / తలంపు, అభిప్రాయం, తలంపు, అనుకోలు",Health
 1039,ప్రస్తాపం,Mention / Proposal,ప్రస్తావన / ప్రతిపాదన,Newspaper / General Corpus
 1040,కట్టడం,Building,కట్టడం / ఇల్లు,Household
 1041,నియంత్రణం,Control / Regulation,అదుపు / నియంత్రణ,Civic & Government
@@ -1065,7 +1065,7 @@
 1064,ప్రతిఫలం,Result / reward / reflection,ఫలితం / ప్రతిఫలం,Society
 1065,కాణిక,Gift / Tribute,కానుక,Newspaper / General Corpus
 1066,అనుదానం,Grant / subsidy / allocation,సాయం / కేటాయింపు,Finance
-1067,దృష్టి,Sight / vision / viewpoint,చూపు / దృష్టి,Health
+1067,దృష్టి,Sight / vision / viewpoint,"చూపు / దృష్టి, చూపు, దృష్టి, దిష్టి",Health
 1068,నిరీక్ష,Anticipation / hope / waiting,ఎదురుచూపు / నిరీక్షణ,Abstract
 1069,అవలోకనం,Overview / Observation,పరిశీలన / అవలోకనం,Newspaper / General Corpus
 1070,అంతర్దృష్టి,Insight,లోతైన చూపు / అంతర్దృష్టి,Newspaper / General Corpus
@@ -1086,7 +1086,7 @@
 1085,క్రీడాపటు,Player / Athlete,ఆటగాడు,Society
 1086,వినోదం,Amusement / Fun,వినోదం / సరదా,Newspaper / General Corpus
 1087,స్పష్టం,Clear / explicit,స్పష్టమైన / తేటైన,Health
-1088,అస్పష్టం,Vague / Unclear,అస్పష్టమైన / మసక,Curation Worklist
+1088,అస్పష్టం,Vague / Unclear,"అస్పష్టమైన / మసక, స్పష్టం-లేనిది, మసక, బూసు",Curation Worklist
 1089,వివేకం,Prudence / Discernment,వివేకం / మంచిచెడ్డల ఎరుక,Newspaper / General Corpus
 1090,అవివేకం,Folly / Recklessness,అవివేకం / తెలివితక్కువతనం,Newspaper / General Corpus
 1091,సూచ్యం,Implied / Indicative,సూచించే,Newspaper / General Corpus
@@ -1132,7 +1132,7 @@
 1131,చళవళి,Movement / Campaign,ఉద్యమం / నడక,Newspaper / General Corpus
 1132,శాంతియుతం,Peaceful,నెమ్మదైన / శాంతియుతమైన,Society
 1133,హింస,Violence,హింస / దెబ్బ,Newspaper / General Corpus
-1134,అహింస,Non-violence,అహింస,Newspaper / General Corpus
+1134,అహింస,Non-violence,"అహింస, హింస-లేనిది, అకాఱియ",Newspaper / General Corpus
 1135,సంధానం,Negotiation / Truce,సంధి / కుదుర్చుకోవడం,Newspaper / General Corpus
 1136,గమనిించు,To notice / observe,గమనించు / చూడు,Abstract
 1137,వర్ణిించు,Describe,వర్ణించు / వివరించు,Abstract
@@ -1171,7 +1171,7 @@
 1170,ప్రతిఫలనం,Reflection,ప్రతిబింబం / ప్రతిఫలనం,Newspaper / General Corpus
 1171,వక్రీభవనం,Refraction,వక్రీభవనం,Civic & Government
 1172,గురుత్వాకర్షణ,Gravity,గురుత్వాకర్షణ,Newspaper / General Corpus
-1173,ఆకర్షణ,Attraction / Pull,ఆకర్షణ / లాగుడు,Civic & Government
+1173,ఆకర్షణ,Attraction / Pull,"ఆకర్షణ / లాగుడు, ఆకర్షణ, లాగే-గుణం, ఆకట్టు",Civic & Government
 1174,వికర్షణ,Repulsion,వికర్షణ / తోసివేత,Newspaper / General Corpus
 1175,ఘర్షణ,Friction / Clash,ఘర్షణ / ఒరపిడి,Nature
 1176,సంఘర్షం,Conflict,సంఘర్షణ / తగువు,Society
@@ -1189,7 +1189,7 @@
 1188,అక్రమం,Illegal / Irregular,అక్రమమైన / చట్టవిరుద్ధమైన,Health
 1189,న్యాయసమ్మతం,Legitimate / Fair,న్యాయమైన / సబబైన,Health
 1190,పక్షపాతం,Bias / Partiality,పక్షపాతం / పట్టింపు,Society
-1191,నిష్పక్షపాతం,Impartial / Unbiased,నిష్పక్షపాతమైన,Society
+1191,నిష్పక్షపాతం,Impartial / Unbiased,"నిష్పక్షపాతమైన, పక్షపాతం-లేకపోవడం, సరిసమానం, వలప్రక్కమాలు, సరిపాలికాను, సరిపాల్కాను",Society
 1192,పారదర్శకత,Transparency,పారదర్శకత / తేటదనం,Newspaper / General Corpus
 1193,భ్రష్టాచారం,Corruption,అవినీతి / లంచగొండితనం,Newspaper / General Corpus
 1194,ప్రామాణికత,Honesty / Integrity,నిక్కపు నడత / నిజాయితీ,Newspaper / General Corpus
@@ -1199,7 +1199,7 @@
 1198,పరోపకారి,Altruist / Philanthropist,ఎదుటివారికి తోడ్పడేవాడు / ఈగిమంతుడు,Newspaper / General Corpus
 1199,ఉదారం,Generous,ఈవి గలవాడు / చేయి విప్పి ఇచ్చేవాడు,Health
 1200,కృపణం,Miser,పిసినారి / పిసినిగొట్టు,Newspaper / General Corpus
-1201,అసహనం,Intolerance,ఓర్పు లేమి / ఓపిక లేమి,Newspaper / General Corpus
+1201,అసహనం,Intolerance,"ఓర్పు లేమి / ఓపిక లేమి, అసహనం, ఓపలేకపోవడం, తాళమి",Newspaper / General Corpus
 1202,గమనార్హం,Notable / Remarkable,చెప్పుకోదగిన / కనదగిన,Household
 1203,అపరూపం,Rare,అరుదు / అరుదైన,Newspaper / General Corpus
 1204,సులభలభ్యం,Easily available,తేలిగ్గా దొరికే / సులువుగా దొరికే,Newspaper / General Corpus
@@ -1208,7 +1208,7 @@
 1207,కొరత,Shortage / Deficit,కొరత / తక్కువ / లోటు,Newspaper / General Corpus
 1208,అగత్యత,Need / Necessity,అక్కర / కావలసినది,Geography
 1209,సౌకర్యం,Convenience / Ease,వీలు / అనువు / తేలిక,Abstract
-1210,అననుకూలం,Inconvenience,అనువు లేమి / ఇబ్బంది,Newspaper / General Corpus
+1210,అననుకూలం,Inconvenience,"అనువు లేమి / ఇబ్బంది, అనుకూలం-కానిది, ఏడాగోడం",Newspaper / General Corpus
 1211,అడ్డంకి / అసౌకర్యం,Obstacle / Hurdle,అడ్డు / అడ్డగింత,Newspaper / General Corpus
 1212,పరిహారోపాయం,Remedy / Way out,తీర్చే దారి / మందు,Health
 1213,నిష్ప్రయోజకం,Useless,పనికిరాని / ఎందుకూ కొరగాని,Newspaper / General Corpus
@@ -1217,13 +1217,13 @@
 1216,మౌలిక,Valuable / Substantial,వెలగల / విలువైన,Newspaper / General Corpus
 1217,క్షుల్లక,Trivial / Petty,చిల్లర / చిన్నాచితక / ఇసుమంత,Newspaper / General Corpus
 1218,గౌరవయుతం,Respectful / Dignified,మన్నన గల,Newspaper / General Corpus
-1219,అగౌరవం,Disrespect,చులకన / ఈసడింపు / మన్నన లేమి,Newspaper / General Corpus
+1219,అగౌరవం,Disrespect,"చులకన / ఈసడింపు / మన్నన లేమి, తక్కువ-మాట, ఎల్లిదం, చిన్నచూపు",Newspaper / General Corpus
 1220,సౌహార్దం,Harmony / Goodwill,చెలిమి / కూరిమి / కలుపుగోలుతనం,Health
 1221,వైమనస్యం,Discord / Friction,తగవు / కలతలు / పొరపొచ్చాలు,Health
 1222,సహకారం,Cooperation / collaboration,తోడు / తోడ్పాటు,Household
 1223,అసహకారం,Non-cooperation,తోడ్పడకపోవడం / తోడు ఇవ్వకపోవడం,Household
 1224,అతివృష్టి,Heavy rain / cloudburst,పెనువాన / ఎడతెగని వాన,Technology
-1225,అనావృష్టి,Drought / No rain,వాన లేమి / వాన కరవు,Geography
+1225,అనావృష్టి,Drought / No rain,"వాన లేమి / వాన కరవు, కరువు, వానలులేమి, వఱపు, కాటకం, నిట్టు",Geography
 1226,నదీతీరం,Riverbank,ఏటి ఒడ్డు / ఏటి గట్టు,Finance
 1227,సముద్రతీరం,Seashore / Beach,కడలి ఒడ్డు,Geography
 1228,పర్వతశ్రేణి,Mountain range,కొండల వరుస / కొండల బారు,Geography
@@ -1269,7 +1269,7 @@
 1268,చతుష్పథం,Crossroads,కూడలి / నాలుగు దారుల కూడలి,Geography
 1269,ప్రవేశద్వారం,Main entrance / Gate,వాకిలి / పెద్ద వాకిలి / ముంగిలి,Household
 1270,నిర్గమనద్వారం,Exit gate,బయటి వాకిలి,Household
-1271,ఉపవాసం,Fasting,తిండి మానడం / కడుపు మాడ్చుకోవడం,Newspaper / General Corpus
+1271,ఉపవాసం,Fasting,"తిండి మానడం / కడుపు మాడ్చుకోవడం, ఉపవాసం, పస్తు, వటింపు",Newspaper / General Corpus
 1272,తృష / పిపాస,Thirst,దప్పిక / దప్పి,Health
 1273,తృప్తం,Satiated / Contented,తనివి తీరడం / కడుపు నిండడం,Newspaper / General Corpus
 1274,అజీర్ణం,Indigestion,అరగకపోవడం,Newspaper / General Corpus
@@ -1302,13 +1302,13 @@
 1301,అలసి,Lazy person,పనిదొంగ / మందకొడి,People
 1302,శ్రమజీవి,Hard worker,పాటుపడేవాడు / చెమటోడ్చేవాడు,People
 1303,విమర్శకం,Critic / Reviewer,తప్పొప్పులు చెప్పేవాడు,Newspaper / General Corpus
-1304,అనువాదకుడు,Translator,తిరగరాసేవాడు / మార్చి చెప్పేవాడు,Society
+1304,అనువాదకుడు,Translator,"తిరగరాసేవాడు / మార్చి చెప్పేవాడు, అనువాదకుడు, మార్చి-రాసేవాడు, నుడింపరి",Society
 1305,భాషాంతరం,Translation,నుడి మార్పు / తిరగరాత,Society
 1306,భాషణకారం,Orator / Speaker,మాటకారి,Household
 1307,సంక్షిప్తం,Brief / Concise,కుదించిన / కొద్ది మాటల్లో,Newspaper / General Corpus
 1308,విస్తృతం,Detailed / Expanded,విప్పి చెప్పిన / పొడవైన,Household
 1309,విషయసూచి,Table of contents,ఇందులో ఉన్నవాటి పట్టి,Household
-1310,అనుబంధం,Appendix / attachment,చేర్పు / జతపరచినది,Geography
+1310,అనుబంధం,Appendix / attachment,"చేర్పు / జతపరచినది, కలిపినది, అనుబంధం, కొలంకె",Geography
 1311,ఉల్లేఖం,Reference / Citation,ఎత్తి చెప్పడం,Newspaper / General Corpus
 1312,నిరాధారం,Baseless,ఆనవాలు లేని / ఉత్తుత్తి / వట్టి,Newspaper / General Corpus
 1313,సాక్ష్యాధారం,Evidence / Proof,ఆనవాలు / రుజువు,Household
@@ -1328,7 +1328,7 @@
 1327,జామీను,Bail,బదులు నిలవడం / చెర నుండి తాత్కాలిక విడుదల,Newspaper / General Corpus
 1328,విచారణాధీనం,Under trial / Pending,తేలవలసిన / తీర్పు రావలసిన,Newspaper / General Corpus
 1329,నిరపరాధి,Innocent person,తప్పు లేనివాడు,People
-1330,అపరాధి,Culprit / offender,తప్పు చేసినవాడు / తప్పిదకాడు,Newspaper / General Corpus
+1330,అపరాధి,Culprit / offender,"తప్పు చేసినవాడు / తప్పిదకాడు, తప్పుచేసినవాడు, నేరస్తుడు, నేఱ్పుండు",Newspaper / General Corpus
 1331,సాక్షరం,Literate,చదువు వచ్చినవాడు,Society
 1332,నిరక్షరం,Illiterate,చదువు రానివాడు,Society
 1333,సాక్షరత,Literacy,చదవ రాయగలగడం / చదువరితనం,Newspaper / General Corpus
@@ -1384,12 +1384,12 @@
 1383,సర్వం,All / Every,అంతా / అన్ని / అందరూ / ఎల్ల,People
 1384,ప్రతి ఒక్కటి,Each / Every single,ఒక్కొక్క / ఒక్కొక్కటి,Newspaper / General Corpus
 1385,కొన్ని,Some / Few,కొన్ని / కొద్ది,Newspaper / General Corpus
-1386,అనేకం,Several / Numerous,పలు / పెక్కు / ఎన్నెన్నో,Newspaper / General Corpus
+1386,అనేకం,Several / Numerous,"పలు / పెక్కు / ఎన్నెన్నో, చాలా, ఎన్నో, బారాది, నూటారు",Newspaper / General Corpus
 1387,ఏకైకం,Sole / Only one,ఒకే ఒక్క / ఒక్కటే / ఒంటరి,Abstract
 1388,పరస్పరం,Mutual / Each other,ఒకరికొకరు / ఒకరినొకరు / తమలో తాము,Newspaper / General Corpus
 1389,స్వయం,Self / automatically,తానే / తనంతట తానే / తనకు తాను,Newspaper / General Corpus
 1390,సంపర్క మాధ్యమం,Media / Channel,చేరవేసే దారి / తెలిపే తోవ,Geography
-1391,దృశ్యం,Scene / visual,కనబడేది / కనుల విందు / చూపు,Newspaper / General Corpus
+1391,దృశ్యం,Scene / visual,"కనబడేది / కనుల విందు / చూపు, దృశ్యం, చూపు, పొన్నం, అగపాటి, కనబాటే",Newspaper / General Corpus
 1392,శ్రవ్యం,Audio / Audible,వినబడేది / వినిపించేది,Newspaper / General Corpus
 1393,దృశ్యశ్రవ్యం,Audio-visual,కనబడే వినబడే / చూసి వినేది,Newspaper / General Corpus
 1394,సంకేతం,Symbol / Signal,సైగ / గుర్తు,Technology
@@ -1821,7 +1821,7 @@
 1820,రష్టు,—,—,Curation Worklist
 1821,సంశోధనా,Research (attributive),వెతుకులాట,Health
 1822,అవకాశను,Opportunity / scope (acc.),వీలును / తరిని,Newspaper / General Corpus
-1823,కార్యదర్శి,Secretary,—,Newspaper / General Corpus
+1823,కార్యదర్శి,Secretary,"—, కార్యదర్శి, కెరసరి, కెరనారి",Newspaper / General Corpus
 1824,దృష్ఠి నుండి,From the viewpoint/perspective,చూపు నుండి / దృష్టి నుండి,Newspaper / General Corpus
 1825,నిర్దేశకరు,Directors,నడిపించేవారు,Newspaper / General Corpus
 1826,నిర్దేశనాలయం,Directorate,నడిపించే చోటు,Newspaper / General Corpus
@@ -1837,7 +1837,7 @@
 1836,విశ్వవిద్యానిలయం,University,పెద్ద చదువుల బడి,Society
 1837,అంతారాష్ట్రీయ,International,నాడుల మధ్య,Geography
 1838,అప్లికేశన్,Application,—,Technology
-1839,సందర్భం,Context / occasion,తరి / వేళ,Newspaper / General Corpus
+1839,సందర్భం,Context / occasion,"తరి / వేళ, సందర్భం, సమయం, కైకట్టు, తారసం",Newspaper / General Corpus
 1840,పరిషత్,Council,కూటమి,Civic & Government
 1841,క్షయరోగం,Tuberculosis,—,Newspaper / General Corpus
 1842,సులభగా,Easily,తేలికగా / సులువుగా,Newspaper / General Corpus
@@ -1889,7 +1889,7 @@
 1888,పరీక్షా,Exam / test (attributive),తనిఖీ,Society
 1889,అవశ్యవిరువం,Required / needed,అక్కరైన,People
 1890,యశస్విగా,Successfully,గెలుపుగా,Newspaper / General Corpus
-1891,అధ్యక్షుడు,President / chairperson,పెద్ద / తల,Health
+1891,అధ్యక్షుడు,President / chairperson,"పెద్ద / తల, సభాపతి, ఎకిమీను",Health
 1892,వర్షాధార,Rain-fed,వానపై ఆధారపడిన,Geography
 1893,విశేషగా,Especially / particularly,వింతగా / ఎక్కువగా,Society
 1894,లక్షణలు,Symptoms / features / signs,తీరులు / ఆనవాళ్లు,Health
@@ -1930,7 +1930,7 @@
 1929,పురాతత్వం,Archaeology,పాతకాలపు ఆనవాళ్ల తెలివి,Newspaper / General Corpus
 1930,ఏకీకరణం,Unification / integration,ఒక్కటిచేయడం,Newspaper / General Corpus
 1931,మాత్రం,Only,మాత్రమే,Newspaper / General Corpus
-1932,కార్యక్రమం,Programme / event,పని / వేడుక,Society
+1932,కార్యక్రమం,Programme / event,"పని / వేడుక, కార్యక్రమం, వేడుక, కానాటం",Society
 1933,వివిధం,Various / diverse,పలురకాల,Newspaper / General Corpus
 1934,ప్రతి,Copy / each,ప్రతి,Newspaper / General Corpus
 1935,విన్యాసం,Design / layout,అమరిక / కూర్పు,Household
@@ -2074,14 +2074,14 @@
 2073,స్వాస్థ్యం,Health / well-being,ఒళ్లుబాగు,Health
 2074,నిర్మించారు,They built / constructed,కట్టారు,Newspaper / General Corpus
 2075,సహయోగం,Cooperation / support,తోడు / సాయం,Newspaper / General Corpus
-2076,అనుసరణ,Following / adoption,పాటించడం,Newspaper / General Corpus
+2076,అనుసరణ,Following / adoption,"పాటించడం, వెంటనడక, వెనుగోలు",Newspaper / General Corpus
 2077,మాత్ర,Only / mere,మాత్రమే,Newspaper / General Corpus
 2078,వితరణా,Distribution,పంచుట,Newspaper / General Corpus
 2079,తజ్ఞరు,Experts / specialists,నేర్పరులు,Newspaper / General Corpus
 2080,స్థానంలో ఉంది,Is in the place/position,చోటులో ఉంది,Newspaper / General Corpus
 2081,చిత్రకళ,Painting / visual art,బొమ్మలనేర్పు,Health
 2082,నిర్మాణం కోసం,For construction / creation,కట్టడం కోసం,Newspaper / General Corpus
-2083,అనుకూలం,Favorable / convenient,వీలైన,Newspaper / General Corpus
+2083,అనుకూలం,Favorable / convenient,"వీలైన, కలిసివచ్చేది, అనువు",Newspaper / General Corpus
 2084,సంస్కరించిన,Processed / refined,సరిదిద్దిన,Newspaper / General Corpus
 2085,కార్యాచరణ,Operation / execution,పనిచేయడం,Newspaper / General Corpus
 2086,నిర్మించే,Building / constructing,కట్టే,Newspaper / General Corpus
@@ -2182,7 +2182,7 @@
 2181,లభ్యత,Availability,దొరకడం,Newspaper / General Corpus
 2182,ఘట్టం,Stage / episode / ghat,ఘట్టం / తరి,Newspaper / General Corpus
 2183,శాసనలో,In law / edict / inscription,కట్టడిలో,Civic & Government
-2184,భక్తి,Devotion / reverence,మొక్కు / వలపు,Nature
+2184,భక్తి,Devotion / reverence,"మొక్కు / వలపు, భక్తి, నమ్మకం, నెరిమ, నెరిమటి, నెరిమాటి",Nature
 2185,క్రిమిసంహారకాల,Of pesticides,పురుగుమందుల,Health
 2186,కాఫి,Coffee,—,Household
 2187,పంచవార్షిక,Five-year / quinquennial,ఐదేళ్ల,Health
@@ -2261,7 +2261,7 @@
 2260,సావయవం,Organic,సహజమైన,Health
 2261,నీరు,Water,నీరు,Geography
 2262,కమిటీ,Committee,కూటమి,Civic & Government
-2263,అత్యంతం,Extremely / most,మిక్కిలి,Newspaper / General Corpus
+2263,అత్యంతం,Extremely / most,"మిక్కిలి, చాలా, ఎంతయు, ఎంతయో, ఎంతో, కడు, కరము, చానా, తద్దయు, బల్, శానా",Newspaper / General Corpus
 2264,వేదికను,Platform / stage (acc.),వేదికను,Newspaper / General Corpus
 2265,అంకి,—,—,Curation Worklist
 2266,సమాచారం కోసం,For information,కబురు కోసం,Newspaper / General Corpus
@@ -2382,7 +2382,7 @@
 2381,జనప్రి,Popular (truncated),జనం మెచ్చిన,Curation Worklist
 2382,స్వాస్థ్,Well-being / Health / Peace (truncated),ఒళ్లుబాగు,Curation Worklist
 2383,సంస్కరించి,Having processed / refined,సరిదిద్ది,Newspaper / General Corpus
-2384,అంశం,Element / part / factor,వంతు / ముక్క,Civic & Government
+2384,అంశం,Element / part / factor,"వంతు / ముక్క, విషయం, పాలు, వెంటరం, వెంట్రం, ముచ్చట",Civic & Government
 2385,ఘటకం,"Unit, component",భాగం,Newspaper / General Corpus
 2386,విషయం,"Subject, matter",విషయం,Newspaper / General Corpus
 2387,షరత్తు,Condition / Term / Clause,కట్టుబాటు,Newspaper / General Corpus
@@ -2410,7 +2410,7 @@
 2409,మహత్వం,Importance,గొప్పతనం,Finance
 2410,బాహ్యం,Outer / external (truncated),బయటి,Curation Worklist
 2411,వాణిజ్యం,Trade / Commerce (truncated),బేరం,Curation Worklist
-2412,కళాశాల,College,పెద్దబడి,Health
+2412,కళాశాల,College,"పెద్దబడి, కళాశాల, కాలేజీ, చదువాణం",Health
 2413,సామాన్యం,Common / General / Ordinary (truncated),మామూలు,Curation Worklist
 2414,హంతం,Stage / Phase / Level,దశ,Abstract
 2415,కార్యం,Work / Task (truncated),పని,Curation Worklist
@@ -2429,7 +2429,7 @@
 2428,సాహిత్యం,Literature (truncated),పొత్తములు,Curation Worklist
 2429,పని,Work / Construction,పని,Newspaper / General Corpus
 2430,జైవిక,Biological / Organic,సహజ / ఉసురుగల,Health
-2431,వేదిక,Platform / stage,వేదిక / ఆటచోటు,Society
+2431,వేదిక,Platform / stage,"వేదిక / ఆటచోటు, వేదిక, అరుగు, తిన్నె, జగిల, అరప, తీనియ",Society
 2432,వ్యయం,Expenditure / Cost,ఖర్చు / వెచ్చం,Finance
 2433,రూపం,Of form/shape,రూపు,Abstract
 2434,నృత్యం,Dance (truncated),ఆట,Curation Worklist
@@ -2491,13 +2491,13 @@
 2490,అత్యవసర,Urgent / Immediate,అత్యవసర,Newspaper / General Corpus
 2491,వర్గావణ,Transfer,బదిలీ,Newspaper / General Corpus
 2492,జనగణతియలాగా,Like a census,జనంలెక్కలాగా,Newspaper / General Corpus
-2493,అగత్యం,Necessary / Need / Essential (truncated),అక్కర,Curation Worklist
+2493,అగత్యం,Necessary / Need / Essential (truncated),"అక్కర, తప్పనిసరి, నడ్డ",Curation Worklist
 2494,సామాన్యగా,Ordinarily / moderately / plainly,మామూలుగా / సాదాగా,Geography
 2495,ఆయుర్వేం,Ayurveda,—,Health
-2496,ఆదాయం,Income / Revenue,రాబడి,Finance
+2496,ఆదాయం,Income / Revenue,"రాబడి, ఆదాయం",Finance
 2497,వాతావరణం,Climate / Weather,వాతావరణం,Geography
 2498,రసాయన,Chemical,—,Newspaper / General Corpus
-2499,వీర్యం,Semen / Vigor / Potency (truncated),సత్తువ,Curation Worklist
+2499,వీర్యం,Semen / Vigor / Potency (truncated),"సత్తువ, వీర్యం, బలం, సాడు, ఓరు, ఓరిదం",Curation Worklist
 2500,పురస్కృత,Awarded / Honored,మెప్పుపొందిన,Society
 2501,సమాధి,Tomb / Memorial / Deep meditation,సమాధి,Newspaper / General Corpus
 2502,కేంద్రమైంది,Became a center/hub,నడిమిచోటు అయింది,Newspaper / General Corpus
@@ -2529,7 +2529,7 @@
 2528,ధారణ,Price / Rate,వెల,Finance
 2529,ఆతంకం,Anxiety / Worry,బెదురు / దిగులు,Newspaper / General Corpus
 2530,స్థగితం,Suspended / Halted,నిలిపివేసిన,Newspaper / General Corpus
-2531,ఆగ్రహం,Demand / Insistence,పట్టుదల,Finance
+2531,ఆగ్రహం,Demand / Insistence,"పట్టుదల, మండిపాటు",Finance
 2532,ధరణి,Sit-in / Protest,బైఠాయింపు,Finance
 2533,మూఢనంబిక,Superstition,మూఢనమ్మకం,Newspaper / General Corpus
 2534,వినియోగం,Allocation / Spending,వాడుక / ఖర్చు,Finance
@@ -2544,7 +2544,7 @@
 2543,ఆరోపం,Allegation / Charge,నింద,Health
 2544,సార్వజనిక సంచారం,Public transport,అందరి రాకపోకలు,Civic & Government
 2545,సాంస్కృతిక,Cultural,వాడుక / నడవడి,Society
-2546,వైభవం,Grandeur / Splendour,వైభవం / సొగసు,Newspaper / General Corpus
+2546,వైభవం,Grandeur / Splendour,"వైభవం / సొగసు, వైభవం, గొప్పతనం, పరిడవం",Newspaper / General Corpus
 2547,ఉడాఫ,Evasion / Dodging,తప్పించుకోవడం,Newspaper / General Corpus
 2548,విద్యుత్ వ్యత్యయం,Power cut / Outage,మెరుపు ఆగిపోవడం,Society
 2549,సంభ్రమం,Celebration / Joy,మురిపెం / వేడుక,Society
@@ -2603,7 +2603,7 @@
 2602,అపేక్షితం,Desired / expected,కోరిన,Newspaper / General Corpus
 2603,ప్రారంభం,Initial / of the beginning,మొదలు,Abstract
 2604,ప్రారంభగా,Having started,మొదలై,Geography
-2605,అభివ్యక్తి,Expression,వ్యక్తీకరణ,People
+2605,అభివ్యక్తి,Expression,"వ్యక్తీకరణ, బయటపెట్టడం, వెలిబుచ్చు",People
 2606,ప్రశ్నావళి,Questionnaire,అడుగులవరుస,Newspaper / General Corpus
 2607,ప్రాంశుపాలరం,Principal's (genitive),బడిపెద్ద,Newspaper / General Corpus
 2608,ప్రశాంతి,Serenity / tranquility,నెమ్మది,Society
@@ -2689,7 +2689,7 @@
 2688,ప్రదేశాలంటే,Meaning regions / areas,చోట్లంటే,Geography
 2689,ప్రముఖరు,Prominent / key people,తలయైనవారు,Health
 2690,ప్రఖ్యాతనాదవను,He who became famous,పేరుమోసినవాడు,Newspaper / General Corpus
-2691,అభిజ్ఞానం,Recognition / discernment,గుర్తింపు,Newspaper / General Corpus
+2691,అభిజ్ఞానం,Recognition / discernment,"గుర్తింపు, గుర్తు, ఆనవాలు, అడియాలం",Newspaper / General Corpus
 2692,ప్రభాకరవర్ధనం,Prabhakaravardhana (proper name),—,Finance
 2693,ప్రముఖనాదవను,He who is principal / key,తలయైనవాడు,Health
 2694,విజ్ఞానేశ్వరను,Vijnaneshwara (proper name),—,Society
@@ -2698,7 +2698,7 @@
 2697,వ్యక్తిత్వం,Personality,మనిషితీరు,People
 2698,వికేంద్రీకరణం,Decentralization,పంచుట,Newspaper / General Corpus
 2699,పునః,Again / once more,మళ్లీ,Newspaper / General Corpus
-2700,అంతఃపురం,Inner chamber / women's quarters,లోపలి ఇల్లు,Household
+2700,అంతఃపురం,Inner chamber / women's quarters,"లోపలి ఇల్లు, రాణివాసం, ఆండ్రిలి, పక్కెర",Household
 2701,మంత్రిమండలం,Of the council of ministers,—,Civic & Government
 2702,సురుళియాకారం,Spiral / helical,చుట్టరూపు,Household
 2703,స్థానీకరణం,Of localization / positioning,నెలవుకుదింపు,Newspaper / General Corpus
@@ -2733,7 +2733,7 @@
 2732,ప్రక్రియ,Of the process,పనితీరు,Newspaper / General Corpus
 2733,ప్రాధ్యాపకరు,Professors,పెద్దనేర్పరులు,Newspaper / General Corpus
 2734,ఉపగ్రహలు,Satellites,—,Technology
-2735,అనుక్రమం,Sequential / consecutive,వరుస,Newspaper / General Corpus
+2735,అనుక్రమం,Sequential / consecutive,"వరుస, వరుసక్రమం, సరవి, స్రావి",Newspaper / General Corpus
 2736,ప్రనాళం,Tube / test tube,గొట్టం,Newspaper / General Corpus
 2737,ప్రతివర్తనలు,Reflexes / reactions,ఎదురుచర్యలు,Civic & Government
 2738,ప్రాప్తాంకల,Of scores / marks obtained,వచ్చినలెక్కల,Newspaper / General Corpus
@@ -2947,7 +2947,7 @@
 2946,స్వభావం,Nature / disposition,తీరు / నడవడి / పుట్టుక గుణం,Nature
 2947,అభ్రకం,Mica,కాకిబంగారం,Household
 2948,పరిశీలించడానికి,To examine / review,తనిఖీ చేయడానికి / తరచి చూడటానికి,Society
-2949,కపటం,Deceit / hypocrisy,కల్ల / మోసం / వంచన / మాయ,Newspaper / General Corpus
+2949,కపటం,Deceit / hypocrisy,"కల్ల / మోసం / వంచన / మాయ, మోసం, కపటం, ఆటమటం, కిక్రింత, కీకురు, బొంకు",Newspaper / General Corpus
 2950,ద్రవ్యరాశి,Mass,బరువు / పదార్థపు రాశి,Newspaper / General Corpus
 2951,స్వచ్ఛత,Cleanliness / hygiene,తేటదనం / శుభ్రత / నిర్మలత్వం,Health
 2952,తక్షణం,Immediately / at once,వెంటనే / తడువు లేకుండా,Household
@@ -2963,7 +2963,7 @@
 2962,సూక్ష్మజీవిలు,Microorganisms / microbes,నులిపురుగులు / సూక్ష్మజీవులు,Health
 2963,ఆశ్రయదాతం,Patron / benefactor / host,ఆదుకునేవారు / పోషకులు,Civic & Government
 2964,వీక్షణ,Observation / viewing,చూపు / కనుచూపు,Newspaper / General Corpus
-2965,అవిభక్తం,Undivided / joint,ఉమ్మడి / విడిపోని,Newspaper / General Corpus
+2965,అవిభక్తం,Undivided / joint,"ఉమ్మడి / విడిపోని, విడిపోనిది, కలిసిఉన్నది, నెట్టనం",Newspaper / General Corpus
 2966,క్షితిజం,Horizon,దిగంతం / కనుచూపు మేర,Newspaper / General Corpus
 2967,సంభవిస్తుంది,Happens / occurs,జరుగుతుంది,Newspaper / General Corpus
 2968,పక్షినోటం,Bird's-eye view / overview,పైచూపు / విహంగ వీక్షణం,Health
@@ -3056,7 +3056,7 @@
 3055,ధైర్యశాలి,Brave / courageous,గుండెధైర్యం ఉన్నవాడు / మొనగాడు,Newspaper / General Corpus
 3056,శుక్రవారం,Friday,శుక్రవారం,Newspaper / General Corpus
 3057,రక్షించే,Protecting / safeguarding,కాపాడే,Newspaper / General Corpus
-3058,అక్షరమాల,Alphabet / array of letters,అక్షరమాల / అక్కరల వరుస,People
+3058,అక్షరమాల,Alphabet / array of letters,"అక్షరమాల / అక్కరల వరుస, వ్రాయొళి",People
 3059,విజయశాలి,Victorious / winner,గెలిచినవాడు / నెగ్గినవాడు,Newspaper / General Corpus
 3060,నటించండి,Please act / perform,నటించండి / వేషం వేయండి,Civic & Government
 3061,విభాజిస్తాము,We divide / partition,విడదీస్తాము / పంచుతాము,Society
@@ -3210,9 +3210,9 @@
 3209,సమగ్రత,Integrity / wholeness / totality,సమగ్రత / పూర్తితనం,Newspaper / General Corpus
 3210,వివరిించు,Explain / describe (imperative),వివరించు / చెప్పు,Geography
 3211,సువాసన,Fragrance / pleasant aroma,కమ్మని వాసన / పరిమళం,Nature
-3212,పర్యాప్తం,Sufficient / adequate,సరిపడా / తగినంత,Newspaper / General Corpus
+3212,పర్యాప్తం,Sufficient / adequate,"సరిపడా / తగినంత, తగినంత, సరిపడా, తగుమట్టు, తొమట్టు, మొస్తరు",Newspaper / General Corpus
 3213,క్రికెట్,Cricket,క్రికెట్,Society
-3214,ఉపన్యాసం,Lecture / talk,ప్రసంగం / ఉపన్యాసం,Newspaper / General Corpus
+3214,ఉపన్యాసం,Lecture / talk,"ప్రసంగం / ఉపన్యాసం, ఉపన్యాసం, ప్రసంగం, మాటాట",Newspaper / General Corpus
 3215,వివరించారు,They explained / described,వివరించారు / చెప్పారు,Geography
 3216,వివరగా,In detail / elaborately,వివరంగా / విపులంగా,Newspaper / General Corpus
 3217,విరామం,Break / pause / rest,విరామం / విశ్రాంతి,Health
@@ -3270,7 +3270,7 @@
 3269,విలోమం,Inverse / converse / reverse,తిరగబడిన / తలకిందులైన,Health
 3270,పరిచయించారు,They introduced,పరిచయం చేశారు / తెలియజేశారు,Newspaper / General Corpus
 3271,వ్యక్తపడిస్తుంది,Expresses,తెలియజేస్తుంది / బయటపెడుతుంది,Newspaper / General Corpus
-3272,అపరిమితం,Unlimited / boundless / infinite,అంతులేని / మేరలేని,Newspaper / General Corpus
+3272,అపరిమితం,Unlimited / boundless / infinite,"అంతులేని / మేరలేని, మేరలేనిది, అపరిమితం, అకమప్పితం",Newspaper / General Corpus
 3273,విస్తరించడానికి,To expand / extend,విస్తరించడానికి / పెంచడానికి,Household
 3274,పరిపూర్ణ,Complete / perfect / whole,నిండు / పూర్తి,Abstract
 3275,నిర్ణాయకం,Decisive / crucial,కీలకమైన / తేల్చే,Newspaper / General Corpus
@@ -3298,10 +3298,10 @@
 3297,అపూర్ణ,Incomplete,అసంపూర్ణ / సగం జరిగిన,Newspaper / General Corpus
 3298,గ్రహించి,Having grasped / understood,తెలుసుకుని / గ్రహించి,Newspaper / General Corpus
 3299,ఉపచారం,Care / treatment / hospitality,మర్యాద / ఆదరణ / సేవ,Health
-3300,అబద్ధం,Lie / false,అబద్ధం / కల్ల / బొంకు,Abstract
+3300,అబద్ధం,Lie / false,"అబద్ధం / కల్ల / బొంకు, అబద్ధం, పచ్చి-బొంకు, కల్ల",Abstract
 3301,ఉపకారం,Help / favor / kindness,సాయం / మేలు,Household
 3302,స్వరచిహ్న,Vowel sign / diacritic,గుణింతపు గుర్తు,Newspaper / General Corpus
-3303,అనుకరణ,Imitation / emulation,అనుకరణ / చూసి చేయడం,Newspaper / General Corpus
+3303,అనుకరణ,Imitation / emulation,"అనుకరణ / చూసి చేయడం, అనుకరణ, ఒకరిలా-చేయడం, పూడన",Newspaper / General Corpus
 3304,గ్రహిస్తుంది,Grasps / perceives / understands,తెలుసుకుంటుంది / పసిగడుతుంది,Newspaper / General Corpus
 3305,సౌందర్యను,Beauty (acc.),అందాన్ని,Abstract
 3306,విరుద్ధార్థకం,Antonymous / opposite in meaning,వ్యతిరేకార్థం / ఎదురు మాట,Abstract
@@ -3412,8 +3412,8 @@
 3411,శుద్ధం,Pure / clean / unmixed,స్వచ్ఛమైన / తేటైన / కల్తీ లేని,Household
 3412,భర్తి,Filling / full,నింపడం / భర్తీ,People
 3413,అద్భుతం,Wonderful / amazing,అద్భుతం / వింతైన / అబ్బురపరిచే,Newspaper / General Corpus
-3414,సంతోషం,Happiness / joy,ఆనందం / సంతోషం / వేడుక,Society
-3415,అర్థశాస్త్రం,Economics,ఆర్థిక శాస్త్రం,Finance
+3414,సంతోషం,Happiness / joy,"ఆనందం / సంతోషం / వేడుక, సంతోషం, ఆనందం, అలరాట, అలరాటం, అలరిక, తులకరం, పరసు, పాంపేరి, పాంపు",Society
+3415,అర్థశాస్త్రం,Economics,"ఆర్థిక శాస్త్రం, డబ్బు-శాస్త్రం, ఆర్థికశాస్త్రం, రోయేర్మి",Finance
 3416,ఫలకం,Board / plaque / panel,పలక / బోర్డు,Civic & Government
 3417,భావన,Feeling / emotion,భావన / తలంపు,Health
 3418,దశకం,Decade,పదేళ్ల కాలం / దశాబ్దం,Newspaper / General Corpus
@@ -3434,7 +3434,7 @@
 3433,బలభాగం,Of the right side/part,కుడి వైపు / కుడి పక్క,Society
 3434,నిషేధం,Ban / prohibition,నిషేధం / కట్టడి,Abstract
 3435,భత్తం,Paddy / unmilled rice,వడ్లు,Household
-3436,ఐశ్వర్యం,Wealth / prosperity,సిరిసంపదలు / సిరి,Finance
+3436,ఐశ్వర్యం,Wealth / prosperity,"సిరిసంపదలు / సిరి, సంపద, సిరి",Finance
 3437,గది యొక్క,Of the room,గది యొక్క,Household
 3438,భావించి,Having thought / imagined / felt,అనుకుని / తలచి,Health
 3439,కార్ఖానలు,Factories,కర్మాగారాలు / ఫ్యాక్టరీలు,Civic & Government
@@ -3458,7 +3458,7 @@
 3457,మౌఖిక,,నోటి మాట,Curation Worklist
 3458,భావం,,తలంపు,Curation Worklist
 3459,శిల్పకళ,,చెక్కడపు,Curation Worklist
-3460,ఆదర్శం,,మంచి తీరు,Curation Worklist
+3460,ఆదర్శం,,"మంచి తీరు, నమూనా, మేల్వారు",Curation Worklist
 3461,లాంఛనం,,గుర్తు,Curation Worklist
 3462,నిశ్చితం,,నిక్కచ్చి,Curation Worklist
 3463,నిశ్శక్తి,,నీరసం / సత్తువ లేమి,Curation Worklist
@@ -3523,7 +3523,7 @@
 3522,ఆత్మవిశ్వాసను,,తనపై నమ్మకాన్ని (నమ్మకం native),Curation Worklist
 3523,ఆరంభించింది,,మొదలైంది,Curation Worklist
 3524,స్ఫూర్తి,,ఊపు,Curation Worklist
-3525,అభావం,,కొరత,Curation Worklist
+3525,అభావం,,"కొరత, లేమి, ఉండమి",Curation Worklist
 3526,స్ఫోటం,,పేలుడు,Curation Worklist
 3527,ఘనతను,,గొప్పతనాన్ని,Curation Worklist
 3528,సర్వతోమఖం,,అన్ని వైపులా,Curation Worklist
@@ -3535,7 +3535,7 @@
 3534,ఆదేశించి,,చెప్పి,Curation Worklist
 3535,ఘటం,,కుండ,Curation Worklist
 3536,ఝళం,,ఎండ వేడి,Curation Worklist
-3537,మిఠాయి,,తీపి,Curation Worklist
+3537,మిఠాయి,,"తీపి, మిఠాయి, తీపి-వంటకం, తాయిలం, కరిజి, కరిజె, తీపిక, తీపవందం, తీవందం, తీపి తినువందం",Curation Worklist
 3538,పోషకర,,ఆదుకునేవారి,Curation Worklist
 3539,భాగవహించడం,,పాల్గొనడం,Curation Worklist
 3540,దృఢసంకల్పను,,గట్టి పట్టుదలను,Curation Worklist
@@ -3586,7 +3586,7 @@
 3585,ఈశాన్యం,Of the northeast,ఈశాన్యం / వడతూర్పు,Geography
 3586,గురుత్వాకర్షణా,Gravitational,నేలలాగుడు / బరువులాగుడు,Geography
 3587,కలుషితం,"Polluted, contaminated",మురికి అయిన / కల్మషమైన / చెడిన,Newspaper / General Corpus
-3588,వైఫల్యం,Failure,ఓటమి / తప్పిపోవడం,Abstract
+3588,వైఫల్యం,Failure,"ఓటమి / తప్పిపోవడం, ఓటమి, వైఫల్యం, వమ్ము, బెడితి, బెడియకం, బెడిసి కొట్టకం",Abstract
 3589,అంతిమం,Final,చివరి / తుది,Newspaper / General Corpus
 3590,సన్నిహితమవు,Become close,దగ్గరవ్వడం / చేరువవ్వడం,Newspaper / General Corpus
 3591,సోటం,Defeat / Failure,ఓటమి,Abstract
@@ -3609,7 +3609,7 @@
 3608,నిర్దేశనం,Direction,దారిచూపడం / నడిపించడం,Geography
 3609,విధానపరిషత్తు,Legislative Council,పెద్దలసభ,Health
 3610,ఓటింగ్,Voting,ఓటు వేయడం / ఎన్నుకోవడం,Civic & Government
-3611,అభ్యర్థి,Candidate,పోటీదారు,Civic & Government
+3611,అభ్యర్థి,Candidate,"పోటీదారు, కోరేవాడు, వాసరి",Civic & Government
 3612,న్యాయాధీశుడు,Judge,తీర్పరి / న్యాయమూర్తి,Civic & Government
 3613,ఆరోపి,Accused,నిందితుడు,People
 3614,ముష్కర,Strike,సమ్మె / పనిమానుకోవడం,Civic & Government
@@ -3634,7 +3634,7 @@
 3633,ఖర్చు,Expense,ఖర్చు / వ్యయం,Finance
 3634,వ్యాఖ్యానం,Commentary,వివరణ / వ్యాఖ్యానం,Newspaper / General Corpus
 3635,సమానత,Equality,సమానత్వం / సరిసమానం,Abstract
-3636,నిష్పత్తి,Ratio,నిష్పత్తి / దామాషా,Newspaper / General Corpus
+3636,నిష్పత్తి,Ratio,"నిష్పత్తి / దామాషా, నిష్పత్తి, పాలు, పాశం",Newspaper / General Corpus
 3637,సరాసరి,Average,సగటు,Newspaper / General Corpus
 3638,రేఖాగణితం,Geometry,రేఖాగణితం,Newspaper / General Corpus
 3639,చతుర్భుజం,Quadrilateral,నాలుగు భుజాల ఆకారం,Household
@@ -3648,13 +3648,13 @@
 3647,వెలుగు,Light,వెలుగు / కాంతి,Nature
 3648,నీడ,Shadow,నీడ,Nature
 3649,పరమాణువు,Atom,పరమాణువు,Newspaper / General Corpus
-3650,అణువు,Molecule / Particle,అణువు / నలుసు,Society
+3650,అణువు,Molecule / Particle,"అణువు / నలుసు, అణువు, రేణువు, నలి",Society
 3651,జీవవైవిధ్యం,Biodiversity,,Newspaper / General Corpus
 3652,జీవి,Living being,,Newspaper / General Corpus
 3653,అంగాంశం,Tissue,,Newspaper / General Corpus
 3654,రక్తపరిచలన,Blood circulation,,Health
 3655,రోగనిరోధకం,Immunity,రోగనిరోధక శక్తి,Health
-3656,నాగరికత,Civilization,నాగరికత,Society
+3656,నాగరికత,Civilization,"నాగరికత, నడవడిక, తీరుంటం, తీరుంట",Society
 3657,నైతిక,Moral / Ethical,మంచినడతకు సంబంధించిన / నైతిక,Society
 3658,తత్వం,Philosophy / Essence,తత్వం / సారం,Newspaper / General Corpus
 3659,విమ,Insurance,బీమా,Finance
@@ -3664,9 +3664,9 @@
 3663,ఉష్ణవలయం,Tropics,వేడి మండలం,Newspaper / General Corpus
 3664,ధ్రువం,Pole,ధ్రువం,Newspaper / General Corpus
 3665,సౌరమండలం,Solar system,సౌర కుటుంబం,People
-3666,ఉపగ్రహం,Satellite,ఉపగ్రహం,Technology
+3666,ఉపగ్రహం,Satellite,"ఉపగ్రహం, మైవిన్నరం",Technology
 3667,అగత్యం,Need,అవసరం,Abstract
-3668,ఉద్ఘాటన,Inauguration,ప్రారంభోత్సవం,Newspaper / General Corpus
+3668,ఉద్ఘాటన,Inauguration,"ప్రారంభోత్సవం, ఎసాటం",Newspaper / General Corpus
 3669,సమారోపం,Valedictory / Closing,ముగింపు వేడుక,Society
 3670,ఆహ్వానం,Invitation,పిలుపు / ఆహ్వానం,Geography
 3671,ఉపస్థితి,Presence,హాజరు / ఉండటం,Newspaper / General Corpus
@@ -3679,7 +3679,7 @@
 3678,జాహీరాతు,Advertisement,ప్రకటన,Newspaper / General Corpus
 3679,వదంతి,Rumor,పుకారు / వదంతి,Newspaper / General Corpus
 3680,మిథ్యం,Falsehood / Illusion,అబద్ధం / మాయ,Newspaper / General Corpus
-3681,అనుమానం,Doubt,సందేహం / అనుమానం,Abstract
+3681,అనుమానం,Doubt,"సందేహం / అనుమానం, అనుమానం, సందేహం, బిమ్మిటి",Abstract
 3682,నెమ్మది,Calm / Slow,నెమ్మది,Abstract
 3683,సంకటం,Distress / Hardship,కష్టం / ఇబ్బంది,Health
 3684,కళవళం,Agitation / Anxiety,కలవరం / ఆందోళన,Society
@@ -3696,7 +3696,7 @@
 3695,నెల,Ground / Month,నేల / నెల,Geography
 3696,నిలువు,Vertical / Stand,నిలువు,Newspaper / General Corpus
 3697,దృష్టికోనం,Perspective,దృష్టికోణం / చూసే తీరు,Newspaper / General Corpus
-3698,ఊహ,Guess / Imagination,ఊహ,Geography
+3698,ఊహ,Guess / Imagination,"ఊహ, తలంపు, తలఁపు",Geography
 3699,దక్షత,Efficiency,నేర్పు / సమర్థత,Newspaper / General Corpus
 3700,నిపుణత,Expertise,నేర్పు / నైపుణ్యం,Newspaper / General Corpus
 3701,ప్రతిభ,Talent,ప్రతిభ / తెలివితేటలు,Abstract
@@ -3726,7 +3726,7 @@
 3725,ఉల్బణం,Aggravation / Escalation,తీవ్రతరం కావడం,Newspaper / General Corpus
 3726,వైభవీకరణం,Glorification,వైభవీకరణ / గొప్పగా చెప్పడం,Newspaper / General Corpus
 3727,రాక్షసం,Demon,రాక్షసుడు / దెయ్యం,Newspaper / General Corpus
-3728,అవతారం,Incarnation,అవతారం / రూపం,Geography
+3728,అవతారం,Incarnation,"అవతారం / రూపం, రూపం, అవతారం, దివిరాక",Geography
 3729,మాదకం,Intoxicating,మత్తు కలిగించే,Newspaper / General Corpus
 3730,దేహాకృతి,Physique,శరీర ఆకృతి / ఒంటి తీరు,Newspaper / General Corpus
 3731,అవహేళనం,Mockery,ఎగతాళి / హేళన,Newspaper / General Corpus
@@ -3786,15 +3786,15 @@
 3785,చల్లని,Coolness,చల్లదనం,Newspaper / General Corpus
 3786,అంకి అంశం,Numerical element,అంకెల వంతు,Newspaper / General Corpus
 3787,అక్షి,Eye,కన్ను,Health
-3788,అగ్రం,Foremost / Tip,మొన ,Newspaper / General Corpus
-3789,అతి,Excessive,మిక్కిలి / అతి,Newspaper / General Corpus
+3788,అగ్రం,Foremost / Tip,"మొన, కొన, కొస, కొప్పు, కొఱ్ఱు, కొలికి",Newspaper / General Corpus
+3789,అతి,Excessive,"మిక్కిలి / అతి, మితిమీరిన, అతి, అడి-",Newspaper / General Corpus
 3790,అధ్యాపకం,Lecturer,అధ్యాపకుడు / బోధకుడు,Newspaper / General Corpus
-3791,అనుస్వారం,Anusvara,సున్న /,Newspaper / General Corpus
-3792,అర్హత,Eligibility,,Newspaper / General Corpus
+3791,అనుస్వారం,Anusvara,"సున్న /, సున్న",Newspaper / General Corpus
+3792,అర్హత,Eligibility,"అర్హత, యోగ్యత, తైమి",Newspaper / General Corpus
 3793,ప్రమాదం,Accident / Danger,ప్రమాదం / అపాయం,Abstract
 3794,ఆకాశకాయం,Celestial body,ఆకాశపు వస్తువు,Health
 3795,పరిపాలన,Administration,ఏలుబడి,Civic & Government
-3796,ఆతిథ్యం,Hospitality,ఆతిథ్యం / మర్యాద,Health
+3796,ఆతిథ్యం,Hospitality,"ఆతిథ్యం / మర్యాద, మర్యాద, ఆతిథ్యం, అమితారం",Health
 3797,ఆత్మం,Self / Soul,ఆత్మ / ప్రాణం,Newspaper / General Corpus
 3798,ఆధరించిన,Based on,,Finance
 3799,ఆయుర్వేదం,Ayurveda,ఆయుర్వేదం,Health
@@ -4112,7 +4112,7 @@
 4111,సుసజ్జితం,Well-equipped,సకల సదుపాయాలతో కూడిన,Newspaper / General Corpus
 4112,యంత్ర అభ్యాసం,Machine Learning,,Technology
 4113,వ్యాసంగం,Study,చదువు / వ్యాసంగం,Society
-4114,అంతరిక్ష నౌక,Spacecraft,,Newspaper / General Corpus
+4114,అంతరిక్ష నౌక,Spacecraft,"నింగి-ఓడ, మిన్నోడ, నింగి ఓడ / మిన్నోడ",Newspaper / General Corpus
 4115,కక్ష మార్పు,Orbit maneuver,కక్ష్య మార్పు,Geography
 4116,సంచారి ప్రయోగాలయం,Mobile laboratory,సంచార ప్రయోగశాల,Newspaper / General Corpus
 4117,స్నాతకోత్తర పట్టా,Postgraduate degree,స్నాతకోత్తర పట్టా,Abstract
@@ -4151,12 +4151,12 @@
 4150,సామాజిక బాధ్యత,Social responsibility,సామాజిక బాధ్యత,Society
 4151,వస్తునిష్ఠ నివేదిక,Objective reporting,నిష్పక్షపాత నివేదిక,Newspaper / General Corpus
 4152,అబకారి శాఖ,Excise Department,ఆబ్కారీ శాఖ,Civic & Government
-4153,ఆత్మహత్య,Suicide,ఆత్మహత్య,Newspaper / General Corpus
+4153,ఆత్మహత్య,Suicide,"ఆత్మహత్య, తన్ను-తాను-చంపుకోవడం, తాఁజావు",Newspaper / General Corpus
 4154,మత్స్య కొరత,Fish famine,చేపల కొరత,Nature
 4155,ఆర్థిక సంకష్టం,Financial distress,ఆర్థిక ఇబ్బంది,Health
 4156,ఆస్తి పన్ను,Property tax,ఆస్తి పన్ను,Health
 4157,నిధనం,Demise,మరణం / చావు,Finance
-4158,సంతాపం,Condolence,సంతాపం / సానుభూతి,Newspaper / General Corpus
+4158,సంతాపం,Condolence,"సంతాపం / సానుభూతి, సంతాపం, బాధ, మండ్రాటం",Newspaper / General Corpus
 4159,వసతి నిలయలు,Hostels,వసతి గృహాలు,Newspaper / General Corpus
 4160,జలాశయలు,Reservoirs,జలాశయాలు / చెరువులు,Geography
 4161,రాయితీ ధర,Concessional rate,రాయితీ ధర,Finance
@@ -4385,7 +4385,7 @@
 4384,వాసిించు,Reside,నివసించడం / ఉండటం,Newspaper / General Corpus
 4385,సముదాయం,Community,సమూహం / సమాజం,Society
 4386,ప్రతిరోధం,Resistance,ఎదురుతిరగడం / నిరోధం,Newspaper / General Corpus
-4387,అనివార్యం,Inevitable,తప్పనిసరి,Household
+4387,అనివార్యం,Inevitable,"తప్పనిసరి, తప్పింపరిది",Household
 4388,దైనందినం,Daily,రోజువారీ,Newspaper / General Corpus
 4389,ఋతుమానం,Season / Climate,ఋతువు / కాలం,Geography
 4390,అవలంబిించు,Depend,ఆధారపడటం,Newspaper / General Corpus
@@ -4394,7 +4394,7 @@
 4393,దుష్పరిణామం,Bad consequence,చెడు ఫలితం,Abstract
 4394,జాతి,Caste / Species,జాతి / కులం,Nature
 4395,కౌటుంబిక,Familial,కుటుంబ,Newspaper / General Corpus
-4396,కలహం,Quarrel,తగాదా,Society
+4396,కలహం,Quarrel,"తగాదా, గొడవ, కజ్జా",Society
 4397,స్వావలంబనం,Self-reliance,,Newspaper / General Corpus
 4398,కుశలకర్మి,Artisan,చేతివృత్తి కళాకారుడు,People
 4399,యశస్వి,Successful,,Newspaper / General Corpus
@@ -4408,9 +4408,9 @@
 4407,రూపిించు,Formulate,రూపొందించడం,Newspaper / General Corpus
 4408,అర్హం,Eligible,అర్హత గల,Newspaper / General Corpus
 4409,పశ్చాత్తాపం,Repentance,పశ్చాత్తాపం,Newspaper / General Corpus
-4410,దృఢం,Firm,గట్టి,Newspaper / General Corpus
+4410,దృఢం,Firm,"గట్టి, బలమైన, ఉఱిది, బింగం, బిరుసు, బిగి, బిగితం, బిగుతు, బిగువు, సదాటు",Newspaper / General Corpus
 4411,వ్యామోహం,Obsession, పిచ్చి ప్రేమ,Newspaper / General Corpus
-4412,ఏకాంతం,Loneliness,ఒంటరితనం,Newspaper / General Corpus
+4412,ఏకాంతం,Loneliness,"ఒంటరితనం, ఏకాంతం",Newspaper / General Corpus
 4413,సవాలు,Challenge,,Household
 4414,సమర్థం,Capable,సమర్థవంతమైన,Newspaper / General Corpus
 4415,ఎదుర్కొను,Face / Confront,ఎదుర్కోవడం,Newspaper / General Corpus
@@ -4427,7 +4427,7 @@
 4426,జ్ఞానార్జనం,Knowledge acquisition,,Abstract
 4427,వైచారిక,Rational,,Newspaper / General Corpus
 4428,వికసనం,Development,,Abstract
-4429,భద్రం,Secure,భద్రం,Health
+4429,భద్రం,Secure,"భద్రం, జాగ్రత్త, క్షేమం, ఫైలం",Health
 4430,బునాది,Foundation,పునాది,Newspaper / General Corpus
 4431,స్పందిించు,Respond,స్పందించడం,Geography
 4432,కాలఘట్టం,Era,,Abstract
@@ -4450,7 +4450,7 @@
 4449,దైహిక,Physical,,Newspaper / General Corpus
 4450,ఉత్తేజిించు,Encourage,ఉత్తేజపరచడం,Newspaper / General Corpus
 4451,అత్యగత్యం,Essential,అత్యవసరం,Newspaper / General Corpus
-4452,అమలు,Enforcement,అమలు,Newspaper / General Corpus
+4452,అమలు,Enforcement,"అమలు, జరిపించడం, జరిపిడి, నెరవేర్పు, జరిపింపు",Newspaper / General Corpus
 4453,సువ్యవస్థ,Good order,మంచి వ్యవస్థ,Civic & Government
 4454,పోలీసు,Police,పోలీసు,Civic & Government
 4455,దుర్గమం,Inaccessible,చేరుకోలేని / కష్టమైన,Newspaper / General Corpus
@@ -4625,39 +4625,763 @@
 4624,సగం / పావు / ముప్పావు,Half / Quarter / Three-Quarter,సగం / పావు / ముప్పావు,Weights & Measures
 4625,ఒకటిన్నర,One and a Half,ఒకటిన్నర,Weights & Measures
 4626,తూము / కుంచం / మానిక,Grain Measure (Traditional),తూము / కుంచం / మానిక,Weights & Measures
-4627,"వాతావరణం / శీతోష్ణస్థితి",Weather / Climate,"గాలి-వాన తీరు / వాతావరణం",Weather & Climate
-4628,"సూర్యుడు / ఎండ",Sun / Sunshine,"పొద్దు / ఎండ",Weather & Climate
-4629,"చంద్రుడు / వెన్నెల",Moon / Moonlight,"నెల / వెన్నెల",Weather & Climate
-4630,"ఆకాశం / మేఘాలు",Sky / Clouds,"నింగి / మబ్బులు",Weather & Climate
-4631,"వర్షం / వాన",Rain,"వాన",Weather & Climate
-4632,"గాలి / చలిగాలి",Wind / Breeze,"గాలి / తెమ్మెర",Weather & Climate
-4633,"తుఫాను / గాలివాన",Storm / Cyclone,"గాలివాన / పెనుగాలి",Weather & Climate
-4634,"మెరుపు / ఉరుము",Lightning / Thunder,"మెరుపు / ఉరుము",Weather & Climate
-4635,"వేడి / ఎండాకాలం",Heat / Summer,"కాక / ఎండాకాలం",Weather & Climate
-4636,"చలి / శీతాకాలం",Cold / Winter,"చలి / చలికాలం",Weather & Climate
-4637,"భావన / మనోభావం",Emotion / Feeling,"మనసు తలంపు / తలపు",Emotions & Feelings
-4638,"సంతోషం / ఆనందం",Joy / Happiness,"ఇంపు / సంతోషం / ఉబ్బసం",Emotions & Feelings
-4639,"దుఃఖం / శోకం / బాధ",Sorrow / Grief,"బాధ / దిగులు / కన్నీరు",Emotions & Feelings
-4640,"కోపం / ఆగ్రహం",Anger,"కోపం / కసి / మంట",Emotions & Feelings
-4641,"భయం / ఆందోళన",Fear / Terror,"బెదురు / భయం",Emotions & Feelings
-4642,"ప్రేమ / ఆప్యాయత",Love / Affection,"ఇష్టం / ప్రేమ / ఆప్యాయత",Emotions & Feelings
-4643,"ఆశ్చర్యం / అబ్బురం",Surprise / Wonder,"అబ్బురం / వింత",Emotions & Feelings
-4644,"సిగ్గు / లజ్జ",Shame / Embarrassment,"సిగ్గు",Emotions & Feelings
-4645,"అసూయ / ఈర్ష్య",Jealousy / Envy,"కుళ్లు / కడుపుమంట",Emotions & Feelings
-4646,"ప్రశాంతత / నెమ్మది",Peace / Calmness,"నెమ్మది / కుదురు",Emotions & Feelings
-4647,"ఆశ / కోరిక",Hope / Wish,"ఆశ / కోరిక",Emotions & Feelings
-4648,"ఆందోళన / చింత",Worry / Anxiety,"దిగులు / బెంగ",Emotions & Feelings
-4649,"అమ్మకానికి / అద్దెకు",For Sale / For Rent,"అమ్మకానికి / అద్దెకు",Commerce & Retail
-4650,"షాపు / దుకాణం / అంగడి",Shop / Store,"అంగడి / కొట్టు",Commerce & Retail
-4651,"సూపర్ మార్కెట్ / కిరాణా కొట్టు",Supermarket / General Store,"సరుకుల అంగడి / సరుకుల కూటం",Commerce & Retail
-4652,"హోల్‌సేల్ / టోకు వ్యాపారం",Wholesale,"టోకు అమ్మకం / మూట బేరం",Commerce & Retail
-4653,"రిటైల్ / చిల్లర వ్యాపారం",Retail,"చిల్లర అమ్మకం / చిల్లర బేరం",Commerce & Retail
-4654,"గోదాము / గిడ్డంగి",Warehouse / Godown,"గిడ్డంగి / సరుకుల నిల్వ ఇల్లు",Commerce & Retail
-4655,"షోరూమ్ / ప్రదర్శనశాల",Showroom / Display,"చూపుడు అంగడి / చూపు ఇల్లు",Commerce & Retail
-4656,"బ్రాంచ్ / శాఖ",Branch,"పాయ / తోడు అంగడి",Commerce & Retail
-4657,"సరుకులు / వస్తువులు",Goods / Merchandise,"సరుకులు",Commerce & Retail
-4658,"ధర / రేటు / వెల",Price / Rate,"వెల",Commerce & Retail
-4659,"ఫిక్స్‌డ్ రేటు / స్థిర ధర",Fixed Price,"కట్టుబడి వెల / మారని వెల",Commerce & Retail
-4660,"డిస్కౌంట్ / తగ్గింపు / ఆఫర్",Discount / Offer,"తగ్గింపు / వెల తగ్గింపు",Commerce & Retail
-4661,"క్లియరెన్స్ సేల్",Clearance Sale,"మిగులు సరుకుల అమ్మకం",Commerce & Retail
-4662,"ఫ్రీ / ఉచితం",Free,"ఊరికే / వెలలేనిది",Commerce & Retail
+4627,వాతావరణం / శీతోష్ణస్థితి,Weather / Climate,గాలి-వాన తీరు / వాతావరణం,Weather & Climate
+4628,సూర్యుడు / ఎండ,Sun / Sunshine,పొద్దు / ఎండ,Weather & Climate
+4629,చంద్రుడు / వెన్నెల,Moon / Moonlight,నెల / వెన్నెల,Weather & Climate
+4630,ఆకాశం / మేఘాలు,Sky / Clouds,నింగి / మబ్బులు,Weather & Climate
+4631,వర్షం / వాన,Rain,వాన,Weather & Climate
+4632,గాలి / చలిగాలి,Wind / Breeze,గాలి / తెమ్మెర,Weather & Climate
+4633,తుఫాను / గాలివాన,Storm / Cyclone,గాలివాన / పెనుగాలి,Weather & Climate
+4634,మెరుపు / ఉరుము,Lightning / Thunder,మెరుపు / ఉరుము,Weather & Climate
+4635,వేడి / ఎండాకాలం,Heat / Summer,కాక / ఎండాకాలం,Weather & Climate
+4636,చలి / శీతాకాలం,Cold / Winter,చలి / చలికాలం,Weather & Climate
+4637,భావన / మనోభావం,Emotion / Feeling,మనసు తలంపు / తలపు,Emotions & Feelings
+4638,సంతోషం / ఆనందం,Joy / Happiness,ఇంపు / సంతోషం / ఉబ్బసం,Emotions & Feelings
+4639,దుఃఖం / శోకం / బాధ,Sorrow / Grief,బాధ / దిగులు / కన్నీరు,Emotions & Feelings
+4640,కోపం / ఆగ్రహం,Anger,కోపం / కసి / మంట,Emotions & Feelings
+4641,భయం / ఆందోళన,Fear / Terror,బెదురు / భయం,Emotions & Feelings
+4642,ప్రేమ / ఆప్యాయత,Love / Affection,ఇష్టం / ప్రేమ / ఆప్యాయత,Emotions & Feelings
+4643,ఆశ్చర్యం / అబ్బురం,Surprise / Wonder,అబ్బురం / వింత,Emotions & Feelings
+4644,సిగ్గు / లజ్జ,Shame / Embarrassment,సిగ్గు,Emotions & Feelings
+4645,అసూయ / ఈర్ష్య,Jealousy / Envy,కుళ్లు / కడుపుమంట,Emotions & Feelings
+4646,ప్రశాంతత / నెమ్మది,Peace / Calmness,నెమ్మది / కుదురు,Emotions & Feelings
+4647,ఆశ / కోరిక,Hope / Wish,ఆశ / కోరిక,Emotions & Feelings
+4648,ఆందోళన / చింత,Worry / Anxiety,దిగులు / బెంగ,Emotions & Feelings
+4649,అమ్మకానికి / అద్దెకు,For Sale / For Rent,అమ్మకానికి / అద్దెకు,Commerce & Retail
+4650,షాపు / దుకాణం / అంగడి,Shop / Store,అంగడి / కొట్టు,Commerce & Retail
+4651,సూపర్ మార్కెట్ / కిరాణా కొట్టు,Supermarket / General Store,సరుకుల అంగడి / సరుకుల కూటం,Commerce & Retail
+4652,హోల్‌సేల్ / టోకు వ్యాపారం,Wholesale,టోకు అమ్మకం / మూట బేరం,Commerce & Retail
+4653,రిటైల్ / చిల్లర వ్యాపారం,Retail,చిల్లర అమ్మకం / చిల్లర బేరం,Commerce & Retail
+4654,గోదాము / గిడ్డంగి,Warehouse / Godown,గిడ్డంగి / సరుకుల నిల్వ ఇల్లు,Commerce & Retail
+4655,షోరూమ్ / ప్రదర్శనశాల,Showroom / Display,చూపుడు అంగడి / చూపు ఇల్లు,Commerce & Retail
+4656,బ్రాంచ్ / శాఖ,Branch,పాయ / తోడు అంగడి,Commerce & Retail
+4657,సరుకులు / వస్తువులు,Goods / Merchandise,సరుకులు,Commerce & Retail
+4658,ధర / రేటు / వెల,Price / Rate,వెల,Commerce & Retail
+4659,ఫిక్స్‌డ్ రేటు / స్థిర ధర,Fixed Price,కట్టుబడి వెల / మారని వెల,Commerce & Retail
+4660,డిస్కౌంట్ / తగ్గింపు / ఆఫర్,Discount / Offer,తగ్గింపు / వెల తగ్గింపు,Commerce & Retail
+4661,క్లియరెన్స్ సేల్,Clearance Sale,మిగులు సరుకుల అమ్మకం,Commerce & Retail
+4662,ఫ్రీ / ఉచితం,Free,ఊరికే / వెలలేనిది,Commerce & Retail
+4663,అంకితం,,"ఒప్పగింత, అంకితం, లలీవి, లలీవిదం",Uncategorized
+4664,అంకితం చేయు,,"ఒప్పగించు, అంకితం చేయు, లలీవించు",Uncategorized
+4665,అంకితభావం,,"ఒప్పగింత-మనసు, అంకిత-మనసు, లలీవిమెదలం, పూనిక",Uncategorized
+4666,అంకుశం,,"మచ్చిక-కోల, అంకుశం, బరిగోల",Uncategorized
+4667,అంగీకరించు,,"ఒప్పుకో, అంగీకరించు, ఒప్పు, ఒప్పుకొను, ఒడంబడు",Uncategorized
+4668,అంగీకారం,,"ఒప్పుదల, అంగీకారం, ఒప్పుకోలు, ఒడంబాటు",Uncategorized
+4669,అంతం,,"ముగింపు, చివర, చివరు, తుది, కడ",Uncategorized
+4670,అంతరం,,"దూరం, తేడా, ఎడం, ఎడబాటు",Uncategorized
+4671,అంతరాయం,,"ఆటంకం, అడ్డు, ఎడఁగల్లు, అడ్డంకి",Uncategorized
+4672,అంతరాయ కారణం,,"అడ్డుకు-మూలం, ఎడఁగంటి కతం",Uncategorized
+4673,అంతరించు,,"కనుమరుగవు, అంతరించు, కడతేఱిపోవు, అడుగంటు, కడతేరు",Uncategorized
+4674,అంతరితం,,"కనుమరుగైనది, కడతేఱిదం",Uncategorized
+4675,అంతరిక్షం,,"ఆకాశం, నింగి, మిన్ను",Uncategorized
+4676,అంతరిక్ష యానం,,"నింగి-ప్రయాణం, మిన్నేఁక",Uncategorized
+4677,అంతరిక్ష పరిశోధకుఁడు,,"నింగి-తనిఖీదారు, మిన్నెమకరి",Uncategorized
+4678,అంతరిక్ష పరిశోధన,,"నింగి-తనిఖీ, మిన్నెమకు",Uncategorized
+4679,అంతరిక్ష పరిశోధన సంస్థ,,"నింగి-తనిఖీ-కూటమి, మిన్నెమకోరు",Uncategorized
+4680,అంతరిక్ష యాత్ర,,"నింగి-యాత్ర, మిన్నేఁక",Uncategorized
+4681,అంతరిక్ష యాత్రికుఁడు,,"నింగి-యాత్రికుడు, మిన్నేఁకరి, మిన్నేఁగరి",Uncategorized
+4682,అంతర్గతం,,"లోపలి, అంతర్గతం, లోపాయి, లోతట్టు",Uncategorized
+4683,అంతర్గత అర్థం,,"లోపలి-అర్థం, లోపాయి ఆకళం, లోపాయి తెల్లం",Uncategorized
+4684,అంతర్గత భావం,,"లోపలి-తలంపు, లోపాయి మెదలం",Uncategorized
+4685,అంతర్గత సంభాషణ,,"లోపలి-మాటలు, లోపాయి మాటకం",Uncategorized
+4686,అంతర్గత సమావేశం,,"లోపలి-సభ, లోపాయి ప్రోఁకం",Uncategorized
+4687,అంతర్జాతీయం,,"దేశాల-నడుమ, అంతర్జాతీయం, ఎలసీమ, ఎలసీమటి, నాడుల నడిమి, నాడు",Uncategorized
+4688,అంతర్జాతీయ ఆర్థిక వ్యవస్థ,,"దేశాల-డబ్బు-కట్టుబడి, ఎలసీమ రోకట్టు",Uncategorized
+4689,అంతర్జాతీయ రక్షణ ఒప్పందం,,"దేశాల-కాపుదల-మాట, ఎలసీమ కాఁపుదల ఒప్పందం",Uncategorized
+4690,అంతర్జాతీయ జలాలు,,"దేశాల-నీళ్లు, ఎలసీమ నీరు",Uncategorized
+4691,అంతర్జాతీయ వాణిజ్యం,,"దేశాల-వ్యాపారం, ఎలసీమ కోలీవి",Uncategorized
+4692,అంతర్జాతీయ సంబంధాలు,,"దేశాల-సంబంధాలు, ఎలసీమ తౌలాలు",Uncategorized
+4693,అంతర్జాతీయ సంస్థ,,"దేశాల-కూటమి, ఎలసీమ మైతి",Uncategorized
+4694,అంతర్జాతీయ సరిహద్దు,,"దేశాల-సరిహద్దు, ఎలసీమ ఎల్ల",Uncategorized
+4695,అంతర్జాలం,,"నెట్టిల్లు, ఇంటర్నెట్, తమూవల",Uncategorized
+4696,అంతర్జాల సౌకర్యం,,"నెట్టింటి-వీలు, తమూవల మైమాయి",Uncategorized
+4697,అంతర్యుద్ధం,,"దేశవాళీ-పోరు, లోపోరు, ఇంటిపోరు",Uncategorized
+4698,అంతర్యుద్ధ కారణాలు / ప్రోద్బలాలు,,"దేశవాళీ-పోరు-మూలాలు, లోపోరి కతాలు, లోపోరి మున్నూకులు",Uncategorized
+4699,అంతర్యుద్ధ కాలం / అంతర్యుద్ధ సమయం,,"దేశవాళీ-పోరు-కాలం, లోపోరి ఎడరు, లోపోరి కారు, లోపోరి అదను",Uncategorized
+4700,అంతర్యుద్ధ పరిస్థితులు,,"దేశవాళీ-పోరు-స్థితిగతులు, లోపోరి అయినిల్కలు",Uncategorized
+4701,అంతస్తు,,"అంతస్తు, మెట్టు, మట్టిలి, మట్లి",Uncategorized
+4702,అంతిమ,,"తుది, చివరి",Uncategorized
+4703,అంతిమ తీర్పు,,"తుది-తీర్పు, చివరి తీర్పు",Uncategorized
+4704,అంతిమ దశ,,"తుది-దశ, చివరి తాపిక",Uncategorized
+4705,అంతిమ నిర్ణయం,,"తుది-నిర్ణయం, చివరి నేటు, తుది తీర్మానం, తుది తీర్పు",Uncategorized
+4706,అంతిమ పరిష్కారం,,"తుది-పరిష్కారం, చివరి విడఁద్రెంపు",Uncategorized
+4707,అంతిమ వచనం / అంతిమ వాక్యం,,"తుది-మాటలు, చివరి మాటలు, తుది నొడువు",Uncategorized
+4708,అంతిమ సందేశం,,"తుది-కబురు, కడవేగు, చివరి వేగు, తుదివేఁగు",Uncategorized
+4709,అంతిమ యాత్ర,,"తుది-యాత్ర, మలేఁక",Uncategorized
+4710,అంతిమ సంస్కారం,,"తుది-కార్యం, చివరి తతం, కడతతం",Uncategorized
+4711,అంతు,,"అంతు, చివర, కటారు",Uncategorized
+4712,అంత్యక్రియలు,,"తుది-కార్యాలు, చివరి తతం, చివరి తతాలు",Uncategorized
+4713,అకస్మాత్తు,,"హఠాత్తుగా, అకస్మాత్తుగా, అదాటు, ఉన్నట్టుండి, తటాలున, అదాటున",Uncategorized
+4714,అకాడమి,,"చదువు-కూటమి, అకాడమీ, గఱువాది, గఱవాది",Uncategorized
+4715,అకాలం,,"తప్పు-కాలం, అకాలం, కారు గాని కారు",Uncategorized
+4716,అకాల మరణం,,"అకాల-చావు, అకారు చావు, సమ, సమా, సమైక, సమయిక",Uncategorized
+4717,అకృత్యం,,"పాడుపని, చెడ్డపని, సీపని, దుండగం",Uncategorized
+4718,అకౌంట్,,"లెక్క, ఖాతా, పద్దు",Uncategorized
+4719,అకౌంట్ హోల్డర్,,"లెక్కదారు, ఖాతాదారు, పద్దరి",Uncategorized
+4720,అక్రమ,,"తప్పుడు, అడ్డగోలు",Uncategorized
+4721,అక్రమ ఆక్రమణ,,అడ్డగోలు అరుముడు,Uncategorized
+4722,అక్రమ నిర్మాణం,,"అడ్డగోలు-కట్టడం, అడ్డగోలు కట్టుబడి",Uncategorized
+4723,అక్రమ పద్ధతి / అక్రమమార్గం,,"తప్పుడు-దారి, అడ్డగోలు దారి",Uncategorized
+4724,అక్రమ వ్యాపారం,,"తప్పుడు-వ్యాపారం, అడ్డగోలు అంకోలు",Uncategorized
+4725,అక్రమ లాభాలు,,"తప్పుడు-లాభాలు, పెడదక్కులు, పెడదక్కోళ్ళు",Uncategorized
+4726,అక్రమ సంపాదన / అక్రమార్జన,,"తప్పుడు-సంపాదన, అడ్డగోలు గడన, అడ్డదారి గడన",Uncategorized
+4727,అక్రమ సంబంధం,,"తప్పుడు-సంబంధం, అంకు",Uncategorized
+4728,అక్రమాలు,,"తప్పుడు-పనులు, అడ్డగోలు పనులు, పెడకైవడి పనులు, పెడకైవళ్ళు",Uncategorized
+4729,అక్షరాస్యత,,"చదువు-తెలివి, వ్రాయరికం",Uncategorized
+4730,అక్షరాస్యుడు,,"చదువుకున్నవాడు, వ్రాయరి, చదువరి",Uncategorized
+4731,అఖండం,,"నిండు, అచాటం, నెట్టనం, త్రెంపెడి",Uncategorized
+4732,అఖండ దేశం,,"నిండు-దేశం, అచాటపు సీమ",Uncategorized
+4733,అఖాతం,,"సముద్రపు-చీలిక, దూసీటు, కడలి వంపు",Uncategorized
+4734,అఖాత దేశాలు,,దూసీటి సీమలు,Uncategorized
+4735,అగౌరవించు,,"తక్కువచేయు, ఎల్లిదం చేయు",Uncategorized
+4736,అగ్రగణ్యం / అగ్రగామి / అగ్రేసరుడు / అగ్రణి,,"ముందున్నవాడు, గొప్పవాడు, చిటారి",Uncategorized
+4737,అజమాయిషీ,,"పెత్తనం, మీఁదుగాంచిక, మీఁగాంచిక",Uncategorized
+4738,అజాగ్రత్త,,"అజాగ్రత్త, పరాకు, ఏమరుపాటు",Uncategorized
+4739,అజెండా,,"పని-పట్టిక, అజెండా, కానల్పి",Uncategorized
+4740,అజ్ఞాతం,,"తెలియని-చోటు, అజ్ఞాతం, బైజటి",Uncategorized
+4741,అజ్ఞాతవాసం,,"తెలియని-చోట-ఉండటం, చోటుబైజ",Uncategorized
+4742,అటవీ న్యాయం,,"అడవి-న్యాయం, కట్ట పెత్తనం",Uncategorized
+4743,అటవీ విభాగం,,కానలేట,Uncategorized
+4744,అటవీ అధికారి,,కాన మణియారి,Uncategorized
+4745,అతిక్రమం / అతిక్రమణ,,"మీరడం, దాటడం, ఎలదాటు",Uncategorized
+4746,అతిక్రమించు,,"మీరు, దాటు, ఎలదాటు, జవదౌటు, మితిమీరు",Uncategorized
+4747,అతిథి గృహం,,"అతిథి-ఇల్లు, విరుందిలి",Uncategorized
+4748,అతిథి ప్రసంగం,,"అతిథి-మాటలు, విరుందు వాకోలు",Uncategorized
+4749,అతిథి సభ్యుడు,,"అతిథి-సభ్యుడు, విరుంబాతి",Uncategorized
+4750,అత్యాచారం,,"బలవంతం, కాటుడి, చెఱపం",Uncategorized
+4751,అత్యాచార కేసు,,"అత్యాచార-కేసు, చెఱపక తంప్రె",Uncategorized
+4752,అత్యాచార ఘటన,,చెఱపపు జరుక,Uncategorized
+4753,అదృశ్యం,,"కనుమరుగగు, మాయమగు, కనుమటుంగు",Uncategorized
+4754,అదృశ్యశక్తి,,"కనిపించని-శక్తి, అకపాన్ము బ్రోము",Uncategorized
+4755,అదృష్టం,,"కలిసిరావడం, ప్రాహి, కలిసిరాక, నోము",Uncategorized
+4756,అధఃపతనం,,"కిందికి-పడటం, పతనం, కైవాలిక",Uncategorized
+4757,అధికం,,"మిగులు, ఎక్కువ",Uncategorized
+4758,అధిక ధర,,"ఎక్కువ-ధర, పెచ్చువెల",Uncategorized
+4759,అధిక సంఖ్య / అధిక సంఖ్యాక వర్గం,,"ఎక్కువ-మంది, అడివేరసు",Uncategorized
+4760,అధికార పరిధి,,"అధికార-మేర, మణీమేర",Uncategorized
+4761,అధికార యంత్రాంగం,,"అధికార-వ్యవస్థ, మణీయ మరాది",Uncategorized
+4762,అధికారికం / అధికృతుడు,,"పెద్ద, మణీవిదం, మణీవిదుఁడు",Uncategorized
+4763,అధికృత ఏజంటు / అధికృత డీలరు,,మణీవిద పనుప,Uncategorized
+4764,అధినేత,,"పెద్ద, పైపరికాను",Uncategorized
+4765,అధీనం,,"చేతిలో, లోను",Uncategorized
+4766,ఆధునాతనం,,"కొత్తతరం, నేటి, ఇందీవలి",Uncategorized
+4767,ఆధునాతన సౌకర్యాలు,,"కొత్తతరం-వీలుపాట్లు, ఇందీవలి మైమాయిలు",Uncategorized
+4768,అధ్యక్ష పదవి,,ఎకిమీను ఇమి,Uncategorized
+4769,అధ్యక్ష భవనం,,"అధ్యక్ష-భవనం, ఎకిమీను సపారం",Uncategorized
+4770,అధ్యయన కేంద్రం,,"చదువు-కేంద్రం, చదువరాణం",Uncategorized
+4771,అనంతరం,,"తర్వాత, ఆ-తర్వాత, తరువాత, పిమ్మట",Uncategorized
+4772,అనధికారికం,,"అధికారికం-కానిది, అకమణ్యాప",Uncategorized
+4773,అనామకం,,"పేరులేనిది, పేరుమాలు",Uncategorized
+4774,అనామక ఉత్తరం,,"పేరులేని-ఉత్తరం, పేరుమాలు కమ్ము",Uncategorized
+4775,అనామక సంస్థ,,"పేరులేని-కూటమి, పేరుమాలు మైతి",Uncategorized
+4776,అనామకుడు,,"పేరులేనివాడు, పేరుమాలువు",Uncategorized
+4777,అనారోగ్యం,,"జబ్బు, నలత, నలఁత",Uncategorized
+4778,అనారోగ్య కారణం,,"జబ్బు-మూలం, నలఁత కతం",Uncategorized
+4779,అనియతం,,"నియమం-లేనిది, అలవోక",Uncategorized
+4780,అనివార్య అవసరం,,"తప్పనిసరి-అవసరం, తప్పుని అక్కఱ",Uncategorized
+4781,అనివార్య పరిస్థితి,,"తప్పనిసరి-పరిస్థితి, తప్పుకోరాని అయినిల్క",Uncategorized
+4782,అనుకూల పరిస్థితి,,అనువైన అయినిల్క,Uncategorized
+4783,అనుమతిపత్రం,,"అనుమతి-కాగితం, వల్లెం, సరాటిక",Uncategorized
+4784,అనుమతించు,,"అనుమతించు, ఒప్పుకో, వల్లెమిచ్చు",Uncategorized
+4785,అనుసరించు,,"వెంటనడుచు, పాటించు, వెనుగొను",Uncategorized
+4786,అపకారం,,"చెడు, కీడు",Uncategorized
+4787,అపచారం,,"తప్పు, దోషం, సావరం",Uncategorized
+4788,అపజయం,,"ఓటమి, ఓటుమి",Uncategorized
+4789,అపనింద,,"నింద, అపనింద, అపదూటు",Uncategorized
+4790,అపప్రచారం,,"చెడు-ప్రచారం, చెడు వాపఱపం",Uncategorized
+4791,అపవాదం,,"నింద, వసిలిక",Uncategorized
+4792,అపహరణ,,"ఎత్తుకుపోవడం, దొంగిలించడం, గొంపోక",Uncategorized
+4793,అపహరించు,,"ఎత్తుకుపో, దొంగిలించు, గొంపోవు",Uncategorized
+4794,అపాత్రుడు,,"అర్హతలేనివాడు, తైమిఁడి, తైమిఁడివాను",Uncategorized
+4795,అప్ డేట్స్,,"కొత్త-వార్తలు, అప్డేట్స్, క్రోవిదాలు",Uncategorized
+4796,అప్రతిష్ఠ,,"చెడ్డపేరు, పరువుపోవడం, అకపేరిమి",Uncategorized
+4797,అప్రమత్తం,,"జాగ్రత్త, మెలకువ, ఏమరణి",Uncategorized
+4798,అభయారణ్యం,,"జంతువుల-కాపుదల-అడవి, ప్రాయుగోన",Uncategorized
+4799,అభినందన,,"మెచ్చుకోలు, అభినందన, కైమెచ్చు",Uncategorized
+4800,అభినయించు,,"నటించు, అభినయించు, త్రసించు",Uncategorized
+4801,అభిప్రాయభేదం,,"మాట-తేడా, అభిప్రాయభేదం, పాఱుపాచ్చెం",Uncategorized
+4802,అభియోగి,,"నేరం-మోపేవాడు, నేఱమోదరి",Uncategorized
+4803,అభియోగం,,"నేరం-మోపడం, నేఱమోదకం",Uncategorized
+4804,అభివాదం,,"నమస్కారం, దండం, ఎరంగు",Uncategorized
+4805,అభివృద్ధి అజెండా,,"అభివృద్ధి-పట్టిక, ప్రెంపు కానల్పి",Uncategorized
+4806,అభిశంసన,,"నింద, అభిశంసన, ప్రైమోదం",Uncategorized
+4807,అభ్యర్థన,,"కోరిక, మనవి, వాసరం",Uncategorized
+4808,అభ్యసనం,,"నేర్చుకోవడం, చదువు, సంపల్వన",Uncategorized
+4809,అభ్యుదయం,,"ఎదుగుదల, మేలు, పైరాక",Uncategorized
+4810,అమాత్యుడు,,"మంత్రి, ప్రైగడ",Uncategorized
+4811,అమానవీకరణ,,"మనుషులుగా-చూడకపోవడం, అకరెంచన",Uncategorized
+4812,అమితం,,"చాలా-ఎక్కువ, అమితం, అకమప్పితం",Uncategorized
+4813,అముద్రితం,,"అచ్చుకానిది, అచ్చుకాని",Uncategorized
+4814,అమూల్యం,,"వెలకట్టలేనిది, అమూల్యం, విలువతలి",Uncategorized
+4815,అయోమయం,,"గందరగోళం, అయోమయం, తికమక",Uncategorized
+4816,అరాచకం,,"అల్లకల్లోలం, దౌర్జన్యం, అడితెన్న",Uncategorized
+4817,అర్జీ,,"మనవి-పత్రం, అర్జీ, మనవాంకు",Uncategorized
+4818,అర్థం చేసుకొను,,"గ్రహించు, అర్థం-చేసుకొను, ఆకళించుకొను",Uncategorized
+4819,అలంకరణ,,"అలంకరణ, సింగారం, కైసీత, తీర్చిదిద్దడం",Uncategorized
+4820,అలంకార శాస్త్రం,,"అలంకార-శాస్త్రం, పాటన కట్టుకం",Uncategorized
+4821,అలభ్యం,,"దొరకనిది, దొరుకరిది",Uncategorized
+4822,అలసించు,,"ఆలస్యం-చేయు, బ్రద్ధిగించు",Uncategorized
+4823,అలోకించు,,"చూచు, పారజూచు",Uncategorized
+4824,అల్పపీడనం,,"తక్కువ-ఒత్తిడి, అల్పపీడనం, అసీంద్రం",Uncategorized
+4825,అల్పసంఖ్యాక వర్గం,,"తక్కువ-మంది-వర్గం, అసీవెరసు",Uncategorized
+4826,అల్పాదాయం,,"తక్కువ-ఆదాయం, అసీరాబడి",Uncategorized
+4827,అవగాహన,,"తెలివి, అవగాహన, ఆకళింపు",Uncategorized
+4828,అవతరణ,,"దిగిరావడం, మేయూనకం",Uncategorized
+4829,అవధానం,,"ధ్యాస, ఏకాగ్రత, అలకం",Uncategorized
+4830,అవయవం,,"శరీర-భాగం, అవయవం, మైవీటు",Uncategorized
+4831,అవరోధం,,"అడ్డు, ఆటంకం, అడ్డొంకి",Uncategorized
+4832,అవలంబించు,,"పాటించు, చేపట్టు, కైపట్టు",Uncategorized
+4833,అవలోకన,,"పరిశీలన, చూపు, పారజూడ్కి",Uncategorized
+4834,అవశ్యం,,తప్పకుండా,Uncategorized
+4835,అవసరం,,"అవసరం, అక్కర, అక్కఱ",Uncategorized
+4836,అవసానం,,"చివర, ముగింపు, కడఁదాకు",Uncategorized
+4837,అవస్థ,,"స్థితి, బాధ, ఈంద్రం, తాపిక, నిల్క",Uncategorized
+4838,అవహేళన,,ఎగతాళి,Uncategorized
+4839,అవిచ్ఛిన్నం,,"తెగనిది, నిరంతరం, త్రెంపెడి",Uncategorized
+4840,అవిద్య,,"చదువులేమి, అజ్ఞానం, మఱుకువ",Uncategorized
+4841,అవినయం,,"మర్యాదలేమి, పొగరు, మేవడిమాలు",Uncategorized
+4842,అవినీతి,,"అవినీతి, లంచగొండితనం, సీగడన",Uncategorized
+4843,అవిశ్వాసం,,"నమ్మకపోవడం, అవిశ్వాసం, అకనమ్మకం",Uncategorized
+4844,అవ్యక్తం,,"స్పష్టం-లేనిది, జిలిబిలి",Uncategorized
+4845,అవ్యవస్థ,,"గందరగోళం, అస్తవ్యస్తం, అడ్డదిడ్డి",Uncategorized
+4846,అశక్తత,,"బలహీనత, చేతకానితనం, బడుగుతనం",Uncategorized
+4847,అశక్యం,,"సాధ్యం-కానిది, అలవిమాలు",Uncategorized
+4848,అశనిపాతం,,పిడుగుపాటు,Uncategorized
+4849,అశాశ్వతం,,"నిలకడలేనిది, అశాశ్వతం, అకలకారు",Uncategorized
+4850,అశుభం,,"చెడు, కీడు",Uncategorized
+4851,అశౌచం,,"మైల, అశుభ్రం, లోగ్గిడితనం",Uncategorized
+4852,అసంతృప్తి,,"అసంతృప్తి, తీరని-కోరిక, తనివిమాలిక",Uncategorized
+4853,అసంగతం,,"పొంతనలేనిది, కైకట్టుమాలు",Uncategorized
+4854,అసంపూర్ణం,,"సగం-సగం, అసంపూర్ణం, అఱకొఱ",Uncategorized
+4855,అసందర్భం,,"సందర్భం-లేనిది, తెహతేర",Uncategorized
+4856,అసమగ్రం,,"సంపూర్ణం-కానిది, కడమురి",Uncategorized
+4857,అసమంజసం,,"తగనిది, అన్యాయం, అకపాటి",Uncategorized
+4858,అసమ్మతి,,"ఒప్పుకోకపోవడం, అసమ్మతి, అకమైవడి",Uncategorized
+4859,అసహాయం,,"సాయం-లేనిది, ఒంటరి, ఒంట్రి",Uncategorized
+4860,అస్త్రం,,"ఆయుధం, అస్త్రం, విసటు",Uncategorized
+4861,అస్థిరం,,"నిలకడలేనిది, అస్థిరం, అదువ",Uncategorized
+4862,అస్పృశ్యం,,"అంటరానిది, అంటరామిటి",Uncategorized
+4863,అహేతుకం,,"కారణం-లేనిది, సఱిగమాలు",Uncategorized
+4864,అంశ,,"భాగం, కట్టుబడి",Uncategorized
+4865,ఆందోళన,,"కంగారు, ఆందోళన, కలవరం, అలజడి",Uncategorized
+4866,ఆంధ్రదేశం,,"తెలుగు-నేల, తెలుగుసీమ",Uncategorized
+4867,ఆకంతం,,పీకల దాకా,Uncategorized
+4868,ఆకరం,,"గని, నిధి, వెలొంకి",Uncategorized
+4869,ఆకస్మికం,,"హఠాత్తుగా, ఆకస్మికం, తటాల్",Uncategorized
+4870,ఆకాంక్ష,,"బలమైన-కోరిక, ఆశ, అవగోర్మి",Uncategorized
+4871,ఆకులం,,"కలవరపాటు, తల్లడం",Uncategorized
+4872,ఆక్రమణ,,అరుముకోలు,Uncategorized
+4873,ఆక్రమించు,,అరుము,Uncategorized
+4874,ఆచార్యుడు,,"గురువు, పండితుడు, నేర్మీకాను",Uncategorized
+4875,ఆచూకీ,,జాడ,Uncategorized
+4876,ఆటవికం,,"అడవి-తీరు, మొరటు, రేచు, కారు",Uncategorized
+4877,ఆడంబరం,,"ఆర్భాటం, ఆడంబరం, అడివందం",Uncategorized
+4878,ఆత్మ,,"ఆత్మ, జీవం, తానం",Uncategorized
+4879,ఆత్మకథ,,"స్వీయచరిత్ర, సొంత-కథ, నెనాంకం",Uncategorized
+4880,ఆత్మగౌరవం,,"ఆత్మగౌరవం, పరువు, తన్నెరిమి",Uncategorized
+4881,ఆత్మాభిమానం,,"ఆత్మాభిమానం, సొంత-గౌరవం, తనుమెచ్చు",Uncategorized
+4882,ఆత్మీయత,,"ఆత్మీయత, దగ్గరితనం, తారీనికం",Uncategorized
+4883,ఆత్యంతికం,,"చివరి, పరమ, కోపారు",Uncategorized
+4884,ఆత్యయికం,,"అత్యవసర, హుటాహుటి",Uncategorized
+4885,ఆదరణ,,"ఆదరణ, ప్రేమ, నెమ్మి",Uncategorized
+4886,ఆద్యం,,"మొదటి, మునుముందటి",Uncategorized
+4887,ఆద్యంతం,,"మొదటి-నుంచి-చివరి-వరకు, మొత్తం",Uncategorized
+4888,ఉచ్చారణ,,"పలుకు, ఉచ్చారణ, పలుకుబడి",Uncategorized
+4889,ఉచ్చరించు,,పలుకు,Uncategorized
+4890,ఉచ్చం,,"ఎత్తైన, గొప్ప, హెత్తరం",Uncategorized
+4891,ఉనికి,,ఉనికి,Uncategorized
+4892,ఉపాయం,,"ఉపాయం, మార్గం, కైవడి",Uncategorized
+4893,ఉప్పెన,,"ఉప్పెన, వరద, పొంగు",Uncategorized
+4894,ఉరుము,,"ఉరుము, గుడుగు",Uncategorized
+4895,ఎగతాళి,,ఎగతాళి,Uncategorized
+4896,ఎడతెగని,,"ఆగని, ఎడతెగని, త్రెంపెడి",Uncategorized
+4897,ఎత్తు,,"ఎత్తు, హెత్తరం",Uncategorized
+4898,ఎదురు,,"ఎదురు, ఎదుటి",Uncategorized
+4899,ఎరుక,,తెలివి,Uncategorized
+4900,ఏకీభవించు,,ఒప్పుకొను,Uncategorized
+4901,ఏకరూపత,,"ఒకే-తీరు, ఒకైవడి",Uncategorized
+4902,ఏది,,ఏది,Uncategorized
+4903,ఏర్పాటు,,"ఏర్పాటు, సిద్ధం, కట్టుబడి",Uncategorized
+4904,ఐకమత్యం,,"కలిసికట్టు, ఐకమత్యం, కలయిక",Uncategorized
+4905,ఒప్పుదల,,ఒప్పుకోలు,Uncategorized
+4906,ఓటు,,ఓటు,Uncategorized
+4907,ఓపిక,,"ఓపిక, సహనం, తాళమి",Uncategorized
+4908,ఉచ్చకోటి,,"అత్యున్నత-స్థాయి, హెత్తరాది",Uncategorized
+4909,ఉచ్చగ్రహం,,"బలమైన-గ్రహం, విన్నరం",Uncategorized
+4910,ఉచ్చరాశి,,"ఉచ్చ-రాశి, వామి, లోద",Uncategorized
+4911,ఉచ్చస్థితి,,"ఉన్నత-స్థితి, నిల్క",Uncategorized
+4912,ఉచ్చాటన,,"తరిమివేయడం, గెంటన",Uncategorized
+4913,ఉచ్చైస్వరం,,బిగ్గర గొంతుక,Uncategorized
+4914,ఉచ్ఛిష్టం,,ఎంగిలి,Uncategorized
+4915,ఉచ్ఛ్వాసం,,"పైకి-పీల్చే-ఊపిరి, ఎగనూర్పు",Uncategorized
+4916,ఉజ్జ్వలం,,జిగేలు,Uncategorized
+4917,ఉటంకించు,,"పేర్కొను, ఎత్తిటించు",Uncategorized
+4918,ఉదయం,,"ఉదయం, పొద్దున, ప్రొద్దు",Uncategorized
+4919,ఉపేక్ష,,"నిర్లక్ష్యం, ఉపేక్ష, క్రేణింపు",Uncategorized
+4920,ఉల్లాసం,,ఆనందం,Uncategorized
+4921,ఋషి,,"ఋషి, ముని, దులి",Uncategorized
+4922,ఏకత్వం,,"ఒకటిగా-ఉండటం, ఎనయిక",Uncategorized
+4923,ఓంకారం,,"ఓంకారం, ఓమాటం",Uncategorized
+4924,ఓజస్సు,,"తేజస్సు, బలం, మాస, మాసీమి, మాస్ని",Uncategorized
+4925,ఔషధి,,"మూలిక, మ్రాకు",Uncategorized
+4926,ఔచిత్యం,,"తగిన-పద్ధతి, ఔచిత్యం, ఒడికం, తగుదనం, తొదనం, ఇమ్ము, ఉరవు, సాటువ",Uncategorized
+4927,ఔన్నత్యం,,"గొప్పతనం, ఉన్నతి, హెత్తరికం",Uncategorized
+4928,కంకణం,,"కంకణం, గాజు, మురాము, చేకట్టు",Uncategorized
+4929,కంఠస్వరం,,"గొంతుక, ఎలుగు, ఎల్గు",Uncategorized
+4930,కంపెనీ,,"సంస్థ, కంపెనీ, పదువు, పదువం",Uncategorized
+4931,కక్ష,,పగ,Uncategorized
+4932,కచ్చేరి,,"కచ్చేరి, కార్యాలయం, కెలసమిలి, కెల్సమిలి, ఇసాటం",Uncategorized
+4933,కజ్జా,,"గొడవ, అప్పేరం, కందశం, కాట్లాట, కొట్లాట, తంటా, తగవు, రచ్చ",Uncategorized
+4934,కటాక్షం,,"దయచూపు, కడెగన్ను, క్రేగన్ను",Uncategorized
+4935,కఠినం,,"కఠినం, కష్టం, తుటారం, గడ్డు, గొట్టు, నిగ్గడి",Uncategorized
+4936,కణం,,"కణం, రేణువు, నలుసు",Uncategorized
+4937,కనీసం,,"కనీసం, తక్కువలో-తక్కువ, సన్నైకం, లోలోచ్చు",Uncategorized
+4938,కన్య,,"కన్య, ఆడపిల్ల, కన్యైణి",Uncategorized
+4939,కబళం,,"ముద్ద, అడ, అడపర, కడి, కరుడు, తెరల, తెర్ల",Uncategorized
+4940,కబురు,,"కబురు, వార్త, తెలిమానం, వేగు",Uncategorized
+4941,కరణం,,"కరణం, లెక్కల-అధికారి, సంప్రతి",Uncategorized
+4942,కర్త,,"చేసేవాడు, కర్త, చేతవాను",Uncategorized
+4943,కర్పూరం,,"కర్పూరం, వలిస్క, వెలిస్క, ఊరగం",Uncategorized
+4944,కర్ఫ్యూ,,"కర్ఫ్యూ, ఇలవంచి, పరిమూత",Uncategorized
+4945,కర్మ,,"పని, కర్మ, చైవు",Uncategorized
+4946,కలం,,"కలం, పెన్ను, రెల్క, రెలొక, పెన్",Uncategorized
+4947,కల్పితం,,"కల్పించినది, పుండలిదం",Uncategorized
+4948,కల్పోక్తం,,"కల్పించి-చెప్పిన-మాట, పుండలిప వచనం",Uncategorized
+4949,కాగితం,,"కాగితం, పేపరు, ఏలాంకు",Uncategorized
+4950,కాపీరైట్,,"కాపీరైట్, నకలు-హక్కు, మారుక తార్మి",Uncategorized
+4951,కామం,,"కోరిక, కామం, మసకం, కనుబేటం, నసగూడు, మరులు, వలవైకం",Uncategorized
+4952,కామాంతుడు,,"కామంతో-ఉన్నవాడు, మసకవాను, మసకి",Uncategorized
+4953,కామోద్రేకం,,"కామ-ఉద్రేకం, నసగూడు, పీసవెల్తీ, మరుల రేఁగు",Uncategorized
+4954,కారాగారం,,"జైలు, చెఱ, చెఱసాల, గండారం",Uncategorized
+4955,కార్మిక సంఘం,,"కార్మిక-సంఘం, పనివాసు కూటం",Uncategorized
+4956,కార్యకర్త,,"కార్యకర్త, పనిచేసేవాడు, కెరసమరి, కెరసరి",Uncategorized
+4957,కార్యనిర్వహణ,,"పని-నడిపించడం, నెఱపకం",Uncategorized
+4958,అకారం,,"అ-అక్షరం, అయన్ను",Uncategorized
+4959,అంకగణితం,,"అంకెల-లెక్కలు, ఒంట్లరం",Uncategorized
+4960,అంకురం,,"మొలక, ఈరిక, కోర, నన, మొటిక, మొలవ, మోసు, లాక, గులకరాలు",Uncategorized
+4961,అంకురార్పణ,,"మొదలుపెట్టడం, నాటువేత, నారుపోత",Uncategorized
+4962,అంకురించు,,"మొలకెత్తు, మొలచు, రేకెత్తు, ఈరికలెత్తు, ననయు, నారుపోసుకొను, మోసులువారు, లాకలొత్తు",Uncategorized
+4963,అంకురితం,,"మొలకెత్తినది, ఈరిదము",Uncategorized
+4964,అంగుళం,,"అంగుళం, వేలి-కణుపు, నెటికం, కణపం",Uncategorized
+4965,అంగుశం,,"ఏనుగును-అదిలించే-కోల, బరిగోల, ఆరెగోల, ముద్దీఁటె, వంకియ, సిడి, సిళ్ళు",Uncategorized
+4966,అంకె,,"అంకె, సంఖ్య, ఒంటు, ఎన్ను",Uncategorized
+4967,అంకోలం,,ఊడుగ చెట్టు,Uncategorized
+4968,అంగుళిపర్వం,,"వేలి-కణుపు, మెటిక, కణుపు",Uncategorized
+4969,అంగరక్ష,,"కవచం, మైరేకు",Uncategorized
+4970,అంగరక్షకుడు,,"అంగరక్షకుడు, కాపలాదారు, దరిగాఁపి, మై-కెవని",Uncategorized
+4971,అంగరాగం,,"ఒంటి-పూత, మైపూత",Uncategorized
+4972,అంగాంగం,,"ప్రతి-అవయవం, అడా-పొడా",Uncategorized
+4973,అంగాంగ ప్రదర్శన,,"శరీర-ప్రదర్శన, అడ-పొడ చూపకం",Uncategorized
+4974,అంగాంగీభావం,,"అవయవాల-సంబంధం, వీటు-వీటరి తౌలం",Uncategorized
+4975,అంగారకుడు,,"కుజుడు, అంగారకుడు, కెంబలి, నేలపట్టి, నేలాత, పారిపట్టి, పారియాత",Uncategorized
+4976,అంగార వల్లరి,,ఎఱ్ఱపూల కానుగు చెట్టు,Uncategorized
+4977,అంగుళత్రాణం,,"వేలి-తొడుగు, విరళిక",Uncategorized
+4978,అంగుళీయకం,,"ఉంగరం, బటువు, ఉరుటు, మెండెం",Uncategorized
+4979,అంగుష్ఠమాత్రం/అంగుష్ఠమాత్రుడు,,"బొటనవేలంత, బొటవ వ్రేలిపాటి, బొటనపాటి, బొట్టనపాటి",Uncategorized
+4980,అంచు,,"అంచు, చివర, ఏకన",Uncategorized
+4981,అంజనం,,"కాటుక, ప్రామం",Uncategorized
+4982,అంజలి,,"దోసిలి, నమస్కారం, చెవిప్పు, దోయిలి",Uncategorized
+4983,అండం,,"గుడ్డు, గ్రుడ్డు, మణఁగం",Uncategorized
+4984,అండకోశం,,"అండకోశం, సాటెం",Uncategorized
+4985,అండర్ వేర్,,"లోదుస్తులు, చల్లాడం",Uncategorized
+4986,అండాశయం,,"అండాశయం, మణఁగారం",Uncategorized
+4987,అండోత్పత్తి,,"గుడ్లు-పెట్టడం, మణఁగాపన",Uncategorized
+4988,అంతకం,,"చావు, యముడు, గొడ్డం, అఱికాను",Uncategorized
+4989,అంతమగు,,"ముగియు, అయిపోవు, ఇమురుకొను, కడముట్టు, చెల్లు, పంతు, సరికడచు",Uncategorized
+4990,అంతఃకరణం,,"మనసు, అంతరాత్మ, లోనిక",Uncategorized
+4991,అంతరంగం,,"మనసు, లోపలి-భావం, లోనిక",Uncategorized
+4992,అంతరాత్మ,,"అంతరాత్మ, లోపలి-మనిషి, లోఁదాను, లోఁదానుక",Uncategorized
+4993,అంతరార్థం,,"లోపలి-అర్థం, గూఢార్థం, లోఁదెల్లం, లోనాకళం",Uncategorized
+4994,అంతరాళం,,"లోపలి-చోటు, లోంక, లోంకం, లోఁబట్టు",Uncategorized
+4995,అంతరింద్రియం,,"లోపలి-ఇంద్రియం, లోవీటు",Uncategorized
+4996,అంతర్దశ,,"లోపలి-దశ, లోఁదాపిక",Uncategorized
+4997,అంతర్ధానం,,"మాయం, అదృశ్యం, దిచ్చు, ద్రిచ్చు, ద్రిచ్చుకం, సురువు",Uncategorized
+4998,అంతర్భూతం,,"లోపల-కలిసిఉన్నది, అడకం",Uncategorized
+4999,అంతర్ముఖత్వం,,"లోపలి-చూపు, అంతర్ముఖత్వం, లోవాటం",Uncategorized
+5000,అంతర్ముఖుఁడు,,"తనలో-తాను-ఉండేవాడు, లోవాటి",Uncategorized
+5001,అంతర్ముఖురాలు,,"తనలో-తాను-ఉండేది, లోవాటిత",Uncategorized
+5002,అంతర్యామి,,"అంతర్యామి, లోపల-ఉండేవాడు, లోఁగాఁపి, లోఁగాపం",Uncategorized
+5003,అంతర్వాణి,,"లోపలి-గొంతుక, ఎదగొంతుక",Uncategorized
+5004,అంతర్హితం,,"మాయమైనది, ద్రిచ్చు, సురువు",Uncategorized
+5005,అంతర్హితుడు,,"మాయమైనవాడు, ద్రిచ్చువాను, మాయమరి, సురుగరి",Uncategorized
+5006,అంతర్హితురాలు,,"మాయమైనది, ద్రిచ్చువానిత, మాయమిత, సురువిత",Uncategorized
+5007,అంధతమసం,,"కటిక చీఁకటి, చిమ్మ చీఁకటి, చిమ్మన చీఁకటి",Uncategorized
+5008,అంధుఁడు/అంధురాలు,,"చూపులేనివాడు/చూపులేనిది, గ్రుడ్డివాఁడు, గ్రుడ్డిది, కను-రికామి, కన్రికామి, చూపిఁడి",Uncategorized
+5009,అంబరమంటు,,"ఆకాశాన్నంటు, మిన్నంటు, నింగినంటు, నింగిఁదాఁకు",Uncategorized
+5010,అంబారీ,,"ఏనుగు-పీఠం, రంచె, రంచియ, పల్లారి, పల్లన",Uncategorized
+5011,అంశుమతీ వృక్షం,,య్యాఁకు పొన్న,Uncategorized
+5012,అంశుమత్ఫల,,"అరటి, మెసవం",Uncategorized
+5013,అంసం,,"భుజం, మూఁపు, అఱకట, అర్కట, అఱకటం, అర్కటం, అఱకడ, అర్కడ, అఱకడం, అర్కడం, కొప్పరం",Uncategorized
+5014,అంసఫలకం,,"భుజపు-ఎముక, మూఁబల్క",Uncategorized
+5015,అకర్మక క్రియ,,"కర్మ-లేని-క్రియ, చేయిక",Uncategorized
+5016,అకర్మణ్యం/అకర్మణ్యుడు,,"పనిచేయనివాడు, సోమరి, రికామి, పనిమాలు",Uncategorized
+5017,అకల్మషం,,"స్వచ్ఛమైనది, మచ్చలేనిది, వెల్కన",Uncategorized
+5018,అకామకర్మ,,"కోరికలేని-పని, కోర్కిఁడి చైదం",Uncategorized
+5019,అకాముఁడు,,"కోరికలు-లేనివాడు, కోర్కిఁడి, కోర్కిమాలు",Uncategorized
+5020,అకామ్య/అకామ్యుఁడు,,"కోరదగనిది, కోర్కిపఱ",Uncategorized
+5021,అకారణం,,"కారణం-లేనిది, కతమాలు, కత-మిఁడి, సలిగమాలు",Uncategorized
+5022,అకార్యం,,చెడ్డపని,Uncategorized
+5023,అకార్యకర్త,,"చెడ్డ పనులు చేసేవాఁడు, చెడుపని-కాను",Uncategorized
+5024,అకించనుఁడు,,"పేదవాడు, ఏమీలేనివాడు, చేబోడి",Uncategorized
+5025,అకుంఠితం,,"చెక్కుచెదరని, మొక్కవోని, మొక్కవోణి",Uncategorized
+5026,అక్రోధనత్వం,,"కోపం-లేకపోవడం, కినియమి, కినుకమాలిక, కనలుమాలిక, కనల్మాలిక",Uncategorized
+5027,అక్రోధనుడు,,"కోపం-లేనివాడు, కినుకమాలు, కనలుమాలు",Uncategorized
+5028,అక్షతం,,"చెక్కుచెదరనిది, ససి, ససి-మన్నువు, ససీమన్నువ, ససివాను",Uncategorized
+5029,అక్షతయోని,,"కన్య, నేవళి",Uncategorized
+5030,అక్షతలు,,"అక్షింతలు, సేసలు",Uncategorized
+5031,అక్షం,,ఇరుసు,Uncategorized
+5032,అక్షయం,,"తరగనిది, తఱగణి",Uncategorized
+5033,అక్షయ పాత్ర,,"తరగని-పాత్ర, బవనాసి",Uncategorized
+5034,అక్షర క్రీడ,,"అక్షరాల-ఆట, వ్రాలాట, వ్రాలాటం",Uncategorized
+5035,అక్షరత్వం,,"నాశనం-లేకపోవడం, బ్రూయమి",Uncategorized
+5036,అక్షర బద్ధం,,"రాతపూర్వకం, వ్రామేని",Uncategorized
+5037,అక్షరమక్షరం,,"ప్రతి-అక్షరం, వ్రాలసరి, వ్రాసరి",Uncategorized
+5038,అక్షరోచ్చారణ,,"అక్షరాల-పలుకుబడి, వ్రాల పలుకుబడి",Uncategorized
+5039,అక్షాంశ రేఖ,,"అక్షాంశ-రేఖ, అడసాఱిక",Uncategorized
+5040,అక్షోటం,,"అక్రోటు-చెట్టు, కొండగోఁగు చెట్టు",Uncategorized
+5041,అగమ్యం/అగమ్యగోచరం,,"అంతుచిక్కనిది, దారితెన్నిఁడి, పోనర్ది",Uncategorized
+5042,అగరు/అగరువు,,"అగరు, సుగంధద్రవ్యం, చాదు, చిలాయి",Uncategorized
+5043,అగురు వృక్షం,,"ఇరుగుడు చెట్టు, చిట్రేగి",Uncategorized
+5044,అగాధం,,"లోతైనది, అగాధం, దిగారం, దిహారం",Uncategorized
+5045,అగోచరం,,"కనిపించనిది, కనుమఱుగు, కన్మఱుగు",Uncategorized
+5046,అగ్ని/అగ్నిహోత్రం,,"మంట, నిప్పు, చిచ్చు, చిరి, కొఱవి, కొఱకచ్చు, డిగ్గి, డిగి, డివి, మండువు, రౌలం",Uncategorized
+5047,అగ్నికణం,,"నిప్పురవ్వ, చిచ్చిలి, అదర్లు, చిచ్చుక, చిరెల్ల, నిప్పుక, సిసుక, సిస్క",Uncategorized
+5048,అగ్నిమాపకం,,"మంటార్పేది, మంటార్పరి",Uncategorized
+5049,అగ్నిసూక్తం,,"అగ్ని-మంత్రం, చిరిదబ్బం",Uncategorized
+5050,అగ్రహారం,,"అగ్రహారం, కండ్రిగ, నల్లింటెం",Uncategorized
+5051,అఘోరించు,,"బాధపడు, అలమటించు",Uncategorized
+5052,అచంచలం/అచలం,,"కదలనిది, స్థిరమైనది, కట్టెపారు, నిఱునిట్టం",Uncategorized
+5053,అచింత్యం,,"ఊహకందనిది, తలవర్ది",Uncategorized
+5054,అచిరం/అచిరకాలం,,"కొద్దికాలం, దరికారు",Uncategorized
+5055,అచేతనం,,"స్పృహలేనిది, ఒళ్ళు తెలియని, ఒళ్ళెఱుఁగని, తెప్పఱమాలు(వు)",Uncategorized
+5056,అచ్చతెలుఁగు,,"స్వచ్ఛమైన-తెలుగు, మేలిమి తెలుఁగు",Uncategorized
+5057,అచ్చు,,"అచ్చు, ఉలివి, సర, చఱ",Uncategorized
+5058,అజంతము,,"అచ్చుతో-ముగిసే-మాట, ఉలివర్తి",Uncategorized
+5059,అజాది,,"అచ్చుతో-మొదలయ్యే-మాట, ఉలివేరి",Uncategorized
+5060,అజాత శత్రువు,,"శత్రువులు-లేనివాడు, మార్తమాలు",Uncategorized
+5061,అజీర్ణం/అజీర్తి/అజీర్ణవ్యాధి,,"అజీర్తి, అరగకపోవడం, అఱియం, అజ్జెం, అఱగమి",Uncategorized
+5062,అజేయం/అజేయుఁడు/అజేయురాలు,,"ఓడించలేనిది/ఓడించలేనివాడు, గెలువర్ది, నెగ్గరిది",Uncategorized
+5063,అజ్ఞాత సంఖ్య,,"తెలియని-సంఖ్య, వెల్వ",Uncategorized
+5064,అజ్ఞాతుడు,,"తెలియనివాడు, బైజటి, పేరు-సతి",Uncategorized
+5065,అజ్ఞాని/అజ్ఞుఁడు,,"తెలియనివాడు, అమాయకుడు, బైజరి, దమ్మఁడు",Uncategorized
+5066,అటక,,"అటక, మస్సెల, మసెల",Uncategorized
+5067,అటకాయించు,,"అడ్డుకో, దారికట్టు",Uncategorized
+5068,అట్టహాసం,,"ఆర్భాటం, పెద్ద-నవ్వు, కహారం",Uncategorized
+5069,అడవి,,"అడవి, కాన, కానలు, కోన, కారు, పోడు, మెడద",Uncategorized
+5070,అడియాస,,"వట్టి-ఆశ, తరితీపు(లు)",Uncategorized
+5071,అడ్డా,,"స్థావరం, అడ్డా, ఏలుపట్టు",Uncategorized
+5072,అణిమ,,"సూక్ష్మరూపం, నలిమి",Uncategorized
+5073,అణీయసం/అణీయస్,,"చాలా-చిన్నది, ఇన్నలి, ఇన్నులి",Uncategorized
+5074,అతర్క్యం,,"వాదనకు-అందనిది, కతింపరిది, కతింపర్ది",Uncategorized
+5075,అతలాకుతలం,,"తలకిందులు, గందరగోళం, అదవదలు, అఱిముఱితనం, కళవళం, తల్లడం, తిక్కట-మక్కట",Uncategorized
+5076,అతిచారం,,"మితిమీరిన-నడవడి, పెచ్చేఁక",Uncategorized
+5077,అతిమాత్రం,,"మితిమీరిన, చాలా-ఎక్కువ, మిక్కుటం, ఇట్టలం, పెల్లిదం, ప్రెక్కువ",Uncategorized
+5078,అతిమానుషం,,"మనిషి-శక్తికి-మించినది, రెమ్మీరు(వు)",Uncategorized
+5079,అతిరథుడు,,"గొప్ప-యోధుడు, హేమా, పెందేరివాను, పెందేరు వాను",Uncategorized
+5080,అతిరహస్యం,,"పరమ-రహస్యం, అడిగుట్టు",Uncategorized
+5081,అతిలోకం,,"లోకానికి-మించినది, ఒలమీరువు",Uncategorized
+5082,అతివాదం,,"అతివాదం, అడివాటు",Uncategorized
+5083,అతిశయం,,"వింత, అతిశయం, పెల్లిదం, మిక్కిలిక, మీఱిక, ఆగుబ్బు",Uncategorized
+5084,అతిశయించు,,"మించు, మీరు, మూరు, ఆగుబ్బతిల్లు, ఆగుబ్బు కొను",Uncategorized
+5085,అతిశయోక్తి,,"గోరంతలు-కొండంతలు-చేసి-చెప్పడం, అడివల్కు, మఱివల్కు, మటీవల్కు",Uncategorized
+5086,అతిశాయి,,"మించేది, మీరువు, మించువు",Uncategorized
+5087,అతిసారం,,"విరేచనాలు, పారుడు",Uncategorized
+5088,అతీంద్రియం,,"ఇంద్రియాలకు-అందనిది, అడాతలి",Uncategorized
+5089,అతీతం,,"మించినది, ఆతలి",Uncategorized
+5090,అతీతుడు,,"మించినవాడు, ఆతలి, ఆతలివాను",Uncategorized
+5091,అతీతురాలు,,"మించినది, ఆతలి, ఆతలిత",Uncategorized
+5092,అత్తరు,,"అత్తరు, సువాసన-నూనె, విఱియం, ననాత",Uncategorized
+5093,అత్యంత దారుణం/ఘోరం,,"చాలా-ఘోరం, బల్ బకురం",Uncategorized
+5094,అత్యంత బాధాకరం,,"చాలా-బాధాకరం, బల్ కుందుకాను",Uncategorized
+5095,అత్యాశ,,"అత్యాశ, దురాశ, గొంతెమ్మ కోరిక, అడిక్రచ్చు, పెనుక్రచ్చు",Uncategorized
+5096,అత్యుష్ఠం,,"మండిపోయే-ఎండ, నిక్కాఁక",Uncategorized
+5097,అదాహ్యం,,"కాలనది, కాల్పఱిది, ఎఱియర్ది, దరికొల్పరిది, మండరిది",Uncategorized
+5098,అదృశ్యాకారం,,"కనిపించని-రూపం, అకపొన్న మైగిరి",Uncategorized
+5099,అద్దం,,"అద్దం, మాటెం, మాటియం",Uncategorized
+5100,అద్వయం/అద్వయుడు,,"రెండోది-లేనిది, ఇరుమాలు",Uncategorized
+5101,అద్వితీయం/అద్వితీయుడు,,"సాటిలేనిది/సాటిలేనివాడు, సాటిమాలు(వు)",Uncategorized
+5102,అద్మరుడు,,"తిండిపోతు, తిండిపోఁతు, బోరెంపోఁతు, మ్రింగనగొండి, మెక్కులమారి",Uncategorized
+5103,అద్వైతం/అద్వైత వేదాంతం,,"అద్వైతం, ఇరుమాలిక",Uncategorized
+5104,అద్వైతి/అద్వైత వేదాంతి,,"అద్వైతి, ఇరుమాలరి",Uncategorized
+5105,అధరామృతం,,"పెదవి-తేనె, మోవితేనియ",Uncategorized
+5106,అధర్మం,,"అధర్మం, అన్యాయం, అకపొసవు, పొసమాలిక, పొసలేమి, పొసవిఁడికం",Uncategorized
+5107,అధిక పీడనం,,"ఎక్కువ-ఒత్తిడి, అడీండ్రం",Uncategorized
+5108,అధిక మాసం,,"అధిక-మాసం, పెచ్చు-నెల",Uncategorized
+5109,అధిక ప్రసంగం,,"అతి-మాటలు, వాగుడు, ప్రేలకం, అగడాటం, వదర్లు, రజ్జులు, పూరగింత, బీఱు, బీఱుడు",Uncategorized
+5110,అధిక ప్రసంగి,,"వాగుడుకాయ, వదరుబోతు, వాతరట్టు, పంచాళి, ప్రేలరి, ప్రేలుగొండి",Uncategorized
+5111,అధికాదాయం,,"ఎక్కువ-ఆదాయం, అడిరాఁబడి, హెచ్చురాఁబడి",Uncategorized
+5112,అధికుఁడు,,"గొప్పవాడు, మలసుఁడు, కోవరుఁడు, మిమ్మటుఁడు, వెగ్గలీఁడు, హేరాళుఁడు",Uncategorized
+5113,అధిక్షేపకుఁడు,,"ఎత్తిపొడిచేవాడు, మిడిదెప్పరి",Uncategorized
+5114,అధిక్షేపం/అధిక్షేపణ,,"ఎత్తిపొడుపు, మిడిదెప్పు",Uncategorized
+5115,అధిక్షేపించు,,"ఎత్తిపొడుచు, మిడిదెప్పు",Uncategorized
+5116,అధిగమించు,,"దాటు, మించు, ఎగదాఁటు, చౌకళించు",Uncategorized
+5117,అధిగామి,,"దాటేవాడు, మించువు, ఎగదాఁటువు",Uncategorized
+5118,అధిదేవత,,"ప్రధాన-దేవత, మిడివేల్పు, మిడిజేజి",Uncategorized
+5119,అధినాథుడు,,"ప్రభువు, నాయకుడు, పైదొర",Uncategorized
+5120,అధిపతి/అధిపుడు,,"యజమాని, అధిపతి, ఒడయ",Uncategorized
+5121,అధిరోహకుఁడు,,"ఎక్కేవాడు, ఎగువారువు",Uncategorized
+5122,అధిరోహణం,,"ఎక్కడం, ఎగువారకం",Uncategorized
+5123,అధిరోహించు,,"ఎక్కు, ఎగువారు",Uncategorized
+5124,అధివేత్త,,"మరో-పెళ్లి-చేసుకున్నవాడు, మున్మనువరి",Uncategorized
+5125,అధివేదనం,,"మరో-పెళ్లి, మున్మనువు",Uncategorized
+5126,అధిష్ఠాత,,"నిర్వాహకుడు, సతివాను",Uncategorized
+5127,అధిష్ఠానం,,"ప్రధాన-స్థానం, మిడివానికం",Uncategorized
+5128,అధిష్ఠించు,,"కొలువుతీరు, సతిల్లు, సతించు, సతివానిల్లు",Uncategorized
+5129,అధిష్ఠితం,,"కొలువుతీరినది, సతించినం, సతివానిదం",Uncategorized
+5130,అధీరం,,"ధైర్యం-లేనిది, అరవాయి",Uncategorized
+5131,అధునాతనం,,"ఆధునిక, నేటి, ఇందీవలి",Uncategorized
+5132,అధైర్యం,,"భయం, పిరికితనం, బేలతనం, నీరుగుండె, ఉదిల",Uncategorized
+5133,అధోగతి,,"దిగజారడం, క్రించు ఔకడ, క్రించౌకడ",Uncategorized
+5134,అధ్యక్షురాలు,,"అధ్యక్షురాలు, సభాపతి, ఎకిమీనిత, హెకిమీనిత",Uncategorized
+5135,అధ్యాత్మం,,"ఆధ్యాత్మికం, తరుతేను",Uncategorized
+5136,అధ్యాపక ఉద్యోగం,,"ఉపాధ్యాయ-ఉద్యోగం, గఱపరి కొలువు, గఱపరం",Uncategorized
+5137,అధ్యాపకుడు,,"ఉపాధ్యాయుడు, లెక్చరర్, గఱపరి, గఱపరిత",Uncategorized
+5138,అధ్యాయీకరణం,,"భాగాలుగా-విభజించడం, సంచగింపు, సంచగింత",Uncategorized
+5139,అధ్యారోపం,,"ఆరోపణ, మీఁదుమోపు",Uncategorized
+5140,అధ్యేత,,"చదువుకునేవాడు, చదువరకాను",Uncategorized
+5141,అనంతం/అనంతుడు,,"అంతులేనిది, కడమాలు(వు)",Uncategorized
+5142,అనంతరీణం,,"తర్వాతి, పిమ్మటి",Uncategorized
+5143,అనతి,,"కొంచెం, అసిపాటి, కొలఁది",Uncategorized
+5144,అనధ్యాయం,,"సెలవు, ఆటవిడుపు",Uncategorized
+5145,అనన్యం,,"సాటిలేనిది, ఆమట్టు",Uncategorized
+5146,అనపత్యత,,"సంతానం-లేకపోవడం, పట్టిలేమి, పటిలేమి, పటిమాలిక",Uncategorized
+5147,అనభిజ్ఞుఁడు,,"తెలియనివాడు, నేరఁబోఁతు, తెలియమరి, తెలియమిటి, తెలీమరి, తెలీమిటి, తెలియణి, ఎఱుఁగణి, ఎర్గణి",Uncategorized
+5148,అనర్గళం,,"ఆగకుండా, ధారాళంగా, గలారు",Uncategorized
+5149,అనర్థం,,"చెడు, కీడు, ముప్పు, చెఱుపు, చేటు",Uncategorized
+5150,అనవసరం,,"అవసరం-లేనిది, అనవసరం, అకక్కటి",Uncategorized
+5151,అనశ్వరం,,"నాశనం-లేనిది, పొడమాయణి, బ్రూయణి",Uncategorized
+5152,అహంకారం/అహంకృతి,,"గర్వం, పొగరు, అకహేను, అకహేన్, అకహేనం, అకహేనుకం, హేనిఁడికం, బింకం, తలపొగరు",Uncategorized
+5153,అనాకారి,,"అందవికారంగా-ఉండేవాడు, ఎబ్బరాసి, ఎబ్రాసి",Uncategorized
+5154,అనాగరికత్వం,,"మొరటుతనం, ద్రాబతనం",Uncategorized
+5155,అనాగరికుఁడు,,"మొరటువాడు, ద్రాబ, ద్రాబవాను",Uncategorized
+5156,అనాచారం,,"ఆచారం-లేకపోవడం, గరుసులేమి, గరుసుమాలిక, గరుసిఁడికం",Uncategorized
+5157,అనాచారి,,"ఆచారం-లేనివాడు, గరుసులేమరి, గరుసుమాలు(వు), గరుసిఁడి",Uncategorized
+5158,అనాథ,,"అనాథ, దిక్కులేనివాడు, కైవిడ, కైవీడ, గేగోరి",Uncategorized
+5159,అనాదరణ/అనాదరం,,"నిర్లక్ష్యం, ఆదరణలేమి, ఎగ్గం, ఏతు, ఒల్లఁబోక",Uncategorized
+5160,అనాదరించు,,"నిర్లక్ష్యం-చేయు, ఎగ్గించు",Uncategorized
+5161,అనాది,,"మొదలులేనిది, ఎప్పటినుంచో-ఉన్నది, మొదల్ముందు, మొదలుమాలు, మొదల్మాలు",Uncategorized
+5162,అనాధికారికం,,"అధికారికం-కానిది, అకమణ్యాప",Uncategorized
+5163,అనాయకం,,"నాయకుడు-లేనిది, పరికానిఁడి, పరికానుమాలు(వు)",Uncategorized
+5164,అనాయాసం,,"సులభంగా, కష్టం-లేకుండా, పాటుమాలు",Uncategorized
+5165,అనార్యం,,"మర్యాదలేనిది, అకమిహి, మిహిలాతి",Uncategorized
+5166,అనార్హం,,"అర్హతలేనిది, దుటిలాఁతి",Uncategorized
+5167,అనాలోచితం,,"ఆలోచించకుండా-చేసినది, నెఱమాలు",Uncategorized
+5168,అనిత్యం,,"శాశ్వతం-కానిది, అకలకారు, అకప్పసం",Uncategorized
+5169,అనిదంపూర్వం,,"మునుపెన్నడూ-జరగనిది, క్రోవైనం, అకమున్నం",Uncategorized
+5170,అనిర్వచనీయం,,"మాటల్లో-చెప్పలేనిది, నిఱువల్కరిది, నిఱువల్కాతలి",Uncategorized
+5171,అనుకరించు,,"అనుకరించు, పూడించు, పురుడించు, పురుణించు, పెరయు",Uncategorized
+5172,అనుకృతం,,"అనుకరించినది, పూడిదం",Uncategorized
+5173,అనుకృతి,,"అనుకరణ, పూడింత, పూడం",Uncategorized
+5174,అనుకూలత,,"అనుకూలత, వీలు, అనువు, అనువుబాటు, పొనుబాటు",Uncategorized
+5175,అనుకూలించు,,"కలిసివచ్చు, అనుకూలించు, అనువుపడు, కూడివచ్చు, అచ్చివచ్చు, ఒడఁగూడు, వలనొప్పు, పొసఁగు, వాటపడు, వాటమగు, వీలుపడు, వీలగు",Uncategorized
+5176,అనుకూలుఁడు,,"అనుకూలమైనవాడు, అనువరి",Uncategorized
+5177,అనుకూలురాలు,,"అనుకూలమైనది, అనువరి, అనువరిత, అనువురాలు",Uncategorized
+5178,అనుక్షణం,,"ప్రతిక్షణం, రెప్పపాటులో, తెప-జెప్పాట, తెప-జెప్పాటన్",Uncategorized
+5179,అనుగ్రహవంతుఁడు,,"దయగలవాడు, సాకతవాను, సాకతి",Uncategorized
+5180,అనుగ్రహవంతురాలు,,"దయగలది, సాకతురాలు",Uncategorized
+5181,అనుగ్రహించు,,"దయచూపు, అనుగ్రహించు, సాకతించు, కోదోఁటు, పొందుకొల్పు",Uncategorized
+5182,అనుగృహీతుఁడు,,"అనుగ్రహం-పొందినవాడు, సాకతపాదు, కోదోఁటుపాదు",Uncategorized
+5183,అనుగ్రాహి,,"అనుగ్రహించేవాడు, సాకతకాను, కోదోఁటరి, పొందుకొల్పరి",Uncategorized
+5184,అనుచరత్వం,,"వెంట-నడవడం, ఎల్దరం",Uncategorized
+5185,అనుచరుడు,,"అనుచరుడు, వెంట-ఉండేవాడు, ఎల్దరి, తొడరువు, వెన్నంటువు",Uncategorized
+5186,అనుచరురాలు,,"అనుచరురాలు, వెంట-ఉండేది, ఎల్దరిత",Uncategorized
+5187,అనుచితం,,"తగనిది, అనుచితం, ఎబ్బెట్టు, పొచ్చెం, రక్కిస",Uncategorized
+5188,అనుదినం,,"ప్రతిరోజూ, నానాడు",Uncategorized
+5189,అనునయం,,"బుజ్జగింపు, ఓదార్పు, బుజ్జగం, బుజ్జవం, ఊరార్పు, కుస్తరం, కుస్తరింపు",Uncategorized
+5190,అనునయించు,,"బుజ్జగించు, ఓదార్చు, ఊరార్చు, ఊరడించు, కుస్తరించు",Uncategorized
+5191,అనునాసికం,,"ముక్కుతో-పలికే-అక్షరం, నంగి",Uncategorized
+5192,అనుపానం,,"మందుతో-తీసుకునేది, కలానిక",Uncategorized
+5193,అనుమతిపత్రం (license),,"లైసెన్సు, అనుమతి-పత్రం, వల్లెం",Uncategorized
+5194,అనుమతిపత్రం (admit card),,"ప్రవేశ-పత్రం, సరాటిక",Uncategorized
+5195,అనుమతం,,"అనుమతించినది, సెలవిదం, సరాటిదం",Uncategorized
+5196,అనురక్త హృదయుఁడు,,"ప్రేమగలవాడు, కెలవరి, కెలవాను",Uncategorized
+5197,అనురక్తి,,"ప్రేమ, ఇష్టం, కెలవు",Uncategorized
+5198,అనురాధా నక్షత్రం,,"అనురాధ-నక్షత్రం, చెలిమి చుక్క, చెల్మి, దోరణం",Uncategorized
+5199,అనురాగం,,"ప్రేమ, అనురాగం, బేటం, కెలవు",Uncategorized
+5200,అనురాగిల్లు,,"ప్రేమించు, బేటిల్లు, కెలవించు",Uncategorized
+5201,అనులోమం,,"సహజ-క్రమం, ఎగువాటు",Uncategorized
+5202,అనువదించు,,"అనువదించు, భాషాంతరీకరించు, నుడించు, మార్నుడించు",Uncategorized
+5203,అనువాదసాధ్యం,,"అనువదించగలిగేది, నుడింపలవి",Uncategorized
+5204,అనువాదితం,,"అనువదించినది, నుడిదం, మార్నుడిదం",Uncategorized
+5205,అనువర్తనం (attribution),,"ఆపాదించడం, అదుకరింపు, అంటసింపు, అంటసిలిక",Uncategorized
+5206,అనువర్తనం (app),,"యాప్, అనువర్తనం, ఠవణం",Uncategorized
+5207,అనువాకం,,"వేద-భాగం, అజ్జం",Uncategorized
+5208,అనుసంధానం,,"అనుసంధానం, కలపడం, కౌఁగల్పు",Uncategorized
+5209,అనుసారం/అనుసారి,,"ప్రకారం, బట్టి, వైని, సరి",Uncategorized
+5210,అనుసృతం,,"అనుసరించినది, తొడరిదం",Uncategorized
+5211,అనుస్యూతం/అనుష్యూతం,,"వరుసగా, గొలుసుకట్టు",Uncategorized
+5212,అనూహ్యం,,"ఊహించలేనిది, ఉజ్జరిది",Uncategorized
+5213,అన్నదాత,,"అన్నదాత, రైతు, ఓమటీవరి",Uncategorized
+5214,అన్నదానం,,"అన్నదానం, ఓమటీవి",Uncategorized
+5215,అన్నప్రసాదాలు,,"ప్రసాదాలు, ఆరగింపులు",Uncategorized
+5216,అన్నప్రాశన,,"అన్నప్రాశన, తొలి తినుపు",Uncategorized
+5217,అన్నవస్త్రాలు,,"తిండి-బట్టలు, కూడుగుడ్డలు, వలువ-మెసవులు",Uncategorized
+5218,అన్నవాహిక,,"అన్నవాహిక, బొండువం, బొండుగం, ప్రీకియ",Uncategorized
+5219,అన్నార్తత/అన్నార్తత్వం,,"ఆకలి-బాధ, కూటివాఁపిరి",Uncategorized
+5220,అన్నార్తుఁడు,,"ఆకలితో-ఉన్నవాడు, కూటివాఁపి",Uncategorized
+5221,అన్నోదకాలు,,"తిండి-నీళ్లు, తిన్నీళ్ళు",Uncategorized
+5222,అన్యం,,"వేరే, ఇతర, వేఱు, వేణే, ఒండు, ఒరు, లాయి",Uncategorized
+5223,అన్యాక్రాంతం,,"పరుల-పాలు, ఒరుల పాలు",Uncategorized
+5224,అన్యాపదేశం,,"పరోక్షంగా-చెప్పడం, పెడసూటి, చుట్టు వాటం, అకసూటి",Uncategorized
+5225,అన్యుఁడు,,"ఇతరుడు, వేరేవాడు, వేణే వాఁడు",Uncategorized
+5226,అన్వయం,,"సమన్వయం, అన్వయం, అదుకరం",Uncategorized
+5227,అన్వయించు,,"అన్వయించు, జతచేయు, అదుకరించు",Uncategorized
+5228,అన్వేషకుఁడు,,"వెతికేవాడు, పరిశోధకుడు, వెదుకరి",Uncategorized
+5229,అన్వేషణీయం,,"వెతకదగినది, వెదుకల్వి",Uncategorized
+5230,అన్వేషించు,,"వెతుకు, వెదకు, లెంకు, దేవులాడు",Uncategorized
+5231,అపక్రమం,,"తప్పుడు-క్రమం, విజ్జోడు",Uncategorized
+5232,అపక్వం,,"పచ్చి, పండనిది, అలావు",Uncategorized
+5233,అపఖ్యాతి,,"చెడ్డపేరు, అపకీర్తి, సీవినుక, సడి",Uncategorized
+5234,అపనమ్మకం,,"అపనమ్మకం, అకనమ్మకం",Uncategorized
+5235,అపనిందించు,,"నిందించు, అపదూఱు",Uncategorized
+5236,అపభ్రంశం,,"మాట-రూపు-మారడం, ఎసతూలిక",Uncategorized
+5237,అపమృత్యువు,,"అకాల-మరణం, అమాపాటు",Uncategorized
+5238,అపరాద్ధ పృషత్కుఁడు,,"గురి-తప్పినవాడు, అముదప్పువు",Uncategorized
+5239,అపరిచితి,,"పరిచయం-లేకపోవడం, నెళవిఁడికం, నెళవిండికం, నెళమాలిక, నెళవులేమి",Uncategorized
+5240,అపరిచితుఁడు,,"కొత్తవాడు, పరిచయం-లేనివాడు, నెళవిఁడి, నెళవిండి",Uncategorized
+5241,అపరిణతం/అపరిపక్వం,,"పక్వానికి-రానిది, ననుబ్రాయి",Uncategorized
+5242,అపరిశుభ్రం,,"మురికి, అపరిశుభ్రం, లొగ్గిఁడి",Uncategorized
+5243,అపరిష్కృతం,,"పరిష్కారం-కానిది, విడఁద్రెంపణి, విడఁదెంపుణి",Uncategorized
+5244,అపరిహరణీయం/అపరిహార్యం,,"తప్పించుకోలేనిది, తప్పింపరిది, మానర్ది, తొలఁగింపరిది",Uncategorized
+5245,అపవాదు,,"నింద, అవసడి, అపదూఱు",Uncategorized
+5246,అపవిత్రం,,"అపవిత్రం, మైల, అగంగి",Uncategorized
+5247,అపశకునం,,"అపశకునం, చెడు-శకునం, కీడు ప్రోసిలి, చెడు ప్రోసిలి, సీప్రోసిలి, పెడప్రోసిలి",Uncategorized
+5248,అపశబ్దం,,"తప్పుడు-మాట, తిట్టు, తూలాటం",Uncategorized
+5249,అపసవ్యం,,"కుడి-వైపు-తిరగడం, వ్యతిరేకం, పెడబరి, పెడవాటం",Uncategorized
+5250,అపస్మారకం,,"మూర్ఛ, మతిమరుపు, సోలం",Uncategorized
+5251,అపస్వరం,,"అపస్వరం, తప్పుడు-గొంతు, తప్పుడు ఊలం, పెడూలం",Uncategorized
+5252,అపహృతం,,"దొంగిలించబడినది, గొంపోవిదం, గ్రెబ్బిదం",Uncategorized
+5253,అపారదర్శకం,,"కాంతి-చొరబడనిది, మక్కు, కనుకట్ట",Uncategorized
+5254,అపహసించు,,"ఎగతాళి-చేయు, వెక్కిరించు, ఎగతాళి చేయు, కొక్కిరించు, జక్కలించు, త్రస్తరించు, మేలమాడు",Uncategorized
+5255,అపహాస్యం,,"ఎగతాళి, వెక్కిరింత, కొక్కిరింపు, వెక్కిరింపు, జక్కలి, త్రస్తరి, మేలం",Uncategorized
+5256,డిన్నర్,,"రాత్రి-భోజనం, డిన్నర్, ఇర్లాను",Uncategorized
+5257,డిపాజిట్,,"నిల్వ-డబ్బు, డిపాజిట్, ఇల్లడం",Uncategorized
+5258,డిస్క్,,"బిళ్ల, డిస్క్, బిల్ల",Uncategorized
+5259,డేట్స్ లైన్,,"తేదీ-గీత, తేదీబారు",Uncategorized
+5260,డేబ్రి,,"చెత్తాచెదారం, శిథిలాలు, రప్పది, ఆప్పది",Uncategorized
+5261,డ్రైనింగ్ టేబుల్,,"భోజనపు-బల్ల, డైనింగ్-టేబుల్, ఎడ్డైన, ఎడైన, అడ్డనం",Uncategorized
+5262,డైరీ,,"రోజువారీ-రాత-పుస్తకం, డైరీ, పాలంకం",Uncategorized
+5263,డైరెక్ట్,,"నేరుగా, డైరెక్ట్, సురసూటి",Uncategorized
+5264,డైరెక్టర్,,"దర్శకుడు, నిర్వాహకుడు, క్రేగాను",Uncategorized
+5265,డోలాయమానం,,"ఊగిసలాట, సందిగ్ధం, గుంజాటన, దువ్వాట, దువ్వాటం",Uncategorized
+5266,డ్రైన్,,"మురుగు-కాలువ, తూము",Uncategorized
+5267,డ్రైనేజీ,,"మురుగునీటి-వ్యవస్థ, డ్రైనేజీ, తూపరాణ",Uncategorized
+5268,డ్రోన్,,"డ్రోన్, మిట్టైన",Uncategorized
+5269,నాగస్వరం,,"సన్నాయి, నాదస్వరం, జీనుగ్రోవి, మగిడి, మగిడిక్రోవి",Uncategorized
+5270,నాగాస్త్రం,,"నాగాస్త్రం, పాపరమ్ము",Uncategorized
+5271,నాజూకు,,"సున్నితం, నాజూకు, సుతారం",Uncategorized
+5272,నాట్యకళ,,"నాట్యకళ, నృత్యం, సిందునేర్మి",Uncategorized
+5273,నాట్యశాస్త్రం,,"నాట్యశాస్త్రం, సిందుకట్టకం, సిందేతేమి, సిందేర్మి",Uncategorized
+5274,నాణ్యం/నాణ్యత,,"నాణ్యత, మేలిమి, ఇవే, నిగ్గు, నిగ్గరం, నిగరం",Uncategorized
+5275,పాసివ్,,"నిష్క్రియం, చురుకులేని, రికాము, రికాం",Uncategorized
+5276,పింఛన్,,"పింఛను, వరవర్తి",Uncategorized
+5277,పిండం¹,,"ముద్ద, పిడువ",Uncategorized
+5278,పిండం²,,"కడుపులోని-బిడ్డ, పిండం, లోగందు, శ్రైకందు",Uncategorized
+5279,పిచికారీ,,"పిచికారీ, చిమ్మడం, జీమ్మనం, చిమ్మనం",Uncategorized
+5280,పిశాచం,,"దయ్యం, పిశాచం, నెగడి, నెగాడి, తెత్తి, తేతి, వేదురం",Uncategorized
+5281,పీరం,,"పీట, కుర్చీ, మిరుందం",Uncategorized
+5282,బహుపత్నీకత,,"ఎక్కువ-మంది-భార్యలుండటం, పలాలికం, పెక్కాలరం",Uncategorized
+5283,బహుభర్తృత్వం,,"ఎక్కువ-మంది-భర్తలుండటం, పల్లుమీనికెం, పల్మీనికెం",Uncategorized
+5284,బహుమతి¹/బహుమానం,,"బహుమతి, కానుక, తెల్లంటి, పావణం, పోరచి, బరాతం, లలీదోఁటు, హోతోగారం",Uncategorized
+5285,బహుళార్థ సాధక ప్రాజెక్టు,,"బహుళార్థ-సాధక-ప్రాజెక్టు, పలుమేల్తన చేపట్టు",Uncategorized
+5286,బాకా,,"బాకా, ఊదుకొమ్ము, తూతకొమ్ము, ఊదుకోము",Uncategorized
+5287,బాకు,,"బాకు, చిన్న-కత్తి, చేకత్తి, కత్తిక, వంకిణి, పిడిెం, ముప్పిడి, మొలకత్తి",Uncategorized
+5288,మాస్క్,,"ముసుగు, మాస్క్, దలపం, దాల్పం, మూతెలి",Uncategorized
+5289,మితవాది,,"మితవాది, అసివాటి",Uncategorized
+5290,మిత్రం/మిత్రుడు,,"స్నేహితుడు, నేస్తం, చెలి, చెలికాఁడు, నెయ్యుఁడు, నేయుఁడు, నేస్తు, నేస్తుఁడు",Uncategorized
+5291,మిథ్య,,"అబద్ధం, భ్రమ, కల్ల, బిజాకు",Uncategorized
+5292,మిశ్రమం,,"కలగలుపు, మిశ్రమం, కలివిడి, కలఁబోత, తాలింపు",Uncategorized
+5293,మిశ్రమ లోహం,,"మిశ్రమ-లోహం, కల్లడి, పందడి",Uncategorized
+5294,లైంగిక ప్రేమ,,"ప్రేమ, వలపు, మరులు",Uncategorized
+5295,లైంగిక బంధం,,"లైంగిక-బంధం, తటసాటి కీల్కోలు",Uncategorized
+5296,లైంగిక విజ్ఞానం,,"లైంగిక-విజ్ఞానం, తటసటెర్మి",Uncategorized
+5297,లైంగిక హింస,,"లైంగిక-హింస, తటసాటి కాఱియ",Uncategorized
+5298,వేతన జీవి,,"జీతగాడు, ఉద్యోగి, జీత మనీకి",Uncategorized
+5299,వేతసం,,"పేము-చెట్టు, ప్రబ్బళి చెట్టు",Uncategorized
+5300,వేత్రం,,"బెత్తం, చువక, బరికె, నీటుకోల, సజ్జనకోల",Uncategorized
+5301,వేదం,,"వేదం, మిడియ, ప్రాంజదువు, ప్రామినుకు",Uncategorized
+5302,వేధించు,,"వేధించు, బాధపెట్టు, కాటుడిపెట్టు, కాటుడించు",Uncategorized
+5303,సంతృప్తి,,"తృప్తి, తనివి, ఆపొక, ఆపోవిక",Uncategorized
+5304,సంధి¹,,"కలయిక, సంధి, బెరవు",Uncategorized
+5305,సంధి²,,"ఒప్పందం, రాజీ, సరియోద, సర్యోద, సయ్యోద, ఒడఁబూట, పిడివాటు",Uncategorized
+5306,సంధ్యాసమయం,,"సాయంత్రం, చీకటిపడే-వేళ, మునిమాపు, ఎడప్రాద్దు",Uncategorized
+5307,సావధానం,,"జాగ్రత్త, ఏకాగ్రత, సైలం, ఏద",Uncategorized
+5308,సాహసం,,"ధైర్యం, తెగువ, సాహసం, తెంపు, తెగింపు, చేతాకు",Uncategorized
+5309,సాహితి/సాహిత్యం,,"సాహిత్యం, రచనలు, వ్రాయాది, సతుకం",Uncategorized
+5310,హంత/హంతకుడు,,"హంతకుడు, చంపినవాడు, క్రమికాను, క్రమీను",Uncategorized
+5311,హంస,,"హంస, సెఱియ",Uncategorized
+5312,హరం,,"మొండితనం, పట్టుదల, పట్టు, పట్టుడు, పట్టుపటాంగం, పటికిరింత, చలం, చలవకారం, పంతం, పంగెన, మోడి, వెగ్గం",Uncategorized
+5313,హద్దు,,"హద్దు, ఎల్ల, మేర, బరి, అందల, అరి, ఉగ్గుడు, ఏపరి, ఏపిరి, ఓర, గడి, గడువు, గరిగంటి, గురుసు, నరి, బయిసి, మందల, వఱ",Uncategorized
+5314,జుగుప్స,,"అసహ్యం, ఏవగింపు, తోత, ఎటబటికం, ఎటబరం, ఏవ, చీదఱ, వాఱ, సెగ్గు, సెగ్గం, సెగ్గింపు",Uncategorized
+5315,జూదం,,"జూదం, పందెం, నెత్తం, అడ్డసాళులాట, కవటలు",Uncategorized
+5316,జెండా,,"జెండా, పతాకం, టెక్కియం, టెక్యం, టెక్కిం, సిడెం, సిడి, మడికోల",Uncategorized
+5317,జోక్యం,,"జోక్యం, తలదూర్చడం, చౌకం",Uncategorized
+5318,జేబు,,"జేబు, పాదెం, పాదియం",Uncategorized
+5319,టంకం,,"నాణెం, తేగడ",Uncategorized
+5320,టన్నెల్,,సొరంగం,Uncategorized
+5321,టీకా,,"వ్యాఖ్యానం, మాటలకు-అర్థం, మమ్మాట, మమ్మాటిక",Uncategorized
+5322,టీనేజ్,,"యుక్తవయసు, పదుల-వయసు, మలీపదులు, తరుపదులు, పదులు",Uncategorized
+5323,టెలిఫోన్,,"టెలిఫోన్, ఫోను, కెడవల్కేన",Uncategorized
+5324,దృగ్గోచరం,,"కంటికి-కనిపించేది, కనుపొన్న, అగపాటి, కనువందం, పొన్న, పాడెగట్టువు",Uncategorized
+5325,దృశ్యకం,,"వీడియో, దృశ్యకం, పొన్నరం",Uncategorized
+5326,నిష్ఫలం,,"వృథా, ఫలితం-లేనిది, దండుగ, కడివోక, వమ్ము, వాయం",Uncategorized
+5327,నిస్త్రాణ,,"నీరసం, బలహీనత, త్రాణమాలు, త్రాణమాలిక, త్రాణలేమి",Uncategorized
+5328,నిస్వార్థం,,"స్వార్థం-లేకపోవడం, మజ్జా, సవికాకు",Uncategorized
+5329,పత్రికా రచయిత,,"విలేకరి, జర్నలిస్టు, తరాంకు వ్రాతరి",Uncategorized
+5330,పథకం,,"పథకం, ప్రణాళిక, ప్రావ, పన్నకం",Uncategorized
+5331,పథం,,"దారి, బాట, త్రోవ, తెన్ను, తెరువు",Uncategorized
+5332,పర్యవసానం,,"ఫలితం, పర్యవసానం, తరుకోట",Uncategorized
+5333,పర్స్,,"పర్సు, డబ్బు-సంచి, జాలియం, జాలెం, వల్లం, వల్లువం, విడియ",Uncategorized
+5334,పలక,,"పలక, పెంచిక, వ్రాపట్టె",Uncategorized
+5335,ప్రాభవం,,"వైభవం, గొప్పతనం, పరిడవం",Uncategorized
+5336,ప్రామాణికం,,"ప్రమాణం, కొలమానం, కొలమానాప, పాటివాను",Uncategorized
+5337,ప్రాముఖ్యం,,"ప్రాముఖ్యత, ముఖ్యత్వం, వంచదనం, మొనారం, మొనారికం",Uncategorized
+5338,ప్రాయశ్చిత్తం,,"తప్పుకు-పరిహారం, ప్రోజం, ప్రోజాటం, ప్రోజా",Uncategorized
+5339,బీచ్,,"వాగర్త, వాగూత, కరబైలు",Uncategorized
+5340,బీమా,,"బీమా, రక్షణ, హావణు",Uncategorized
+5341,బుధవారం,,"బుధవారం, నెలాత హేడం",Uncategorized
+5342,బుద్ధావతారం,,"బుద్ధావతారం, మొద్దురాచ్చిప్పు, ఎంబన్ను",Uncategorized
+5343,మౌలికం¹,,"సొంత, అసలు, తనాటి",Uncategorized
+5344,మౌలికం²,,"ప్రాథమిక, మూల, తొల్లాప",Uncategorized
+5345,యజ్ఞం,,"యజ్ఞం, యాగం, వేల్మి, వేల్కి",Uncategorized
+5346,యతి,,"సన్యాసి, ముని, హూన, హూనవాను, కప్పుడి, బోడ, గొరగ",Uncategorized
+5347,యత్నించు,,"ప్రయత్నించు, కైచూడు, కడెగు, అప్పులించు",Uncategorized
+5348,యుద్ధసన్నద్ధం,,"యుద్ధానికి-సిద్ధం, పోరాయితం",Uncategorized
+5349,యువకుడు,,"యువకుడు, పడుచువాడు, పరువాను, కోడెకాను, పడుచువాయ్డు",Uncategorized
+5350,యూనిఫాం,,"యూనిఫాం, ఒకే-రకం-దుస్తులు, ఎలసాతు, ఎల్సాతు",Uncategorized
+5351,యోగం¹,,"యోగం, అదృష్టం, రావిదం",Uncategorized
+5352,తపన,,"ఆరాటం, తపన, తాపత్రయం",Uncategorized
+5353,తరగతి,,"తరగతి, క్లాసు, తరగది",Uncategorized
+5354,తరహా,,"రకం, తీరు, తెఱగు",Uncategorized
+5355,తరాజు,,"త్రాసు, తూకం-వేసేది, తూవలి",Uncategorized
+5356,తరణం,,"దాటడం, అదను",Uncategorized
+5357,దంతం¹,,"ఏనుగు-దంతం, ఏనుగుది, ఏగోర",Uncategorized
+5358,దంతం²,,"పన్ను, పల్లు",Uncategorized
+5359,దంతకథ,,"పుక్కిటి-కథ, పుక్కిటి వాకువ, పుక్కిటి ఆడువం",Uncategorized
+5360,దంతమలం,,"పంటి-మురికి, పళ్ళ ప్రాఁచి, బంపు",Uncategorized
+5361,దంతవైద్యం,,"పంటి-వైద్యం, పలుమాన్పం",Uncategorized
+5362,దగ్ధం,,"కాలిపోయినది, మంబరం, మంబరిదం, రాజిదం",Uncategorized
+5363,దత్తత/దత్తు,,"దత్తత, పెంపుడు",Uncategorized
+5364,పర్వత గుహ,,"కొండ-గుహ, తొఱట, పడఁకు",Uncategorized
+5365,పర్వత శ్రేణి,,"కొండల-వరుస, కనుమ",Uncategorized
+5366,భక్ష్యం,,"తిండి, పిండివంట, పప్పు, అప్పుచ్చి, తిన్ను",Uncategorized
+5367,భగందరం,,"మొలల-వ్యాధి, దివాయఱం",Uncategorized
+5368,వీణ,,"వీణ, తిరణి",Uncategorized
+5369,వీధి,,"వీధి, సందు, క్రాంతం, తెరువు, పానాది",Uncategorized
+5370,వీరుడు,,"వీరుడు, మొనగాడు, పోటరి, మాసటి, లేంక",Uncategorized
+5371,వీసా,,"వీసా, రానాంకు",Uncategorized
+5372,వైదగ్ధ్యం,,"నేర్పు, నైపుణ్యం, నెరవణి",Uncategorized
+5373,వైద్యం,,"వైద్యం, చికిత్స, మాన్పం",Uncategorized
+5374,వైరస్,,"వైరస్, సూక్ష్మక్రిమి, క్రాదు",Uncategorized
+5375,వైశాల్యం,,"విస్తీర్ణం, వెడల్పు, విఱివి, పాలుం, విప్పు, పఱిపు, చాల్పు",Uncategorized
+5376,సాధించు¹,,"సాధించు, నెరవేర్చు, గుఱిగొట్టు, నిగ్గించు, నెఱవందు, నెఱవేర్చు, అయించు, ఇంచు",Uncategorized
+5377,సాధించు²,,"వేధించు, నిలదీయు, దెప్పు, దెప్పులాడు, వాఱిడించు",Uncategorized
+5378,సానుకూలం,,"అనుకూలం, సానుకూలం, వంతు, ఒడసరం",Uncategorized
+5379,సానుభూతి,,"జాలి, సానుభూతి, మెయివాల్కం, అనుకందన",Uncategorized
+5380,సాఫ్ట్వేర్,,"సాఫ్ట్వేర్, నెంతాది",Uncategorized
+5381,హిమానీనదం,,"మంచు-నది, వల్లేఱు",Uncategorized
+5382,హిమాలయం,,"హిమాలయాలు, మంచుకొండలు, వలిమల",Uncategorized
+5383,హీనం,,"తక్కువ, నీచం, క్రిందు, పాదలి, తఱ్ఱ, అడిగొట్టు, అవడు",Uncategorized
+5384,హుండీ,,"హుండీ, కానుకల-పెట్టె, తాఱపం, ఉండిగ",Uncategorized
+5385,హుందా,,"హుందాతనం, గౌరవం, రాణ",Uncategorized
+5386,హృదయకంపం,,"గుండె-దడ, గుండె అదురు, నెగ్గరు",Uncategorized
