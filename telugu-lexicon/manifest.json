@@ -6,11 +6,19 @@
   "referencesFile": "references.json",
   "pendingFile": "pending-review.json",
   "pendingCount": 0,
-  "importBatch": "teluguwords-csv-2026-12-10",
+  "importBatch": "teluguwords-csv-2026-12-11",
   "sourceFile": "TeluguWords.csv",
-  "sourceRowCount": 4662,
+  "sourceRowCount": 5386,
   "skippedRows": 2,
   "skippedCandidates": 1,
   "featuredEntriesFile": "public-place-signboards.json",
-  "featuredEntryCount": 20
+  "featuredEntryCount": 20,
+  "supplementalEntriesFiles": [
+    "supplemental-entries-01.json",
+    "supplemental-entries-02.json",
+    "supplemental-entries-03.json",
+    "supplemental-entries-04.json"
+  ],
+  "supplementalEntryCount": 878,
+  "supplementalSkippedCandidates": 1
 }
