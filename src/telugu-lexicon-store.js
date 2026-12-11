@@ -34,12 +34,17 @@ function createTeluguLexiconStore(options = {}) {
           (manifest.pendingFile && (!Number.isInteger(manifest.pendingCount) || manifest.pendingCount < 0))) {
         throw new Error("Unsupported or incomplete Telugu lexicon manifest.");
       }
-      const [entryData, referenceData, pendingData, featuredData] = await Promise.all([
+      const supplementalFiles = Array.isArray(manifest.supplementalEntriesFiles)
+        ? manifest.supplementalEntriesFiles
+        : (manifest.supplementalEntriesFile ? [manifest.supplementalEntriesFile] : []);
+      const [entryData, referenceData, pendingData, featuredData, supplementalChunks] = await Promise.all([
         getJson(manifest.entriesFile),
         getJson(manifest.referencesFile),
         manifest.pendingFile ? getJson(manifest.pendingFile) : Promise.resolve([]),
-        manifest.featuredEntriesFile ? getJson(manifest.featuredEntriesFile) : Promise.resolve([])
+        manifest.featuredEntriesFile ? getJson(manifest.featuredEntriesFile) : Promise.resolve([]),
+        Promise.all(supplementalFiles.map(getJson))
       ]);
+      const supplementalData = supplementalChunks.flat();
       if (!Array.isArray(entryData) || entryData.length !== manifest.entryCount) {
         throw new Error("Telugu lexicon entry count does not match its manifest.");
       }
@@ -50,6 +55,11 @@ function createTeluguLexiconStore(options = {}) {
       }
       if (!Array.isArray(pendingData) || pendingData.length !== (manifest.pendingCount || 0)) {
         throw new Error("Telugu pending-review count does not match its manifest.");
+      }
+      if (!Array.isArray(supplementalData) ||
+          (Number.isInteger(manifest.supplementalEntryCount) && supplementalData.length !== manifest.supplementalEntryCount) ||
+          (supplementalFiles.length > 0 && !Number.isInteger(manifest.supplementalEntryCount))) {
+        throw new Error("Supplemental Telugu entry count does not match its manifest.");
       }
 
       const referenceIds = new Set();
@@ -75,6 +85,52 @@ function createTeluguLexiconStore(options = {}) {
           if (!referenceIds.has(refId)) throw new Error("Unknown Telugu lexicon reference: " + refId);
         }
         nextById.set(entry.id, Object.freeze({ ...entry }));
+      }
+
+      const supplementalIds = new Set();
+      for (const entry of supplementalData) {
+        const validation = model.validateTeluguEntry(entry);
+        if (!validation.valid) throw new Error("Invalid supplemental Telugu entry " + (entry && entry.id || "(unknown)") + ": " + validation.errors.join("; "));
+        if (supplementalIds.has(entry.id)) throw new Error("Duplicate supplemental Telugu entry ID: " + entry.id);
+        supplementalIds.add(entry.id);
+      }
+
+      const sourceToId = new Map();
+      for (const entry of nextById.values()) {
+        const sourceWord = String(entry.sourceWordAsSupplied || "").normalize("NFC").trim();
+        if (sourceWord && !sourceToId.has(sourceWord)) sourceToId.set(sourceWord, entry.id);
+      }
+      let supplementalCandidateSerial = 0;
+      for (const supplemental of supplementalData) {
+        const sourceWord = String(supplemental.sourceWordAsSupplied || "").normalize("NFC").trim();
+        const targetId = sourceWord ? sourceToId.get(sourceWord) : null;
+        if (targetId) {
+          const existing = nextById.get(targetId);
+          const candidates = [...(existing.candidates || [])];
+          const knownForms = new Set([existing.lemma, ...candidates.map(candidate => candidate.form)]
+            .map(form => String(form || "").normalize("NFC").trim()));
+          const incomingForms = [supplemental.lemma, ...(supplemental.candidates || []).map(candidate => candidate.form)];
+          for (const form of incomingForms) {
+            const normalized = String(form || "").normalize("NFC").trim();
+            if (!normalized || knownForms.has(normalized)) continue;
+            supplementalCandidateSerial++;
+            candidates.push({
+              id: targetId + "-sup-" + String(supplementalCandidateSerial).padStart(4, "0"),
+              form: normalized,
+              kind: "unclassified",
+              reviewStatus: "needs_review",
+              nativeStatus: "uncertain",
+              etymologyClassification: "unknown",
+              evidence: []
+            });
+            knownForms.add(normalized);
+          }
+          nextById.set(targetId, Object.freeze({ ...existing, candidates }));
+        } else {
+          if (nextById.has(supplemental.id)) throw new Error("Duplicate Telugu lexicon entry ID: " + supplemental.id);
+          nextById.set(supplemental.id, Object.freeze({ ...supplemental }));
+          if (sourceWord) sourceToId.set(sourceWord, supplemental.id);
+        }
       }
       entries = [...nextById.values()];
       references = referenceData.map(reference => Object.freeze({ ...reference }));
