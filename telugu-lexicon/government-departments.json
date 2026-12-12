@@ -1,280 +1,397 @@
 {
   "schemaVersion": 1,
   "language": "te",
-  "title": "Government departments, public offices and organisations",
-  "source": "User-supplied vocabulary list",
-  "entryCount": 39,
-  "reviewNote": "The Telugu labels are retained as supplied. Sentence frames are illustrative and are not an endorsement of official status or linguistic naturalness.",
+  "title": "Government department names",
+  "source": "User-supplied 43-department comparison table",
+  "entryCount": 55,
+  "reviewNote": "Existing official Telugu department names and proposed native Telugu names are reproduced as supplied. Proposals are for community review and are not represented as adopted official names.",
   "entries": [
     {
-      "id": "agriculture-cooperation",
-      "english": "Agriculture & Co-operation",
-      "officialTelugu": "వ్యవసాయ, సహకార శాఖ",
-      "acchaTelugu": "సేద్యం, తోడ్పాటు పట్టు",
-      "transliteration": "Sēdyam, Tōḍpāṭu Paṭṭu",
+      "id": "tn-gov-dept-01",
+      "english": "Agriculture and Farmers Welfare",
+      "officialTelugu": "వ్యవసాయ మరియు రైతు సంక్షేమ శాఖ",
+      "acchaTelugu": "సేద్యపు మరియు రైతుల మేలు పాయ",
       "kind": "department",
-      "originalSentence": "“వ్యవసాయ, సహకార శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“సేద్యం, తోడ్పాటు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "వ్యవసాయ మరియు రైతు సంక్షేమ శాఖ",
+      "proposedSentence": "సేద్యపు మరియు రైతుల మేలు పాయ"
     },
     {
-      "id": "animal-husbandry-fisheries",
-      "english": "Animal Husbandry & Fisheries",
-      "officialTelugu": "పశుసంవర్ధక, మత్స్య శాఖ",
-      "acchaTelugu": "పశువుల పెంపకం, చేపల పట్టు",
-      "transliteration": "Paśuvula Pempakam, Cēpala Paṭṭu",
+      "id": "tn-gov-dept-02",
+      "english": "Animal Husbandry, Dairying, Fisheries and Fishermen Welfare",
+      "officialTelugu": "పశుసంవర్ధక, పాడిపరిశ్రమ, మత్స్య మరియు మత్స్యకారుల సంక్షేమ శాఖ",
+      "acchaTelugu": "పశువుల పెంపకం, పాల సంపద, చేపల సంపద మరియు జాలర్ల మేలు పాయ",
       "kind": "department",
-      "originalSentence": "“పశుసంవర్ధక, మత్స్య శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“పశువుల పెంపకం, చేపల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "పశుసంవర్ధక, పాడిపరిశ్రమ, మత్స్య మరియు మత్స్యకారుల సంక్షేమ శాఖ",
+      "proposedSentence": "పశువుల పెంపకం, పాల సంపద, చేపల సంపద మరియు జాలర్ల మేలు పాయ"
     },
     {
-      "id": "backward-classes-welfare",
-      "english": "Backward Classes Welfare",
-      "officialTelugu": "వెనుకబడిన తరగతుల సంక్షేమ శాఖ",
-      "acchaTelugu": "వెనుకబడిన తెగల మేలు పట్టు",
-      "transliteration": "Venukabaḍina Tegala Mēlu Paṭṭu",
+      "id": "tn-gov-dept-03",
+      "english": "Artificial Intelligence, Information Technology and Digital Services",
+      "officialTelugu": "కృత్రిమ మేధస్సు, సమాచార సాంకేతిక మరియు డిజిటల్ సేవల శాఖ",
+      "acchaTelugu": "కృత్రిమ తెలివితేటలు, కబుర్ల పనితనము మరియు అంకెల సేవల పాయ",
       "kind": "department",
-      "originalSentence": "“వెనుకబడిన తరగతుల సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“వెనుకబడిన తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "కృత్రిమ మేధస్సు, సమాచార సాంకేతిక మరియు డిజిటల్ సేవల శాఖ",
+      "proposedSentence": "కృత్రిమ తెలివితేటలు, కబుర్ల పనితనము మరియు అంకెల సేవల పాయ"
     },
     {
-      "id": "consumer-affairs-food-civil-supplies",
-      "english": "Consumer Affairs, Food & Civil Supplies",
-      "officialTelugu": "వినియోగదారుల వ్యవహారాలు, ఆహార, పౌర సరఫరాల శాఖ",
-      "acchaTelugu": "కొనుగోలుదారుల పనులు, తిండి, ఊరి అందజేతల పట్టు",
-      "transliteration": "Konugōludārula Panulu, Tiṇḍi, Ūri Andajētala Paṭṭu",
+      "id": "tn-gov-dept-04",
+      "english": "Backward Classes, Most Backward Classes and Minorities Welfare",
+      "officialTelugu": "వెనుకబడిన తరగతులు, అత్యంత వెనుకబడిన తరగతులు మరియు మైనారిటీల సంక్షేమ శాఖ",
+      "acchaTelugu": "వెనుకబడిన, మిక్కిలి వెనుకబడిన మరియు తక్కువ లెక్కల వారి మేలు పాయ",
       "kind": "department",
-      "originalSentence": "“వినియోగదారుల వ్యవహారాలు, ఆహార, పౌర సరఫరాల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కొనుగోలుదారుల పనులు, తిండి, ఊరి అందజేతల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "వెనుకబడిన తరగతులు, అత్యంత వెనుకబడిన తరగతులు మరియు మైనారిటీల సంక్షేమ శాఖ",
+      "proposedSentence": "వెనుకబడిన, మిక్కిలి వెనుకబడిన మరియు తక్కువ లెక్కల వారి మేలు పాయ"
     },
     {
-      "id": "education-school-higher",
-      "english": "Education (School & Higher)",
-      "officialTelugu": "విద్యా శాఖ (పాఠశాల, ఉన్నత)",
-      "acchaTelugu": "చదువుల పట్టు (బడి, పైచదువులు)",
-      "transliteration": "Caduvula Paṭṭu",
+      "id": "tn-gov-dept-05",
+      "english": "Commercial Taxes and Registration",
+      "officialTelugu": "వాణిజ్య పన్నులు మరియు రిజిస్ట్రేషన్ శాఖ",
+      "acchaTelugu": "బేరపు పన్నులు మరియు నమోదు పాయ",
       "kind": "department",
-      "originalSentence": "“విద్యా శాఖ (పాఠశాల, ఉన్నత)” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“చదువుల పట్టు (బడి, పైచదువులు)” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "వాణిజ్య పన్నులు మరియు రిజిస్ట్రేషన్ శాఖ",
+      "proposedSentence": "బేరపు పన్నులు మరియు నమోదు పాయ"
     },
     {
-      "id": "energy",
+      "id": "tn-gov-dept-06",
+      "english": "Co-operation, Food and Consumer Protection",
+      "officialTelugu": "సహకార, ఆహార మరియు వినియోగదారుల రక్షణ శాఖ",
+      "acchaTelugu": "తోడ్పాటు, తిండి మరియు వాడుకదారుల కాపుదల పాయ",
+      "kind": "department",
+      "originalSentence": "సహకార, ఆహార మరియు వినియోగదారుల రక్షణ శాఖ",
+      "proposedSentence": "తోడ్పాటు, తిండి మరియు వాడుకదారుల కాపుదల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-07",
       "english": "Energy",
       "officialTelugu": "ఇంధన శాఖ",
-      "acchaTelugu": "వెలుగు / బలగపు పట్టు",
-      "transliteration": "Velugu / Balagapu Paṭṭu",
+      "acchaTelugu": "వెలుగు-వేడిమి బలగాల పాయ",
       "kind": "department",
-      "originalSentence": "“ఇంధన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“వెలుగు / బలగపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ఇంధన శాఖ",
+      "proposedSentence": "వెలుగు-వేడిమి బలగాల పాయ"
     },
     {
-      "id": "environment-forests",
-      "english": "Environment & Forests",
-      "officialTelugu": "పర్యావరణ, అటవీ శాఖ",
-      "acchaTelugu": "చుట్టుపక్కల, అడవుల పట్టు",
-      "transliteration": "Cuṭṭupakkala, Aḍavula Paṭṭu",
+      "id": "tn-gov-dept-08",
+      "english": "Environment, Climate Change and Forests",
+      "officialTelugu": "పర్యావరణ, వాతావరణ మార్పులు మరియు అటవీ శాఖ",
+      "acchaTelugu": "చుట్టుపక్కల, గాలివాన మార్పు మరియు అడవుల పాయ",
       "kind": "department",
-      "originalSentence": "“పర్యావరణ, అటవీ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“చుట్టుపక్కల, అడవుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "పర్యావరణ, వాతావరణ మార్పులు మరియు అటవీ శాఖ",
+      "proposedSentence": "చుట్టుపక్కల, గాలివాన మార్పు మరియు అడవుల పాయ"
     },
     {
-      "id": "finance",
+      "id": "tn-gov-dept-09",
       "english": "Finance",
       "officialTelugu": "ఆర్థిక శాఖ",
-      "acchaTelugu": "డబ్బు / సొమ్ము పట్టు",
-      "transliteration": "Ḍabbu / Sommu Paṭṭu",
+      "acchaTelugu": "డబ్బు-సొమ్ము పాయ",
       "kind": "department",
-      "originalSentence": "“ఆర్థిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“డబ్బు / సొమ్ము పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ఆర్థిక శాఖ",
+      "proposedSentence": "డబ్బు-సొమ్ము పాయ"
     },
     {
-      "id": "general-administration",
-      "english": "General Administration (GAD)",
-      "officialTelugu": "సాధారణ పరిపాలన శాఖ",
-      "acchaTelugu": "మామూలు ఏలుబడి పట్టు",
-      "transliteration": "Māmūlu Ēlubaḍi Paṭṭu",
+      "id": "tn-gov-dept-10",
+      "english": "Handlooms, Handicrafts, Textiles and Khadi",
+      "officialTelugu": "చేనేత, హస్తకళలు, జౌళి మరియు ఖాదీ శాఖ",
+      "acchaTelugu": "చేనేత, చేతిపనితనము, బట్టలనూలు మరియు చేతి-నూలు పాయ",
       "kind": "department",
-      "originalSentence": "“సాధారణ పరిపాలన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“మామూలు ఏలుబడి పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "చేనేత, హస్తకళలు, జౌళి మరియు ఖాదీ శాఖ",
+      "proposedSentence": "చేనేత, చేతిపనితనము, బట్టలనూలు మరియు చేతి-నూలు పాయ"
     },
     {
-      "id": "health-medical-family-welfare",
-      "english": "Health, Medical & Family Welfare",
-      "officialTelugu": "ఆరోగ్య, వైద్య, కుటుంబ సంక్షేమ శాఖ",
-      "acchaTelugu": "ఒంటి బాగు, మందుల, ఇంటిల్లిపాది మేలు పట్టు",
-      "transliteration": "Oṇṭi Bāgu, Mandula, Iṇṭillipādi Mēlu Paṭṭu",
+      "id": "tn-gov-dept-11",
+      "english": "Health and Family Welfare",
+      "officialTelugu": "ఆరోగ్య మరియు కుటుంబ సంక్షేమ శాఖ",
+      "acchaTelugu": "జనం ఒంటిబాగు మరియు ఇంటిపాది మేలు పాయ",
       "kind": "department",
-      "originalSentence": "“ఆరోగ్య, వైద్య, కుటుంబ సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“ఒంటి బాగు, మందుల, ఇంటిల్లిపాది మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ఆరోగ్య మరియు కుటుంబ సంక్షేమ శాఖ",
+      "proposedSentence": "జనం ఒంటిబాగు మరియు ఇంటిపాది మేలు పాయ"
     },
     {
-      "id": "home-affairs",
-      "english": "Home Affairs",
-      "officialTelugu": "అంతరంగిక (హోమ్) శాఖ",
-      "acchaTelugu": "లోపలి / ఇంటి వ్యవహారాల పట్టు",
-      "transliteration": "Lōpali Vyavahārāla Paṭṭu",
+      "id": "tn-gov-dept-12",
+      "english": "Higher Education",
+      "officialTelugu": "ఉన్నత విద్యా శాఖ",
+      "acchaTelugu": "పై చదువుల పాయ",
       "kind": "department",
-      "originalSentence": "“అంతరంగిక (హోమ్) శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“లోపలి / ఇంటి వ్యవహారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ఉన్నత విద్యా శాఖ",
+      "proposedSentence": "పై చదువుల పాయ"
     },
     {
-      "id": "housing",
-      "english": "Housing",
-      "officialTelugu": "గృహ నిర్మాణ శాఖ",
-      "acchaTelugu": "ఇళ్ల కట్టడాల పట్టు",
-      "transliteration": "Iḷḷa Kaṭṭaḍāla Paṭṭu",
+      "id": "tn-gov-dept-13",
+      "english": "Highways and Minor Ports",
+      "officialTelugu": "జాతీయ రహదారులు మరియు చిన్న ఓడరేవుల శాఖ",
+      "acchaTelugu": "పెద్ద బాటలు మరియు చిన్న రేవుల పాయ",
       "kind": "department",
-      "originalSentence": "“గృహ నిర్మాణ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“ఇళ్ల కట్టడాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "జాతీయ రహదారులు మరియు చిన్న ఓడరేవుల శాఖ",
+      "proposedSentence": "పెద్ద బాటలు మరియు చిన్న రేవుల పాయ"
     },
     {
-      "id": "industries-commerce",
-      "english": "Industries & Commerce",
-      "officialTelugu": "పరిశ్రమలు, వాణిజ్య శాఖ",
-      "acchaTelugu": "కర్మాగారాలు, బేరసారాల పట్టు",
-      "transliteration": "Karmāgārālu, Bērasārāla Paṭṭu",
+      "id": "tn-gov-dept-14",
+      "english": "Home, Prohibition and Excise",
+      "officialTelugu": "హోం, మద్యపాన నిషేధ మరియు ఆబ్కారీ శాఖ",
+      "acchaTelugu": "లోపలి, కల్లు-సారాయి కట్టడి మరియు సరుకు పన్నుల పాయ",
       "kind": "department",
-      "originalSentence": "“పరిశ్రమలు, వాణిజ్య శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కర్మాగారాలు, బేరసారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "హోం, మద్యపాన నిషేధ మరియు ఆబ్కారీ శాఖ",
+      "proposedSentence": "లోపలి, కల్లు-సారాయి కట్టడి మరియు సరుకు పన్నుల పాయ"
     },
     {
-      "id": "information-technology",
-      "english": "Information Technology (IT)",
-      "officialTelugu": "సమాచార సాంకేతిక శాఖ",
-      "acchaTelugu": "కబుర్ల పనితనం పట్టు",
-      "transliteration": "Kaburla Panitanam Paṭṭu",
+      "id": "tn-gov-dept-15",
+      "english": "Housing and Urban Development",
+      "officialTelugu": "గృహనిర్మాణ మరియు పట్టణాభివృద్ధి శాఖ",
+      "acchaTelugu": "ఇండ్ల వసతి మరియు పట్టణాల ఎదుగుదల పాయ",
       "kind": "department",
-      "originalSentence": "“సమాచార సాంకేతిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కబుర్ల పనితనం పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "గృహనిర్మాణ మరియు పట్టణాభివృద్ధి శాఖ",
+      "proposedSentence": "ఇండ్ల వసతి మరియు పట్టణాల ఎదుగుదల పాయ"
     },
     {
-      "id": "labour-employment",
-      "english": "Labour & Employment",
-      "officialTelugu": "కార్మిక, ఉపాధి శాఖ",
-      "acchaTelugu": "పనివారి, కూలి పనుల పట్టు",
-      "transliteration": "Panivāri, Kūli Panula Paṭṭu",
+      "id": "tn-gov-dept-16",
+      "english": "Human Resources Management",
+      "officialTelugu": "మానవ వనరుల నిర్వహణ శాఖ",
+      "acchaTelugu": "మనుషుల బలగపు నడిపింపు పాయ",
       "kind": "department",
-      "originalSentence": "“కార్మిక, ఉపాధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“పనివారి, కూలి పనుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "మానవ వనరుల నిర్వహణ శాఖ",
+      "proposedSentence": "మనుషుల బలగపు నడిపింపు పాయ"
     },
     {
-      "id": "law-justice",
-      "english": "Law & Justice",
+      "id": "tn-gov-dept-17",
+      "english": "Industries, Investment Promotion and Commerce",
+      "officialTelugu": "పరిశ్రమలు, పెట్టుబడుల ప్రోత్సాహం మరియు వాణిజ్య శాఖ",
+      "acchaTelugu": "పనిముట్లు, పెట్టుబడి ప్రోత్సాహం మరియు బేరపు పాయ",
+      "kind": "department",
+      "originalSentence": "పరిశ్రమలు, పెట్టుబడుల ప్రోత్సాహం మరియు వాణిజ్య శాఖ",
+      "proposedSentence": "పనిముట్లు, పెట్టుబడి ప్రోత్సాహం మరియు బేరపు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-18",
+      "english": "Labour Welfare and Skill Development",
+      "officialTelugu": "కార్మిక సంక్షేమ మరియు నైపుణ్యాభివృద్ధి శాఖ",
+      "acchaTelugu": "పనివారి మేలు మరియు నేర్పు పెంపుదల పాయ",
+      "kind": "department",
+      "originalSentence": "కార్మిక సంక్షేమ మరియు నైపుణ్యాభివృద్ధి శాఖ",
+      "proposedSentence": "పనివారి మేలు మరియు నేర్పు పెంపుదల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-19",
+      "english": "Law",
       "officialTelugu": "న్యాయ శాఖ",
-      "acchaTelugu": "కట్టుబాటు / తీర్పుల పట్టు",
-      "transliteration": "Kaṭṭubāṭu / Tīrpula Paṭṭu",
+      "acchaTelugu": "కట్టడి-చట్టాల పాయ",
       "kind": "department",
-      "originalSentence": "“న్యాయ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కట్టుబాటు / తీర్పుల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "న్యాయ శాఖ",
+      "proposedSentence": "కట్టడి-చట్టాల పాయ"
     },
     {
-      "id": "minorities-welfare",
-      "english": "Minorities Welfare",
-      "officialTelugu": "అల్పసంఖ్యాక వర్గాల సంక్షేమ శాఖ",
-      "acchaTelugu": "తక్కువ మంది తెగల మేలు పట్టు",
-      "transliteration": "Takkuva Mandi Tegala Mēlu Paṭṭu",
+      "id": "tn-gov-dept-20",
+      "english": "Legislative Assembly Secretariat",
+      "officialTelugu": "శాసనసభ సచివాలయ శాఖ",
+      "acchaTelugu": "చట్టసభ కూటమి పనిగది పాయ",
       "kind": "department",
-      "originalSentence": "“అల్పసంఖ్యాక వర్గాల సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“తక్కువ మంది తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "శాసనసభ సచివాలయ శాఖ",
+      "proposedSentence": "చట్టసభ కూటమి పనిగది పాయ"
     },
     {
-      "id": "municipal-administration-urban-development",
-      "english": "Municipal Administration & Urban Dev.",
-      "officialTelugu": "పురపాలక పరిపాలన, పట్టణాభివృద్ధి శాఖ",
-      "acchaTelugu": "పట్టణాల ఏలుబడి, పెంపు పట్టు",
-      "transliteration": "Paṭṭaṇāla Ēlubaḍi, Pempu Paṭṭu",
+      "id": "tn-gov-dept-21",
+      "english": "Micro, Small and Medium Enterprises",
+      "officialTelugu": "సూక్ష్మ, చిన్న మరియు మధ్యతరహా పరిశ్రమల శాఖ",
+      "acchaTelugu": "అతి చిన్న, చిన్న మరియు నడిమి పని కూటముల పాయ",
       "kind": "department",
-      "originalSentence": "“పురపాలక పరిపాలన, పట్టణాభివృద్ధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“పట్టణాల ఏలుబడి, పెంపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "సూక్ష్మ, చిన్న మరియు మధ్యతరహా పరిశ్రమల శాఖ",
+      "proposedSentence": "అతి చిన్న, చిన్న మరియు నడిమి పని కూటముల పాయ"
     },
     {
-      "id": "panchayat-raj-rural-development",
-      "english": "Panchayat Raj & Rural Development",
-      "officialTelugu": "పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి శాఖ",
-      "acchaTelugu": "పల్లెల ఏలుబడి, ఊళ్ల పెంపు పట్టు",
-      "transliteration": "Pallela Ēlubaḍi, Ūḷḷa Pempu Paṭṭu",
+      "id": "tn-gov-dept-22",
+      "english": "Miscellaneous Officers, Secretariat",
+      "officialTelugu": "వివిధ అధికారుల సచివాలయ శాఖ",
+      "acchaTelugu": "పలురకాల అధికారుల పాయ",
       "kind": "department",
-      "originalSentence": "“పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“పల్లెల ఏలుబడి, ఊళ్ల పెంపు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "వివిధ అధికారుల సచివాలయ శాఖ",
+      "proposedSentence": "పలురకాల అధికారుల పాయ"
     },
     {
-      "id": "planning",
-      "english": "Planning",
-      "officialTelugu": "ప్రణాళిక శాఖ",
-      "acchaTelugu": "కట్టడి / ఏర్పాటు పట్టు",
-      "transliteration": "Kaṭṭaḍi / Ērpāṭu Paṭṭu",
+      "id": "tn-gov-dept-23",
+      "english": "Mudalvarin Mugavari (CM's Helpline / Address)",
+      "officialTelugu": "ముఖ్యమంత్రి చిరునామా / సహాయవాణి శాఖ",
+      "acchaTelugu": "పెద్దమంత్రి చిరునామా పాయ",
       "kind": "department",
-      "originalSentence": "“ప్రణాళిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కట్టడి / ఏర్పాటు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ముఖ్యమంత్రి చిరునామా / సహాయవాణి శాఖ",
+      "proposedSentence": "పెద్దమంత్రి చిరునామా పాయ"
     },
     {
-      "id": "revenue",
-      "english": "Revenue",
-      "officialTelugu": "రెవెన్యూ / భూ పరిపాలన శాఖ",
-      "acchaTelugu": "రాబడి / నేల ఏలుబడి పట్టు",
-      "transliteration": "Rābaḍi / Nēla Ēlubaḍi Paṭṭu",
+      "id": "tn-gov-dept-24",
+      "english": "Municipal Administration and Water Supply",
+      "officialTelugu": "పురపాలక పరిపాలన మరియు నీటి సరఫరా శాఖ",
+      "acchaTelugu": "పురపాలన మరియు మంచినీటి అందజేత పాయ",
       "kind": "department",
-      "originalSentence": "“రెవెన్యూ / భూ పరిపాలన శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“రాబడి / నేల ఏలుబడి పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "పురపాలక పరిపాలన మరియు నీటి సరఫరా శాఖ",
+      "proposedSentence": "పురపాలన మరియు మంచినీటి అందజేత పాయ"
     },
     {
-      "id": "social-welfare",
-      "english": "Social Welfare",
-      "officialTelugu": "సాంఘిక సంక్షేమ శాఖ",
-      "acchaTelugu": "జనం / సంఘపు మేలు పట్టు",
-      "transliteration": "Janam / Saṅghapu Mēlu Paṭṭu",
+      "id": "tn-gov-dept-25",
+      "english": "Natural Resources",
+      "officialTelugu": "సహజ వనరుల శాఖ",
+      "acchaTelugu": "పుట్టుక సంపదల పాయ",
       "kind": "department",
-      "originalSentence": "“సాంఘిక సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“జనం / సంఘపు మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "సహజ వనరుల శాఖ",
+      "proposedSentence": "పుట్టుక సంపదల పాయ"
     },
     {
-      "id": "transport-roads-buildings",
-      "english": "Transport, Roads & Buildings",
-      "officialTelugu": "రవాణా, రహదారులు, భవనాల శాఖ",
-      "acchaTelugu": "రాకపోకలు, దారులు, మేడల పట్టు",
-      "transliteration": "Rākapōkalu, Dārulu, Mēḍala Paṭṭu",
+      "id": "tn-gov-dept-26",
+      "english": "Other States Government",
+      "officialTelugu": "ఇతర రాష్ట్రాల ప్రభుత్వ శాఖ",
+      "acchaTelugu": "ఇతర సీమల ఏలుబడి పాయ",
       "kind": "department",
-      "originalSentence": "“రవాణా, రహదారులు, భవనాల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“రాకపోకలు, దారులు, మేడల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ఇతర రాష్ట్రాల ప్రభుత్వ శాఖ",
+      "proposedSentence": "ఇతర సీమల ఏలుబడి పాయ"
     },
     {
-      "id": "tribal-welfare",
-      "english": "Tribal Welfare",
-      "officialTelugu": "గిరిజన సంక్షేమ శాఖ",
-      "acchaTelugu": "కొండకోనల తెగల మేలు పట్టు",
-      "transliteration": "Koṇḍakōnala Tegala Mēlu Paṭṭu",
+      "id": "tn-gov-dept-27",
+      "english": "Planning, Development and Special Initiatives",
+      "officialTelugu": "ప్రణాళిక, అభివృద్ధి మరియు ప్రత్యేక కార్యక్రమాల శాఖ",
+      "acchaTelugu": "కట్టడి-పథకం, ఎదుగుదల మరియు ప్రత్యేక ప్రయత్నాల పాయ",
       "kind": "department",
-      "originalSentence": "“గిరిజన సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“కొండకోనల తెగల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ప్రణాళిక, అభివృద్ధి మరియు ప్రత్యేక కార్యక్రమాల శాఖ",
+      "proposedSentence": "కట్టడి-పథకం, ఎదుగుదల మరియు ప్రత్యేక ప్రయత్నాల పాయ"
     },
     {
-      "id": "water-resources-irrigation",
-      "english": "Water Resources / Irrigation",
-      "officialTelugu": "జల వనరుల / నీటిపారుదల శాఖ",
-      "acchaTelugu": "నీటి వనరుల / నీళ్ల పారుదల పట్టు",
-      "transliteration": "Nīṭi Vanarula / Nīḷḷa Pārudala Paṭṭu",
+      "id": "tn-gov-dept-28",
+      "english": "Public",
+      "officialTelugu": "సాధారణ పరిపాలన / ప్రజా శాఖ",
+      "acchaTelugu": "అందరి-ఉమ్మడి పాయ",
       "kind": "department",
-      "originalSentence": "“జల వనరుల / నీటిపారుదల శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“నీటి వనరుల / నీళ్ల పారుదల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "సాధారణ పరిపాలన / ప్రజా శాఖ",
+      "proposedSentence": "అందరి-ఉమ్మడి పాయ"
     },
     {
-      "id": "women-child-welfare",
-      "english": "Women & Child Welfare",
-      "officialTelugu": "స్త్రీ, శిశు సంక్షేమ శాఖ",
-      "acchaTelugu": "ఆడవారి, పసిపిల్లల మేలు పట్టు",
-      "transliteration": "Āḍavāri, Pasipillala Mēlu Paṭṭu",
+      "id": "tn-gov-dept-29",
+      "english": "Public (Elections)",
+      "officialTelugu": "సాధారణ (ఎన్నికల) శాఖ",
+      "acchaTelugu": "ఉమ్మడి (ఎన్నికల) పాయ",
       "kind": "department",
-      "originalSentence": "“స్త్రీ, శిశు సంక్షేమ శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“ఆడవారి, పసిపిల్లల మేలు పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "సాధారణ (ఎన్నికల) శాఖ",
+      "proposedSentence": "ఉమ్మడి (ఎన్నికల) పాయ"
     },
     {
-      "id": "youth-tourism-culture",
-      "english": "Youth, Tourism & Culture",
-      "officialTelugu": "యువజన, పర్యాటక, సాంస్కృతిక శాఖ",
-      "acchaTelugu": "పడుచువారి, తిరుగుడు, ఆచారాల పట్టు",
-      "transliteration": "Paḍucuvāri, Tiruguḍu, Ācārāla Paṭṭu",
+      "id": "tn-gov-dept-30",
+      "english": "Public Works",
+      "officialTelugu": "ప్రజా పనుల శాఖ",
+      "acchaTelugu": "ఉమ్మడి పనుల పాయ",
       "kind": "department",
-      "originalSentence": "“యువజన, పర్యాటక, సాంస్కృతిక శాఖ” అనే పేరుతో ఈ విభాగాన్ని పిలుస్తారు.",
-      "proposedSentence": "“పడుచువారి, తిరుగుడు, ఆచారాల పట్టు” అనే పేరుతో ఈ విభాగాన్ని పిలవవచ్చు."
+      "originalSentence": "ప్రజా పనుల శాఖ",
+      "proposedSentence": "ఉమ్మడి పనుల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-31",
+      "english": "Revenue and Disaster Management",
+      "officialTelugu": "రెవెన్యూ మరియు విపత్తు నిర్వహణ శాఖ",
+      "acchaTelugu": "రాబడి మరియు పెనువిపత్తుల నడిపింపు పాయ",
+      "kind": "department",
+      "originalSentence": "రెవెన్యూ మరియు విపత్తు నిర్వహణ శాఖ",
+      "proposedSentence": "రాబడి మరియు పెనువిపత్తుల నడిపింపు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-32",
+      "english": "Rural Development and Panchayat Raj",
+      "officialTelugu": "గ్రామీణాభివృద్ధి మరియు పంచాయతీ రాజ్ శాఖ",
+      "acchaTelugu": "పల్లెల ఎదుగుదల మరియు పంచాయతీ ఏలుబడి పాయ",
+      "kind": "department",
+      "originalSentence": "గ్రామీణాభివృద్ధి మరియు పంచాయతీ రాజ్ శాఖ",
+      "proposedSentence": "పల్లెల ఎదుగుదల మరియు పంచాయతీ ఏలుబడి పాయ"
+    },
+    {
+      "id": "tn-gov-dept-33",
+      "english": "School Education",
+      "officialTelugu": "పాఠశాల విద్యా శాఖ",
+      "acchaTelugu": "బడి చదువుల పాయ",
+      "kind": "department",
+      "originalSentence": "పాఠశాల విద్యా శాఖ",
+      "proposedSentence": "బడి చదువుల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-34",
+      "english": "Social Justice",
+      "officialTelugu": "సామాజిక న్యాయ శాఖ",
+      "acchaTelugu": "గుంపు-సమాజ న్యాయం పాయ",
+      "kind": "department",
+      "originalSentence": "సామాజిక న్యాయ శాఖ",
+      "proposedSentence": "గుంపు-సమాజ న్యాయం పాయ"
+    },
+    {
+      "id": "tn-gov-dept-35",
+      "english": "Social Reforms",
+      "officialTelugu": "సామాజిక సంస్కరణల శాఖ",
+      "acchaTelugu": "గుంపు-సమాజ దిద్దుబాటు పాయ",
+      "kind": "department",
+      "originalSentence": "సామాజిక సంస్కరణల శాఖ",
+      "proposedSentence": "గుంపు-సమాజ దిద్దుబాటు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-36",
+      "english": "Social Welfare and Women Empowerment",
+      "officialTelugu": "సాంఘిక సంక్షేమ మరియు మహిళా సాధికారత శాఖ",
+      "acchaTelugu": "గుంపు-సమాజ మేలు మరియు ఆడవారి ఒనకూర్పు పాయ",
+      "kind": "department",
+      "originalSentence": "సాంఘిక సంక్షేమ మరియు మహిళా సాధికారత శాఖ",
+      "proposedSentence": "గుంపు-సమాజ మేలు మరియు ఆడవారి ఒనకూర్పు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-37",
+      "english": "Special Programme Implementation",
+      "officialTelugu": "ప్రత్యేక కార్యక్రమాల అమలు శాఖ",
+      "acchaTelugu": "ప్రత్యేక పథకాల అమలు పాయ",
+      "kind": "department",
+      "originalSentence": "ప్రత్యేక కార్యక్రమాల అమలు శాఖ",
+      "proposedSentence": "ప్రత్యేక పథకాల అమలు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-38",
+      "english": "Language Development and Information",
+      "officialTelugu": "తెలుగు అభివృద్ధి మరియు సమాచార శాఖ",
+      "acchaTelugu": "తెలుగు ఎదుగుదల మరియు కబుర్ల పాయ",
+      "kind": "department",
+      "originalSentence": "తెలుగు అభివృద్ధి మరియు సమాచార శాఖ",
+      "proposedSentence": "తెలుగు ఎదుగుదల మరియు కబుర్ల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-39",
+      "english": "Tourism, Culture and Religious Endowments",
+      "officialTelugu": "పర్యాటక, సాంస్కృతిక మరియు దేవాదాయ శాఖ",
+      "acchaTelugu": "విహారయాత్ర, నడవడిక మరియు గుడి-నిలయాల పాయ",
+      "kind": "department",
+      "originalSentence": "పర్యాటక, సాంస్కృతిక మరియు దేవాదాయ శాఖ",
+      "proposedSentence": "విహారయాత్ర, నడవడిక మరియు గుడి-నిలయాల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-40",
+      "english": "Transport",
+      "officialTelugu": "రవాణా శాఖ",
+      "acchaTelugu": "రాకపోకల పాయ",
+      "kind": "department",
+      "originalSentence": "రవాణా శాఖ",
+      "proposedSentence": "రాకపోకల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-41",
+      "english": "Water Resources",
+      "officialTelugu": "జలవనరుల శాఖ",
+      "acchaTelugu": "నీటి సంపదల పాయ",
+      "kind": "department",
+      "originalSentence": "జలవనరుల శాఖ",
+      "proposedSentence": "నీటి సంపదల పాయ"
+    },
+    {
+      "id": "tn-gov-dept-42",
+      "english": "Welfare of Differently Abled Persons",
+      "officialTelugu": "దివ్యాంగుల సంక్షేమ శాఖ",
+      "acchaTelugu": "వేరు నేర్పులు గలవారి మేలు పాయ",
+      "kind": "department",
+      "originalSentence": "దివ్యాంగుల సంక్షేమ శాఖ",
+      "proposedSentence": "వేరు నేర్పులు గలవారి మేలు పాయ"
+    },
+    {
+      "id": "tn-gov-dept-43",
+      "english": "Youth Welfare and Sports Development",
+      "officialTelugu": "యువజన సర్వీసులు మరియు క్రీడల అభివృద్ధి శాఖ",
+      "acchaTelugu": "యువత మేలు మరియు ఆటల పెంపుదల పాయ",
+      "kind": "department",
+      "originalSentence": "యువజన సర్వీసులు మరియు క్రీడల అభివృద్ధి శాఖ",
+      "proposedSentence": "యువత మేలు మరియు ఆటల పెంపుదల పాయ"
     },
     {
       "id": "village-revenue-officer",
