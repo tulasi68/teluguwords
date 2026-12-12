@@ -358,5 +358,1391 @@
     "primaryCandidateReviewStatus": "needs_review",
     "primaryCandidateNativeStatus": "uncertain",
     "editorialNote": "Supplied for the TeluguWords public-place signboard collection. Retained as provided; not independently verified."
+  },
+  {
+    "id": "sign-extra-001-bank",
+    "lemma": "డబ్బుల ఇల్లు",
+    "gloss": "Bank",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Bank",
+    "commonFormalTelugu": "బ్యాంకు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-002-cash-counter",
+    "lemma": "డబ్బు కట్టే / తీసుకునే గది",
+    "gloss": "Cash Counter",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Cash Counter",
+    "commonFormalTelugu": "నగదు కౌంటర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-003-account-opening",
+    "lemma": "లెక్క తెరిచే పాయ",
+    "gloss": "Account Opening",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Account Opening",
+    "commonFormalTelugu": "ఖాతా తెరిచే విభాగం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-004-loan-section",
+    "lemma": "అప్పుల పాయ",
+    "gloss": "Loan Section",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Loan Section",
+    "commonFormalTelugu": "రుణ విభాగం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-005-safe-deposit-locker",
+    "lemma": "దాచుకునే ఇనుప పెట్టె",
+    "gloss": "Safe Deposit Locker",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Safe Deposit Locker",
+    "commonFormalTelugu": "సేఫ్ డిపాజిట్ లాకర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-006-passbook-printing",
+    "lemma": "లెక్కల పొత్తము అచ్చు వేసే చోటు",
+    "gloss": "Passbook Printing",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Passbook Printing",
+    "commonFormalTelugu": "పాస్‌బుక్ ప్రింటింగ్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-007-branch-manager",
+    "lemma": "పాయ నడిపించే పెద్ద",
+    "gloss": "Branch Manager",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Branch Manager",
+    "commonFormalTelugu": "బ్రాంచ్ మేనేజర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-008-post-office",
+    "lemma": "అంచె పనిగది",
+    "gloss": "Post Office",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Post Office",
+    "commonFormalTelugu": "తపాలా కార్యాలయం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-009-head-post-office",
+    "lemma": "పెద్ద అంచె నిలయం",
+    "gloss": "Head Post Office",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Head Post Office",
+    "commonFormalTelugu": "ప్రధాన తపాలా కార్యాలయం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-010-registered-post",
+    "lemma": "నమోదు అంచె",
+    "gloss": "Registered Post",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Registered Post",
+    "commonFormalTelugu": "రిజిస్టర్డ్ పోస్ట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-011-speed-post",
+    "lemma": "వడి అంచె",
+    "gloss": "Speed Post",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Speed Post",
+    "commonFormalTelugu": "స్పీడ్ పోస్ట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-012-parcel-counter",
+    "lemma": "మూటలు కట్టే చోటు",
+    "gloss": "Parcel Counter",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Parcel Counter",
+    "commonFormalTelugu": "పార్శిల్ కౌంటర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-013-stamp-vendor",
+    "lemma": "అంచె బిళ్ళలు అమ్మేవారు",
+    "gloss": "Stamp Vendor",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Stamp Vendor",
+    "commonFormalTelugu": "స్టాంపుల విక్రేత",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-014-court-of-law",
+    "lemma": "తీర్పు చావడి",
+    "gloss": "Court of Law",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Court of Law",
+    "commonFormalTelugu": "న్యాయస్థానం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-015-high-court",
+    "lemma": "పై తీర్పు చావడి",
+    "gloss": "High Court",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "High Court",
+    "commonFormalTelugu": "ఉన్నత న్యాయస్థానం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-016-district-court",
+    "lemma": "నాడు తీర్పు చావడి",
+    "gloss": "District Court",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "District Court",
+    "commonFormalTelugu": "జిల్లా న్యాయస్థానం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-017-judge-magistrate",
+    "lemma": "తీర్పరి",
+    "gloss": "Judge / Magistrate",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Judge / Magistrate",
+    "commonFormalTelugu": "న్యాయమూర్తి",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-018-public-prosecutor",
+    "lemma": "ఏలుబడి వాదించేవారు",
+    "gloss": "Public Prosecutor",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Public Prosecutor",
+    "commonFormalTelugu": "ప్రభుత్వ న్యాయవాది",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-019-bus",
+    "lemma": "పెద్దబండి",
+    "gloss": "Bus",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Bus",
+    "commonFormalTelugu": "బస్సు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-020-train",
+    "lemma": "వరుసబండి",
+    "gloss": "Train",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Train",
+    "commonFormalTelugu": "రైలు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-021-airplane",
+    "lemma": "నింగిబండి",
+    "gloss": "Airplane",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Airplane",
+    "commonFormalTelugu": "విమానం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-022-ambulance",
+    "lemma": "ఆపదబండి",
+    "gloss": "Ambulance",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Ambulance",
+    "commonFormalTelugu": "అంబులెన్స్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-023-pharmacy",
+    "lemma": "మందులిల్లు / మందులకొట్టు",
+    "gloss": "Pharmacy",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Pharmacy",
+    "commonFormalTelugu": "ఫార్మసీ / ఔషధాలయం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-024-museum",
+    "lemma": "అరుదుచూపు ఇల్లు",
+    "gloss": "Museum",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Museum",
+    "commonFormalTelugu": "మ్యూజియం / వస్తుప్రదర్శనశాల",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-025-archive",
+    "lemma": "కాగితాల కాపుదలిల్లు",
+    "gloss": "Archive",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Archive",
+    "commonFormalTelugu": "ఆర్కైవ్ / భాండాగారం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-026-university",
+    "lemma": "పలుకళల కూటమి",
+    "gloss": "University",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "University",
+    "commonFormalTelugu": "విశ్వవిద్యాలయం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-027-software",
+    "lemma": "మెత్తసరుకు",
+    "gloss": "Software",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Software",
+    "commonFormalTelugu": "సాఫ్ట్‌వేర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-028-hardware",
+    "lemma": "గట్టిసరుకు",
+    "gloss": "Hardware",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Hardware",
+    "commonFormalTelugu": "హార్డ్‌వేర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-029-internet",
+    "lemma": "జతవల / కూడువల",
+    "gloss": "Internet",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Internet",
+    "commonFormalTelugu": "ఇంటర్నెట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-030-website",
+    "lemma": "జతవేదిక / జతచోటు",
+    "gloss": "Website",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Website",
+    "commonFormalTelugu": "వెబ్‌సైట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-031-password",
+    "lemma": "దాటుమాట",
+    "gloss": "Password",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Password",
+    "commonFormalTelugu": "పాస్‌వర్డ్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-032-barcode-qr",
+    "lemma": "పట్టెగుర్తు",
+    "gloss": "Barcode / QR",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Barcode / QR",
+    "commonFormalTelugu": "బార్‌కోడ్ / క్యూఆర్ ಗುರುತು",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-033-browser",
+    "lemma": "తిరుగాడి / చదువుల బండి",
+    "gloss": "Browser",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Browser",
+    "commonFormalTelugu": "బ్రౌజర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-034-download",
+    "lemma": "దించుకోలు",
+    "gloss": "Download",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Download",
+    "commonFormalTelugu": "డౌన్‌లోడ్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-035-upload",
+    "lemma": "ఎక్కింపు",
+    "gloss": "Upload",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Upload",
+    "commonFormalTelugu": "అప్‌లోడ్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-036-login-sign-in",
+    "lemma": "లోపలికి రాక",
+    "gloss": "Login / Sign In",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Login / Sign In",
+    "commonFormalTelugu": "లాగిన్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-037-logout-sign-out",
+    "lemma": "బయటికి పోక",
+    "gloss": "Logout / Sign Out",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Logout / Sign Out",
+    "commonFormalTelugu": "లాగ్‌అవుట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-038-settings",
+    "lemma": "అమరికలు",
+    "gloss": "Settings",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Settings",
+    "commonFormalTelugu": "సెట్టింగులు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-039-database",
+    "lemma": "పొదిగూడు / ఎరుకల గూడు",
+    "gloss": "Database",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Database",
+    "commonFormalTelugu": "డేటాబేస్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-040-search",
+    "lemma": "వెతుకులాట",
+    "gloss": "Search",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Search",
+    "commonFormalTelugu": "శోధన",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-041-filter",
+    "lemma": "జల్లెడ",
+    "gloss": "Filter",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Filter",
+    "commonFormalTelugu": "ఫిల్టర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-042-sort",
+    "lemma": "వరుసకట్టు",
+    "gloss": "Sort",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Sort",
+    "commonFormalTelugu": "క్రమబద్ధీకరణ",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-043-dashboard",
+    "lemma": "ముఖపలక",
+    "gloss": "Dashboard",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Dashboard",
+    "commonFormalTelugu": "డాష్‌బోర్డ్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-044-notification",
+    "lemma": "ఎరుకపలుకు",
+    "gloss": "Notification",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Notification",
+    "commonFormalTelugu": "నోటిఫికేషన్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-045-bookmark",
+    "lemma": "పొత్తము గుర్తు",
+    "gloss": "Bookmark",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Bookmark",
+    "commonFormalTelugu": "బుక్‌మార్క్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-046-history",
+    "lemma": "గడచిన కథ / మునుపు",
+    "gloss": "History",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "History",
+    "commonFormalTelugu": "చరిత్ర",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-047-cache",
+    "lemma": "తాత్కాలిక దాచింపు",
+    "gloss": "Cache",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Cache",
+    "commonFormalTelugu": "క్యాష్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-048-cookie",
+    "lemma": "గుర్తుచీటీ",
+    "gloss": "Cookie",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Cookie",
+    "commonFormalTelugu": "కుకీ",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-049-link-hyperlink",
+    "lemma": "జతకొట్టు",
+    "gloss": "Link / Hyperlink",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Link / Hyperlink",
+    "commonFormalTelugu": "లింక్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-050-attachment",
+    "lemma": "జతకట్టా",
+    "gloss": "Attachment",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Attachment",
+    "commonFormalTelugu": "జతచేసిన ఫైల్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-051-folder-directory",
+    "lemma": "కట్టగూడు",
+    "gloss": "Folder / Directory",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Folder / Directory",
+    "commonFormalTelugu": "ఫోల్డర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-052-file",
+    "lemma": "కట్ట / పొత్తము",
+    "gloss": "File",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "File",
+    "commonFormalTelugu": "ఫైల్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-053-backup",
+    "lemma": "కాపునకలు",
+    "gloss": "Backup",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Backup",
+    "commonFormalTelugu": "బ్యాకప్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-054-restore",
+    "lemma": "తిరిగి తెచ్చుట",
+    "gloss": "Restore",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Restore",
+    "commonFormalTelugu": "పునరుద్ధరణ",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-055-sync",
+    "lemma": "సమకూడక",
+    "gloss": "Sync",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Sync",
+    "commonFormalTelugu": "సింక్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-056-update-patch",
+    "lemma": "కొత్తదిద్దుబాటు",
+    "gloss": "Update / Patch",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Update / Patch",
+    "commonFormalTelugu": "అప్‌డేట్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-057-delete-remove",
+    "lemma": "తొలగించు",
+    "gloss": "Delete / Remove",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Delete / Remove",
+    "commonFormalTelugu": "తొలగించు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-058-share",
+    "lemma": "పంచుకో",
+    "gloss": "Share",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Share",
+    "commonFormalTelugu": "పంచుకో",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-059-profile",
+    "lemma": "తానెరుక",
+    "gloss": "Profile",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Profile",
+    "commonFormalTelugu": "ప్రొఫైల్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-060-permission-role",
+    "lemma": "ఒప్పుదల / వంతు",
+    "gloss": "Permission / Role",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Permission / Role",
+    "commonFormalTelugu": "అనుమతి / పాత్ర",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-061-draft",
+    "lemma": "తొలిరాత",
+    "gloss": "Draft",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Draft",
+    "commonFormalTelugu": "ముసాయిదా",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-062-publish",
+    "lemma": "బయటపెట్టు / వెలువరించు",
+    "gloss": "Publish",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Publish",
+    "commonFormalTelugu": "ప్రచురించు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-063-cursor-pointer",
+    "lemma": "చూపుముల్లు",
+    "gloss": "Cursor / Pointer",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Cursor / Pointer",
+    "commonFormalTelugu": "కర్సర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-064-hover",
+    "lemma": "పైతేలుక",
+    "gloss": "Hover",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Hover",
+    "commonFormalTelugu": "హోవర్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-065-modal-dialog",
+    "lemma": "పలుకుపెట్టె",
+    "gloss": "Modal / Dialog",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Modal / Dialog",
+    "commonFormalTelugu": "డైలాగ్ పెట్టె",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-066-toast-banner",
+    "lemma": "పట్టీపలుకు",
+    "gloss": "Toast / Banner",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Toast / Banner",
+    "commonFormalTelugu": "బ్యానర్ సందేశం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-067-tooltip",
+    "lemma": "కనెగుర్తు",
+    "gloss": "Tooltip",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Tooltip",
+    "commonFormalTelugu": "టూల్‌టిప్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-068-access-denied-403",
+    "lemma": "చేరువ నిరాకరణ",
+    "gloss": "Access Denied (403)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Access Denied (403)",
+    "commonFormalTelugu": "ప్రవేశం నిరాకరించబడింది",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-069-unauthorized-401",
+    "lemma": "గుర్తింపు లేనిది",
+    "gloss": "Unauthorized (401)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Unauthorized (401)",
+    "commonFormalTelugu": "అనధికార ప్రవేశం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-070-read-only",
+    "lemma": "చదువు మాత్రమే",
+    "gloss": "Read-Only",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Read-Only",
+    "commonFormalTelugu": "చదవడానికి మాత్రమే",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-071-offline",
+    "lemma": "వలలేని",
+    "gloss": "Offline",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Offline",
+    "commonFormalTelugu": "ఆఫ్‌లైన్",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-072-timeout",
+    "lemma": "గడువు ముగింపు",
+    "gloss": "Timeout",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Timeout",
+    "commonFormalTelugu": "సమయం ముగిసింది",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-073-retry",
+    "lemma": "మళ్ళీ యత్నం",
+    "gloss": "Retry",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Retry",
+    "commonFormalTelugu": "మళ్లీ ప్రయత్నించు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-074-not-found-404",
+    "lemma": "దొరకలేదు",
+    "gloss": "Not Found (404)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Not Found (404)",
+    "commonFormalTelugu": "కనబడలేదు",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-075-server-error-500",
+    "lemma": "ఇచ్చుగది తప్పు",
+    "gloss": "Server Error (500)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Server Error (500)",
+    "commonFormalTelugu": "సర్వర్ లోపం",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-076-bad-request-400",
+    "lemma": "తప్పు వేడుకోలు",
+    "gloss": "Bad Request (400)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Bad Request (400)",
+    "commonFormalTelugu": "తప్పుడు అభ్యర్థన",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
+  },
+  {
+    "id": "sign-extra-077-rate-limited-429",
+    "lemma": "మోతాదు కట్టడి",
+    "gloss": "Rate Limited (429)",
+    "category": "Public Place Signboards",
+    "etymology": {
+      "classification": "unknown",
+      "note": "User-supplied proposed signboard equivalent. Linguistic, usage and public-safety review pending; not independently verified."
+    },
+    "sourceRefs": [],
+    "candidates": [],
+    "sourceWordAsSupplied": "Rate Limited (429)",
+    "commonFormalTelugu": "అభ్యర్థనల పరిమితి",
+    "transliteration": "",
+    "primaryCandidateReviewStatus": "needs_review",
+    "primaryCandidateNativeStatus": "uncertain",
+    "editorialNote": "Added from the user's comparative Tamil–Telugu–Kannada signboard and UI terminology table. Retained as proposed; requires language review."
   }
 ]
