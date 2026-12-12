@@ -63,7 +63,7 @@
       original.className = "rounded-lg bg-stone-50 p-3";
       const originalLabel = document.createElement("p");
       originalLabel.className = "text-xs uppercase tracking-wide text-stone-500 mb-2";
-      originalLabel.textContent = "Official Sanskritized Telugu";
+      originalLabel.textContent = "Current official Telugu name";
       const originalText = document.createElement("p");
       originalText.className = "te leading-7 text-stone-800";
       originalText.textContent = item.originalSentence;
@@ -72,19 +72,17 @@
       proposed.className = "rounded-lg bg-amber-50 p-3";
       const proposedLabel = document.createElement("p");
       proposedLabel.className = "text-xs uppercase tracking-wide text-amber-800 mb-2";
-      proposedLabel.textContent = "Pure Dravidian Telugu (Accha Telugu)";
+      proposedLabel.textContent = "Proposed native Telugu name";
       const proposedText = document.createElement("p");
       proposedText.className = "te leading-7 text-stone-800";
       proposedText.textContent = item.proposedSentence;
       proposed.append(proposedLabel, proposedText);
       pair.append(original, proposed);
-      const transliteration = document.createElement("p");
-      transliteration.className = "text-xs text-stone-500 mt-3";
-      transliteration.textContent = "Roman transliteration: " + item.transliteration;
+      
       const note = document.createElement("p");
       note.className = "text-xs text-stone-500 mt-2";
       note.textContent = "Illustrative sentence pair · wording supplied for community review; naturalness and official usage have not yet been independently verified.";
-      card.append(heading, category, pair, transliteration, note);
+      card.append(heading, category, pair, note);
       sentenceGrid.append(card);
     });
   }
@@ -98,7 +96,7 @@
       if (data.schemaVersion !== 1 || data.language !== "te" || !Array.isArray(data.entries) ||
           data.entries.length !== data.entryCount ||
           data.entries.some(item => !item.id || !item.english || !item.officialTelugu || !item.acchaTelugu ||
-            !item.originalSentence || !item.proposedSentence || !item.transliteration ||
+            !item.originalSentence || !item.proposedSentence ||
             !["department", "role", "organization"].includes(item.kind))) {
         throw new Error("Government vocabulary sentence data is invalid.");
       }
